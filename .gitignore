@@ -1,0 +1,15 @@
+# Compiled binaries
+odin-cli/sculta-odin-*
+kbench-odin/kbench-odin-*
+kbench-odin/*.tmp
+kbench/target/
+*.out
+
+# Local scratch / upstream checkouts
+probe/
+sculta-orig/
+sculta-rattle/
+forma/
+article.html
+article.txt
+cli-stdout-modes.txt
