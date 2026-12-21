@@ -1,0 +1,4001 @@
+case,variant,round,ms,bytes
+box,rust-O3,1,0.620666,197
+box,rust-O3-native,1,0.629817,197
+box,odin-speed,1,0.517882,197
+box,odin-aggressive,1,0.486249,197
+box,rust-O(default make),1,0.539977,197
+box,rust-O3-native,2,0.572324,197
+box,odin-speed,2,0.602693,197
+box,odin-aggressive,2,0.651636,197
+box,rust-O(default make),2,0.650691,197
+box,rust-O3,2,0.73522,197
+box,odin-speed,3,0.706266,197
+box,odin-aggressive,3,0.699181,197
+box,rust-O(default make),3,0.729376,197
+box,rust-O3,3,0.658905,197
+box,rust-O3-native,3,0.573618,197
+box,odin-aggressive,4,0.555028,197
+box,rust-O(default make),4,0.578749,197
+box,rust-O3,4,0.570041,197
+box,rust-O3-native,4,0.553035,197
+box,odin-speed,4,0.516333,197
+box,odin-aggressive,5,0.488565,197
+box,odin-speed,5,0.475668,197
+box,rust-O3-native,5,0.553699,197
+box,rust-O3,5,0.553363,197
+box,rust-O(default make),5,0.568185,197
+box,rust-O(default make),6,0.587299,197
+box,odin-aggressive,6,0.482878,197
+box,odin-speed,6,0.475318,197
+box,rust-O3-native,6,0.539268,197
+box,rust-O3,6,0.562311,197
+box,rust-O3,7,0.602762,197
+box,rust-O(default make),7,0.558273,197
+box,odin-aggressive,7,0.529837,197
+box,odin-speed,7,0.521759,197
+box,rust-O3-native,7,0.615692,197
+box,rust-O3-native,8,0.646537,197
+box,rust-O3,8,0.708917,197
+box,rust-O(default make),8,0.635656,197
+box,odin-aggressive,8,0.579558,197
+box,odin-speed,8,0.657601,197
+box,odin-speed,9,0.589248,197
+box,rust-O3-native,9,0.603564,197
+box,rust-O3,9,0.562316,197
+box,rust-O(default make),9,0.567543,197
+box,odin-aggressive,9,0.489764,197
+box,rust-O(default make),10,0.578484,197
+box,rust-O3,10,0.544449,197
+box,rust-O3-native,10,0.64573,197
+box,odin-speed,10,0.504599,197
+box,odin-aggressive,10,0.558945,197
+box,rust-O3,11,0.850825,197
+box,rust-O3-native,11,0.624262,197
+box,odin-speed,11,0.525054,197
+box,odin-aggressive,11,0.485564,197
+box,rust-O(default make),11,0.559696,197
+box,rust-O3-native,12,0.539878,197
+box,odin-speed,12,0.480138,197
+box,odin-aggressive,12,0.509654,197
+box,rust-O(default make),12,0.621863,197
+box,rust-O3,12,0.582838,197
+box,odin-speed,13,0.586762,197
+box,odin-aggressive,13,0.576762,197
+box,rust-O(default make),13,0.585517,197
+box,rust-O3,13,0.55471,197
+box,rust-O3-native,13,0.527662,197
+box,odin-aggressive,14,0.481466,197
+box,rust-O(default make),14,0.531549,197
+box,rust-O3,14,0.565178,197
+box,rust-O3-native,14,0.629748,197
+box,odin-speed,14,0.502038,197
+box,odin-aggressive,15,0.483103,197
+box,odin-speed,15,0.472437,197
+box,rust-O3-native,15,0.548257,197
+box,rust-O3,15,0.530276,197
+box,rust-O(default make),15,0.585073,197
+box,rust-O(default make),16,0.678204,197
+box,odin-aggressive,16,0.539617,197
+box,odin-speed,16,0.504419,197
+box,rust-O3-native,16,0.544948,197
+box,rust-O3,16,0.524974,197
+box,rust-O3,17,0.524452,197
+box,rust-O(default make),17,0.58594,197
+box,odin-aggressive,17,0.541666,197
+box,odin-speed,17,0.512823,197
+box,rust-O3-native,17,0.555575,197
+box,rust-O3-native,18,0.534384,197
+box,rust-O3,18,0.527776,197
+box,rust-O(default make),18,0.519092,197
+box,odin-aggressive,18,0.468187,197
+box,odin-speed,18,0.550454,197
+box,odin-speed,19,0.527272,197
+box,rust-O3-native,19,0.898515,197
+box,rust-O3,19,0.64264,197
+box,rust-O(default make),19,0.564162,197
+box,odin-aggressive,19,0.608869,197
+box,rust-O(default make),20,0.575704,197
+box,rust-O3,20,0.572996,197
+box,rust-O3-native,20,0.543542,197
+box,odin-speed,20,0.487031,197
+box,odin-aggressive,20,0.450915,197
+box,rust-O3,21,0.543028,197
+box,rust-O3-native,21,0.539749,197
+box,odin-speed,21,0.469817,197
+box,odin-aggressive,21,0.524906,197
+box,rust-O(default make),21,0.537052,197
+box,rust-O3-native,22,0.645219,197
+box,odin-speed,22,0.502164,197
+box,odin-aggressive,22,0.580331,197
+box,rust-O(default make),22,0.577569,197
+box,rust-O3,22,0.531908,197
+box,odin-speed,23,0.496561,197
+box,odin-aggressive,23,0.483329,197
+box,rust-O(default make),23,0.857692,197
+box,rust-O3,23,0.81466,197
+box,rust-O3-native,23,0.691638,197
+box,odin-aggressive,24,0.51186,197
+box,rust-O(default make),24,0.621304,197
+box,rust-O3,24,0.59505,197
+box,rust-O3-native,24,0.730579,197
+box,odin-speed,24,0.596517,197
+box,odin-aggressive,25,0.510541,197
+box,odin-speed,25,0.578253,197
+box,rust-O3-native,25,0.720747,197
+box,rust-O3,25,0.871929,197
+box,rust-O(default make),25,0.609856,197
+box,rust-O(default make),26,0.659655,197
+box,odin-aggressive,26,0.505301,197
+box,odin-speed,26,0.596228,197
+box,rust-O3-native,26,0.581751,197
+box,rust-O3,26,0.570986,197
+box,rust-O3,27,0.617256,197
+box,rust-O(default make),27,0.56472,197
+box,odin-aggressive,27,0.482454,197
+box,odin-speed,27,0.477483,197
+box,rust-O3-native,27,0.554177,197
+box,rust-O3-native,28,0.516542,197
+box,rust-O3,28,0.858591,197
+box,rust-O(default make),28,0.732549,197
+box,odin-aggressive,28,0.500688,197
+box,odin-speed,28,0.472887,197
+box,odin-speed,29,0.447706,197
+box,rust-O3-native,29,0.579104,197
+box,rust-O3,29,0.58647,197
+box,rust-O(default make),29,0.547134,197
+box,odin-aggressive,29,0.572199,197
+box,rust-O(default make),30,0.600615,197
+box,rust-O3,30,0.563081,197
+box,rust-O3-native,30,0.531207,197
+box,odin-speed,30,0.473923,197
+box,odin-aggressive,30,0.460882,197
+box,rust-O3,31,0.557789,197
+box,rust-O3-native,31,0.579702,197
+box,odin-speed,31,0.519408,197
+box,odin-aggressive,31,0.478296,197
+box,rust-O(default make),31,0.565472,197
+box,rust-O3-native,32,0.551175,197
+box,odin-speed,32,0.48348,197
+box,odin-aggressive,32,0.47275,197
+box,rust-O(default make),32,0.594695,197
+box,rust-O3,32,0.615119,197
+box,odin-speed,33,0.510027,197
+box,odin-aggressive,33,0.484506,197
+box,rust-O(default make),33,0.57966,197
+box,rust-O3,33,0.587062,197
+box,rust-O3-native,33,0.565885,197
+box,odin-aggressive,34,0.542211,197
+box,rust-O(default make),34,0.626089,197
+box,rust-O3,34,0.554823,197
+box,rust-O3-native,34,0.529873,197
+box,odin-speed,34,0.507411,197
+box,odin-aggressive,35,0.459047,197
+box,odin-speed,35,0.456915,197
+box,rust-O3-native,35,0.549382,197
+box,rust-O3,35,0.54838,197
+box,rust-O(default make),35,0.535677,197
+box,rust-O(default make),36,0.523005,197
+box,odin-aggressive,36,0.503336,197
+box,odin-speed,36,0.461154,197
+box,rust-O3-native,36,0.52477,197
+box,rust-O3,36,0.579362,197
+box,rust-O3,37,0.723276,197
+box,rust-O(default make),37,0.608817,197
+box,odin-aggressive,37,0.523517,197
+box,odin-speed,37,0.562602,197
+box,rust-O3-native,37,0.583469,197
+box,rust-O3-native,38,0.558188,197
+box,rust-O3,38,0.517264,197
+box,rust-O(default make),38,0.544075,197
+box,odin-aggressive,38,0.477655,197
+box,odin-speed,38,0.596495,197
+box,odin-speed,39,0.511332,197
+box,rust-O3-native,39,0.54399,197
+box,rust-O3,39,0.53312,197
+box,rust-O(default make),39,0.516905,197
+box,odin-aggressive,39,0.488304,197
+box,rust-O(default make),40,0.612407,197
+box,rust-O3,40,0.586177,197
+box,rust-O3-native,40,0.544962,197
+box,odin-speed,40,0.486409,197
+box,odin-aggressive,40,0.460052,197
+box,rust-O3,41,0.533157,197
+box,rust-O3-native,41,0.548625,197
+box,odin-speed,41,0.966466,197
+box,odin-aggressive,41,0.500877,197
+box,rust-O(default make),41,0.669695,197
+box,rust-O3-native,42,0.562762,197
+box,odin-speed,42,0.499823,197
+box,odin-aggressive,42,0.463508,197
+box,rust-O(default make),42,0.543469,197
+box,rust-O3,42,0.631984,197
+box,odin-speed,43,0.516149,197
+box,odin-aggressive,43,0.489573,197
+box,rust-O(default make),43,0.539426,197
+box,rust-O3,43,0.550447,197
+box,rust-O3-native,43,0.541903,197
+box,odin-aggressive,44,0.463161,197
+box,rust-O(default make),44,0.536118,197
+box,rust-O3,44,0.577318,197
+box,rust-O3-native,44,0.562654,197
+box,odin-speed,44,0.485339,197
+box,odin-aggressive,45,0.468743,197
+box,odin-speed,45,0.456153,197
+box,rust-O3-native,45,0.536483,197
+box,rust-O3,45,0.532746,197
+box,rust-O(default make),45,0.683063,197
+box,rust-O(default make),46,0.566953,197
+box,odin-aggressive,46,0.527894,197
+box,odin-speed,46,0.537694,197
+box,rust-O3-native,46,0.559484,197
+box,rust-O3,46,0.550842,197
+box,rust-O3,47,0.544265,197
+box,rust-O(default make),47,0.551176,197
+box,odin-aggressive,47,0.503947,197
+box,odin-speed,47,0.555142,197
+box,rust-O3-native,47,0.584316,197
+box,rust-O3-native,48,0.595247,197
+box,rust-O3,48,0.567984,197
+box,rust-O(default make),48,0.564193,197
+box,odin-aggressive,48,0.512601,197
+box,odin-speed,48,0.555262,197
+box,odin-speed,49,0.578887,197
+box,rust-O3-native,49,0.568247,197
+box,rust-O3,49,0.552569,197
+box,rust-O(default make),49,0.546618,197
+box,odin-aggressive,49,0.491576,197
+box,rust-O(default make),50,0.574088,197
+box,rust-O3,50,0.674483,197
+box,rust-O3-native,50,0.594161,197
+box,odin-speed,50,0.513109,197
+box,odin-aggressive,50,0.506721,197
+box,rust-O3,51,0.557649,197
+box,rust-O3-native,51,0.541505,197
+box,odin-speed,51,0.6761,197
+box,odin-aggressive,51,0.550618,197
+box,rust-O(default make),51,0.604453,197
+box,rust-O3-native,52,0.599976,197
+box,odin-speed,52,0.529914,197
+box,odin-aggressive,52,0.484285,197
+box,rust-O(default make),52,0.551851,197
+box,rust-O3,52,0.55859,197
+box,odin-speed,53,0.505796,197
+box,odin-aggressive,53,0.534014,197
+box,rust-O(default make),53,0.635154,197
+box,rust-O3,53,0.593203,197
+box,rust-O3-native,53,0.575629,197
+box,odin-aggressive,54,0.596792,197
+box,rust-O(default make),54,0.80435,197
+box,rust-O3,54,0.562845,197
+box,rust-O3-native,54,0.562793,197
+box,odin-speed,54,0.532713,197
+box,odin-aggressive,55,0.504395,197
+box,odin-speed,55,0.490887,197
+box,rust-O3-native,55,0.573716,197
+box,rust-O3,55,0.574933,197
+box,rust-O(default make),55,0.684379,197
+box,rust-O(default make),56,0.582724,197
+box,odin-aggressive,56,0.497391,197
+box,odin-speed,56,0.484074,197
+box,rust-O3-native,56,0.541345,197
+box,rust-O3,56,0.539992,197
+box,rust-O3,57,0.527432,197
+box,rust-O(default make),57,0.544787,197
+box,odin-aggressive,57,0.481064,197
+box,odin-speed,57,0.481512,197
+box,rust-O3-native,57,0.533672,197
+box,rust-O3-native,58,0.533815,197
+box,rust-O3,58,0.534741,197
+box,rust-O(default make),58,0.531509,197
+box,odin-aggressive,58,0.801988,197
+box,odin-speed,58,0.528948,197
+box,odin-speed,59,0.696971,197
+box,rust-O3-native,59,0.608946,197
+box,rust-O3,59,0.659693,197
+box,rust-O(default make),59,0.571546,197
+box,odin-aggressive,59,0.496639,197
+box,rust-O(default make),60,0.585122,197
+box,rust-O3,60,0.564983,197
+box,rust-O3-native,60,0.547612,197
+box,odin-speed,60,0.4911,197
+box,odin-aggressive,60,0.467536,197
+box,rust-O3,61,0.538378,197
+box,rust-O3-native,61,0.575765,197
+box,odin-speed,61,0.590522,197
+box,odin-aggressive,61,0.508344,197
+box,rust-O(default make),61,0.564204,197
+box,rust-O3-native,62,0.726096,197
+box,odin-speed,62,0.660227,197
+box,odin-aggressive,62,0.564763,197
+box,rust-O(default make),62,0.659866,197
+box,rust-O3,62,0.604834,197
+box,odin-speed,63,0.535047,197
+box,odin-aggressive,63,0.586325,197
+box,rust-O(default make),63,0.601589,197
+box,rust-O3,63,0.586021,197
+box,rust-O3-native,63,0.557011,197
+box,odin-aggressive,64,0.4893,197
+box,rust-O(default make),64,0.630637,197
+box,rust-O3,64,0.58623,197
+box,rust-O3-native,64,0.82463,197
+box,odin-speed,64,0.605214,197
+box,odin-aggressive,65,0.556015,197
+box,odin-speed,65,0.50784,197
+box,rust-O3-native,65,0.553432,197
+box,rust-O3,65,0.636787,197
+box,rust-O(default make),65,0.588016,197
+box,rust-O(default make),66,0.558965,197
+box,odin-aggressive,66,0.496194,197
+box,odin-speed,66,0.46726,197
+box,rust-O3-native,66,0.533819,197
+box,rust-O3,66,0.768437,197
+box,rust-O3,67,0.625793,197
+box,rust-O(default make),67,0.573257,197
+box,odin-aggressive,67,0.497798,197
+box,odin-speed,67,0.475756,197
+box,rust-O3-native,67,0.545972,197
+box,rust-O3-native,68,0.531783,197
+box,rust-O3,68,0.55236,197
+box,rust-O(default make),68,0.602772,197
+box,odin-aggressive,68,0.522136,197
+box,odin-speed,68,0.524234,197
+box,odin-speed,69,0.534274,197
+box,rust-O3-native,69,0.56198,197
+box,rust-O3,69,0.563779,197
+box,rust-O(default make),69,0.562181,197
+box,odin-aggressive,69,0.518802,197
+box,rust-O(default make),70,0.662908,197
+box,rust-O3,70,0.571017,197
+box,rust-O3-native,70,0.557494,197
+box,odin-speed,70,0.496726,197
+box,odin-aggressive,70,0.472174,197
+box,rust-O3,71,0.735196,197
+box,rust-O3-native,71,0.609294,197
+box,odin-speed,71,0.531176,197
+box,odin-aggressive,71,0.505974,197
+box,rust-O(default make),71,0.559449,197
+box,rust-O3-native,72,0.550242,197
+box,odin-speed,72,0.48199,197
+box,odin-aggressive,72,0.476358,197
+box,rust-O(default make),72,0.600379,197
+box,rust-O3,72,0.572539,197
+box,odin-speed,73,0.519969,197
+box,odin-aggressive,73,0.475931,197
+box,rust-O(default make),73,0.558749,197
+box,rust-O3,73,0.550847,197
+box,rust-O3-native,73,0.533372,197
+box,odin-aggressive,74,0.48954,197
+box,rust-O(default make),74,0.595423,197
+box,rust-O3,74,0.565629,197
+box,rust-O3-native,74,0.545415,197
+box,odin-speed,74,0.480144,197
+box,odin-aggressive,75,0.473564,197
+box,odin-speed,75,0.465496,197
+box,rust-O3-native,75,0.722335,197
+box,rust-O3,75,0.657648,197
+box,rust-O(default make),75,0.58215,197
+box,rust-O(default make),76,0.661208,197
+box,odin-aggressive,76,0.58744,197
+box,odin-speed,76,0.504546,197
+box,rust-O3-native,76,0.565975,197
+box,rust-O3,76,0.54849,197
+box,rust-O3,77,0.587692,197
+box,rust-O(default make),77,0.578436,197
+box,odin-aggressive,77,0.571163,197
+box,odin-speed,77,0.576518,197
+box,rust-O3-native,77,0.601972,197
+box,rust-O3-native,78,0.555016,197
+box,rust-O3,78,0.782078,197
+box,rust-O(default make),78,0.645145,197
+box,odin-aggressive,78,0.54897,197
+box,odin-speed,78,0.526424,197
+box,odin-speed,79,0.54705,197
+box,rust-O3-native,79,0.580029,197
+box,rust-O3,79,0.57898,197
+box,rust-O(default make),79,0.57895,197
+box,odin-aggressive,79,0.49529,197
+box,rust-O(default make),80,0.603097,197
+box,rust-O3,80,0.563101,197
+box,rust-O3-native,80,0.555657,197
+box,odin-speed,80,0.488501,197
+box,odin-aggressive,80,0.465572,197
+box,rust-O3,81,0.55525,197
+box,rust-O3-native,81,0.593608,197
+box,odin-speed,81,0.552574,197
+box,odin-aggressive,81,0.507434,197
+box,rust-O(default make),81,0.580934,197
+box,rust-O3-native,82,0.579057,197
+box,odin-speed,82,0.502289,197
+box,odin-aggressive,82,0.693222,197
+box,rust-O(default make),82,0.611268,197
+box,rust-O3,82,0.592429,197
+box,odin-speed,83,0.533344,197
+box,odin-aggressive,83,0.542245,197
+box,rust-O(default make),83,0.614302,197
+box,rust-O3,83,0.605216,197
+box,rust-O3-native,83,0.607889,197
+box,odin-aggressive,84,0.503808,197
+box,rust-O(default make),84,0.600559,197
+box,rust-O3,84,0.607411,197
+box,rust-O3-native,84,0.595138,197
+box,odin-speed,84,0.515863,197
+box,odin-aggressive,85,0.486934,197
+box,odin-speed,85,0.517788,197
+box,rust-O3-native,85,0.607412,197
+box,rust-O3,85,0.591155,197
+box,rust-O(default make),85,0.589199,197
+box,rust-O(default make),86,0.583498,197
+box,odin-aggressive,86,0.511502,197
+box,odin-speed,86,0.493464,197
+box,rust-O3-native,86,0.599809,197
+box,rust-O3,86,0.601499,197
+box,rust-O3,87,0.59406,197
+box,rust-O(default make),87,0.592181,197
+box,odin-aggressive,87,0.511419,197
+box,odin-speed,87,0.5117,197
+box,rust-O3-native,87,0.553829,197
+box,rust-O3-native,88,0.557602,197
+box,rust-O3,88,0.582946,197
+box,rust-O(default make),88,0.603345,197
+box,odin-aggressive,88,0.510913,197
+box,odin-speed,88,0.485954,197
+box,odin-speed,89,0.484124,197
+box,rust-O3-native,89,0.555946,197
+box,rust-O3,89,0.606234,197
+box,rust-O(default make),89,0.576432,197
+box,odin-aggressive,89,0.508324,197
+box,rust-O(default make),90,0.579104,197
+box,rust-O3,90,0.616705,197
+box,rust-O3-native,90,0.570232,197
+box,odin-speed,90,0.510912,197
+box,odin-aggressive,90,0.533062,197
+box,rust-O3,91,0.609005,197
+box,rust-O3-native,91,0.569301,197
+box,odin-speed,91,0.617549,197
+box,odin-aggressive,91,0.492412,197
+box,rust-O(default make),91,0.583529,197
+box,rust-O3-native,92,0.551293,197
+box,odin-speed,92,0.531017,197
+box,odin-aggressive,92,0.51144,197
+box,rust-O(default make),92,0.578508,197
+box,rust-O3,92,0.609133,197
+box,odin-speed,93,0.546884,197
+box,odin-aggressive,93,0.527401,197
+box,rust-O(default make),93,0.565886,197
+box,rust-O3,93,0.538793,197
+box,rust-O3-native,93,0.574972,197
+box,odin-aggressive,94,0.513506,197
+box,rust-O(default make),94,0.590932,197
+box,rust-O3,94,0.824707,197
+box,rust-O3-native,94,0.744007,197
+box,odin-speed,94,0.533641,197
+box,odin-aggressive,95,0.52733,197
+box,odin-speed,95,0.514911,197
+box,rust-O3-native,95,0.856182,197
+box,rust-O3,95,0.631204,197
+box,rust-O(default make),95,0.58817,197
+box,rust-O(default make),96,0.584636,197
+box,odin-aggressive,96,0.631252,197
+box,odin-speed,96,0.541101,197
+box,rust-O3-native,96,0.648348,197
+box,rust-O3,96,0.613359,197
+box,rust-O3,97,0.551459,197
+box,rust-O(default make),97,0.537321,197
+box,odin-aggressive,97,0.530254,197
+box,odin-speed,97,0.531328,197
+box,rust-O3-native,97,0.57729,197
+box,rust-O3-native,98,0.675223,197
+box,rust-O3,98,0.591883,197
+box,rust-O(default make),98,0.582229,197
+box,odin-aggressive,98,0.497951,197
+box,odin-speed,98,0.481087,197
+box,odin-speed,99,0.460074,197
+box,rust-O3-native,99,0.594035,197
+box,rust-O3,99,0.578776,197
+box,rust-O(default make),99,0.83636,197
+box,odin-aggressive,99,0.506281,197
+box,rust-O(default make),100,0.610843,197
+box,rust-O3,100,0.568384,197
+box,rust-O3-native,100,0.593357,197
+box,odin-speed,100,0.490392,197
+box,odin-aggressive,100,0.506826,197
+frustum,rust-O3,1,0.616567,197
+frustum,rust-O3-native,1,0.602782,197
+frustum,odin-speed,1,0.601322,197
+frustum,odin-aggressive,1,0.531927,197
+frustum,rust-O(default make),1,0.567045,197
+frustum,rust-O3-native,2,0.561246,197
+frustum,odin-speed,2,0.505967,197
+frustum,odin-aggressive,2,0.591142,197
+frustum,rust-O(default make),2,0.578869,197
+frustum,rust-O3,2,0.617499,197
+frustum,odin-speed,3,0.514081,197
+frustum,odin-aggressive,3,0.473176,197
+frustum,rust-O(default make),3,0.539153,197
+frustum,rust-O3,3,0.547617,197
+frustum,rust-O3-native,3,0.588312,197
+frustum,odin-aggressive,4,0.530329,197
+frustum,rust-O(default make),4,0.606841,197
+frustum,rust-O3,4,0.604806,197
+frustum,rust-O3-native,4,0.595763,197
+frustum,odin-speed,4,0.505713,197
+frustum,odin-aggressive,5,0.528256,197
+frustum,odin-speed,5,0.559534,197
+frustum,rust-O3-native,5,0.603749,197
+frustum,rust-O3,5,0.619142,197
+frustum,rust-O(default make),5,0.621709,197
+frustum,rust-O(default make),6,0.609169,197
+frustum,odin-aggressive,6,0.573198,197
+frustum,odin-speed,6,0.574034,197
+frustum,rust-O3-native,6,0.580807,197
+frustum,rust-O3,6,0.562518,197
+frustum,rust-O3,7,0.58605,197
+frustum,rust-O(default make),7,0.608317,197
+frustum,odin-aggressive,7,0.512001,197
+frustum,odin-speed,7,0.516435,197
+frustum,rust-O3-native,7,0.588582,197
+frustum,rust-O3-native,8,0.565098,197
+frustum,rust-O3,8,0.578138,197
+frustum,rust-O(default make),8,0.566588,197
+frustum,odin-aggressive,8,0.488112,197
+frustum,odin-speed,8,0.489924,197
+frustum,odin-speed,9,0.46092,197
+frustum,rust-O3-native,9,0.560897,197
+frustum,rust-O3,9,0.681786,197
+frustum,rust-O(default make),9,0.608984,197
+frustum,odin-aggressive,9,0.580108,197
+frustum,rust-O(default make),10,0.582316,197
+frustum,rust-O3,10,0.556938,197
+frustum,rust-O3-native,10,0.544874,197
+frustum,odin-speed,10,0.502032,197
+frustum,odin-aggressive,10,0.535703,197
+frustum,rust-O3,11,0.577191,197
+frustum,rust-O3-native,11,0.596811,197
+frustum,odin-speed,11,0.511511,197
+frustum,odin-aggressive,11,0.508947,197
+frustum,rust-O(default make),11,0.589461,197
+frustum,rust-O3-native,12,0.608513,197
+frustum,odin-speed,12,0.511738,197
+frustum,odin-aggressive,12,0.550227,197
+frustum,rust-O(default make),12,0.605595,197
+frustum,rust-O3,12,0.578126,197
+frustum,odin-speed,13,0.497956,197
+frustum,odin-aggressive,13,0.474266,197
+frustum,rust-O(default make),13,0.54858,197
+frustum,rust-O3,13,0.623617,197
+frustum,rust-O3-native,13,0.575427,197
+frustum,odin-aggressive,14,0.523198,197
+frustum,rust-O(default make),14,0.568722,197
+frustum,rust-O3,14,0.563663,197
+frustum,rust-O3-native,14,0.597362,197
+frustum,odin-speed,14,0.520417,197
+frustum,odin-aggressive,15,0.608202,197
+frustum,odin-speed,15,0.501143,197
+frustum,rust-O3-native,15,0.554966,197
+frustum,rust-O3,15,0.581172,197
+frustum,rust-O(default make),15,0.597784,197
+frustum,rust-O(default make),16,0.62437,197
+frustum,odin-aggressive,16,0.517844,197
+frustum,odin-speed,16,0.505034,197
+frustum,rust-O3-native,16,0.576321,197
+frustum,rust-O3,16,0.585688,197
+frustum,rust-O3,17,0.577712,197
+frustum,rust-O(default make),17,0.554041,197
+frustum,odin-aggressive,17,0.486136,197
+frustum,odin-speed,17,0.475074,197
+frustum,rust-O3-native,17,0.592064,197
+frustum,rust-O3-native,18,0.580923,197
+frustum,rust-O3,18,0.597064,197
+frustum,rust-O(default make),18,0.596013,197
+frustum,odin-aggressive,18,0.499039,197
+frustum,odin-speed,18,0.484034,197
+frustum,odin-speed,19,0.472617,197
+frustum,rust-O3-native,19,0.552845,197
+frustum,rust-O3,19,0.577364,197
+frustum,rust-O(default make),19,0.596218,197
+frustum,odin-aggressive,19,0.508453,197
+frustum,rust-O(default make),20,0.603343,197
+frustum,rust-O3,20,0.543364,197
+frustum,rust-O3-native,20,0.584239,197
+frustum,odin-speed,20,0.490682,197
+frustum,odin-aggressive,20,0.480151,197
+frustum,rust-O3,21,0.592232,197
+frustum,rust-O3-native,21,0.568664,197
+frustum,odin-speed,21,0.489761,197
+frustum,odin-aggressive,21,0.458825,197
+frustum,rust-O(default make),21,0.553852,197
+frustum,rust-O3-native,22,0.587138,197
+frustum,odin-speed,22,0.497427,197
+frustum,odin-aggressive,22,0.634148,197
+frustum,rust-O(default make),22,0.610625,197
+frustum,rust-O3,22,0.577056,197
+frustum,odin-speed,23,0.723058,197
+frustum,odin-aggressive,23,0.493561,197
+frustum,rust-O(default make),23,0.562119,197
+frustum,rust-O3,23,0.552894,197
+frustum,rust-O3-native,23,0.765073,197
+frustum,odin-aggressive,24,0.497189,197
+frustum,rust-O(default make),24,0.572969,197
+frustum,rust-O3,24,0.556719,197
+frustum,rust-O3-native,24,0.538081,197
+frustum,odin-speed,24,0.509649,197
+frustum,odin-aggressive,25,0.567925,197
+frustum,odin-speed,25,0.573362,197
+frustum,rust-O3-native,25,0.54438,197
+frustum,rust-O3,25,0.52429,197
+frustum,rust-O(default make),25,0.520308,197
+frustum,rust-O(default make),26,0.529896,197
+frustum,odin-aggressive,26,0.469315,197
+frustum,odin-speed,26,0.460617,197
+frustum,rust-O3-native,26,0.547514,197
+frustum,rust-O3,26,0.565958,197
+frustum,rust-O3,27,0.558092,197
+frustum,rust-O(default make),27,0.570859,197
+frustum,odin-aggressive,27,0.485551,197
+frustum,odin-speed,27,0.469696,197
+frustum,rust-O3-native,27,0.519595,197
+frustum,rust-O3-native,28,0.536768,197
+frustum,rust-O3,28,0.552133,197
+frustum,rust-O(default make),28,0.585996,197
+frustum,odin-aggressive,28,0.47862,197
+frustum,odin-speed,28,0.46191,197
+frustum,odin-speed,29,0.500422,197
+frustum,rust-O3-native,29,0.638638,197
+frustum,rust-O3,29,0.620677,197
+frustum,rust-O(default make),29,0.846581,197
+frustum,odin-aggressive,29,0.53465,197
+frustum,rust-O(default make),30,0.587581,197
+frustum,rust-O3,30,0.565182,197
+frustum,rust-O3-native,30,0.544732,197
+frustum,odin-speed,30,0.520723,197
+frustum,odin-aggressive,30,0.491615,197
+frustum,rust-O3,31,0.574467,197
+frustum,rust-O3-native,31,0.541746,197
+frustum,odin-speed,31,0.503889,197
+frustum,odin-aggressive,31,0.477054,197
+frustum,rust-O(default make),31,0.528007,197
+frustum,rust-O3-native,32,0.525165,197
+frustum,odin-speed,32,0.477416,197
+frustum,odin-aggressive,32,0.489024,197
+frustum,rust-O(default make),32,0.633285,197
+frustum,rust-O3,32,0.559495,197
+frustum,odin-speed,33,0.514033,197
+frustum,odin-aggressive,33,0.553034,197
+frustum,rust-O(default make),33,0.562825,197
+frustum,rust-O3,33,0.552665,197
+frustum,rust-O3-native,33,0.559043,197
+frustum,odin-aggressive,34,0.537075,197
+frustum,rust-O(default make),34,0.563519,197
+frustum,rust-O3,34,0.571634,197
+frustum,rust-O3-native,34,0.608691,197
+frustum,odin-speed,34,0.590136,197
+frustum,odin-aggressive,35,0.56481,197
+frustum,odin-speed,35,0.552513,197
+frustum,rust-O3-native,35,0.844923,197
+frustum,rust-O3,35,0.567043,197
+frustum,rust-O(default make),35,0.57304,197
+frustum,rust-O(default make),36,0.572485,197
+frustum,odin-aggressive,36,0.486073,197
+frustum,odin-speed,36,0.45988,197
+frustum,rust-O3-native,36,0.546325,197
+frustum,rust-O3,36,0.576135,197
+frustum,rust-O3,37,0.544209,197
+frustum,rust-O(default make),37,0.547237,197
+frustum,odin-aggressive,37,0.482022,197
+frustum,odin-speed,37,0.468134,197
+frustum,rust-O3-native,37,0.525614,197
+frustum,rust-O3-native,38,0.561914,197
+frustum,rust-O3,38,0.583831,197
+frustum,rust-O(default make),38,0.579007,197
+frustum,odin-aggressive,38,0.510893,197
+frustum,odin-speed,38,0.49061,197
+frustum,odin-speed,39,0.474595,197
+frustum,rust-O3-native,39,0.576285,197
+frustum,rust-O3,39,0.541634,197
+frustum,rust-O(default make),39,0.574825,197
+frustum,odin-aggressive,39,0.544426,197
+frustum,rust-O(default make),40,0.57557,197
+frustum,rust-O3,40,0.563917,197
+frustum,rust-O3-native,40,0.548632,197
+frustum,odin-speed,40,0.475193,197
+frustum,odin-aggressive,40,0.455954,197
+frustum,rust-O3,41,0.535438,197
+frustum,rust-O3-native,41,0.543992,197
+frustum,odin-speed,41,0.689953,197
+frustum,odin-aggressive,41,0.508972,197
+frustum,rust-O(default make),41,0.597104,197
+frustum,rust-O3-native,42,0.594678,197
+frustum,odin-speed,42,0.52716,197
+frustum,odin-aggressive,42,0.735801,197
+frustum,rust-O(default make),42,0.727697,197
+frustum,rust-O3,42,0.636904,197
+frustum,odin-speed,43,0.690867,197
+frustum,odin-aggressive,43,0.553319,197
+frustum,rust-O(default make),43,0.589628,197
+frustum,rust-O3,43,0.564592,197
+frustum,rust-O3-native,43,0.623339,197
+frustum,odin-aggressive,44,0.525075,197
+frustum,rust-O(default make),44,0.583556,197
+frustum,rust-O3,44,0.651947,197
+frustum,rust-O3-native,44,0.585709,197
+frustum,odin-speed,44,0.518901,197
+frustum,odin-aggressive,45,0.51636,197
+frustum,odin-speed,45,0.507523,197
+frustum,rust-O3-native,45,0.57765,197
+frustum,rust-O3,45,0.552684,197
+frustum,rust-O(default make),45,0.566816,197
+frustum,rust-O(default make),46,0.553298,197
+frustum,odin-aggressive,46,0.498951,197
+frustum,odin-speed,46,0.480475,197
+frustum,rust-O3-native,46,0.606642,197
+frustum,rust-O3,46,0.653598,197
+frustum,rust-O3,47,0.610519,197
+frustum,rust-O(default make),47,0.669813,197
+frustum,odin-aggressive,47,0.512925,197
+frustum,odin-speed,47,0.49632,197
+frustum,rust-O3-native,47,0.564094,197
+frustum,rust-O3-native,48,0.576884,197
+frustum,rust-O3,48,0.571394,197
+frustum,rust-O(default make),48,0.618947,197
+frustum,odin-aggressive,48,0.53811,197
+frustum,odin-speed,48,0.58353,197
+frustum,odin-speed,49,0.556845,197
+frustum,rust-O3-native,49,0.583257,197
+frustum,rust-O3,49,0.611775,197
+frustum,rust-O(default make),49,0.597972,197
+frustum,odin-aggressive,49,0.519505,197
+frustum,rust-O(default make),50,0.572019,197
+frustum,rust-O3,50,0.560067,197
+frustum,rust-O3-native,50,0.555154,197
+frustum,odin-speed,50,0.511954,197
+frustum,odin-aggressive,50,0.507662,197
+frustum,rust-O3,51,0.594144,197
+frustum,rust-O3-native,51,0.609643,197
+frustum,odin-speed,51,0.522722,197
+frustum,odin-aggressive,51,0.498315,197
+frustum,rust-O(default make),51,0.553273,197
+frustum,rust-O3-native,52,0.590107,197
+frustum,odin-speed,52,0.522282,197
+frustum,odin-aggressive,52,0.476897,197
+frustum,rust-O(default make),52,0.54632,197
+frustum,rust-O3,52,0.541596,197
+frustum,odin-speed,53,0.479807,197
+frustum,odin-aggressive,53,0.503274,197
+frustum,rust-O(default make),53,0.580315,197
+frustum,rust-O3,53,0.549854,197
+frustum,rust-O3-native,53,0.684709,197
+frustum,odin-aggressive,54,0.538676,197
+frustum,rust-O(default make),54,0.820472,197
+frustum,rust-O3,54,0.595425,197
+frustum,rust-O3-native,54,0.549737,197
+frustum,odin-speed,54,0.478634,197
+frustum,odin-aggressive,55,0.52564,197
+frustum,odin-speed,55,0.49768,197
+frustum,rust-O3-native,55,0.57226,197
+frustum,rust-O3,55,0.558548,197
+frustum,rust-O(default make),55,0.543434,197
+frustum,rust-O(default make),56,0.5311,197
+frustum,odin-aggressive,56,0.511716,197
+frustum,odin-speed,56,0.468502,197
+frustum,rust-O3-native,56,0.552656,197
+frustum,rust-O3,56,0.555239,197
+frustum,rust-O3,57,0.754161,197
+frustum,rust-O(default make),57,0.635647,197
+frustum,odin-aggressive,57,0.483905,197
+frustum,odin-speed,57,0.471596,197
+frustum,rust-O3-native,57,0.529574,197
+frustum,rust-O3-native,58,0.544399,197
+frustum,rust-O3,58,0.75205,197
+frustum,rust-O(default make),58,0.553746,197
+frustum,odin-aggressive,58,0.453577,197
+frustum,odin-speed,58,0.51069,197
+frustum,odin-speed,59,0.477216,197
+frustum,rust-O3-native,59,0.558242,197
+frustum,rust-O3,59,0.55182,197
+frustum,rust-O(default make),59,0.557209,197
+frustum,odin-aggressive,59,0.511747,197
+frustum,rust-O(default make),60,0.570518,197
+frustum,rust-O3,60,0.591632,197
+frustum,rust-O3-native,60,0.534002,197
+frustum,odin-speed,60,0.457994,197
+frustum,odin-aggressive,60,0.454203,197
+frustum,rust-O3,61,0.5445,197
+frustum,rust-O3-native,61,0.516867,197
+frustum,odin-speed,61,0.502589,197
+frustum,odin-aggressive,61,0.473494,197
+frustum,rust-O(default make),61,0.548324,197
+frustum,rust-O3-native,62,0.521844,197
+frustum,odin-speed,62,0.470562,197
+frustum,odin-aggressive,62,0.477204,197
+frustum,rust-O(default make),62,0.559943,197
+frustum,rust-O3,62,0.548788,197
+frustum,odin-speed,63,0.489961,197
+frustum,odin-aggressive,63,0.453513,197
+frustum,rust-O(default make),63,0.556607,197
+frustum,rust-O3,63,0.532877,197
+frustum,rust-O3-native,63,0.526243,197
+frustum,odin-aggressive,64,0.557249,197
+frustum,rust-O(default make),64,0.580741,197
+frustum,rust-O3,64,0.56614,197
+frustum,rust-O3-native,64,0.588473,197
+frustum,odin-speed,64,0.675648,197
+frustum,odin-aggressive,65,0.554346,197
+frustum,odin-speed,65,0.501549,197
+frustum,rust-O3-native,65,0.542615,197
+frustum,rust-O3,65,0.573889,197
+frustum,rust-O(default make),65,0.557539,197
+frustum,rust-O(default make),66,0.540809,197
+frustum,odin-aggressive,66,0.471525,197
+frustum,odin-speed,66,0.46538,197
+frustum,rust-O3-native,66,0.546871,197
+frustum,rust-O3,66,0.576481,197
+frustum,rust-O3,67,0.572468,197
+frustum,rust-O(default make),67,0.546263,197
+frustum,odin-aggressive,67,0.476343,197
+frustum,odin-speed,67,0.463217,197
+frustum,rust-O3-native,67,0.535758,197
+frustum,rust-O3-native,68,0.519596,197
+frustum,rust-O3,68,0.528604,197
+frustum,rust-O(default make),68,0.879756,197
+frustum,odin-aggressive,68,0.572959,197
+frustum,odin-speed,68,0.511391,197
+frustum,odin-speed,69,0.666737,197
+frustum,rust-O3-native,69,0.581404,197
+frustum,rust-O3,69,0.575214,197
+frustum,rust-O(default make),69,0.565137,197
+frustum,odin-aggressive,69,0.492873,197
+frustum,rust-O(default make),70,0.561728,197
+frustum,rust-O3,70,0.755046,197
+frustum,rust-O3-native,70,0.543274,197
+frustum,odin-speed,70,0.485763,197
+frustum,odin-aggressive,70,0.464922,197
+frustum,rust-O3,71,0.538422,197
+frustum,rust-O3-native,71,0.529206,197
+frustum,odin-speed,71,0.510966,197
+frustum,odin-aggressive,71,0.506437,197
+frustum,rust-O(default make),71,0.548567,197
+frustum,rust-O3-native,72,0.528987,197
+frustum,odin-speed,72,0.467566,197
+frustum,odin-aggressive,72,0.45567,197
+frustum,rust-O(default make),72,0.603938,197
+frustum,rust-O3,72,0.573039,197
+frustum,odin-speed,73,0.504392,197
+frustum,odin-aggressive,73,0.533254,197
+frustum,rust-O(default make),73,0.637472,197
+frustum,rust-O3,73,0.685,197
+frustum,rust-O3-native,73,0.726554,197
+frustum,odin-aggressive,74,0.568724,197
+frustum,rust-O(default make),74,0.785075,197
+frustum,rust-O3,74,0.654883,197
+frustum,rust-O3-native,74,0.649392,197
+frustum,odin-speed,74,0.484472,197
+frustum,odin-aggressive,75,0.459058,197
+frustum,odin-speed,75,0.474041,197
+frustum,rust-O3-native,75,0.561277,197
+frustum,rust-O3,75,0.533724,197
+frustum,rust-O(default make),75,0.542506,197
+frustum,rust-O(default make),76,0.518596,197
+frustum,odin-aggressive,76,0.472972,197
+frustum,odin-speed,76,0.466088,197
+frustum,rust-O3-native,76,0.538096,197
+frustum,rust-O3,76,0.623876,197
+frustum,rust-O3,77,0.615349,197
+frustum,rust-O(default make),77,0.544251,197
+frustum,odin-aggressive,77,0.588295,197
+frustum,odin-speed,77,0.581454,197
+frustum,rust-O3-native,77,0.65878,197
+frustum,rust-O3-native,78,0.587626,197
+frustum,rust-O3,78,0.575839,197
+frustum,rust-O(default make),78,0.574929,197
+frustum,odin-aggressive,78,0.498709,197
+frustum,odin-speed,78,0.539653,197
+frustum,odin-speed,79,0.477767,197
+frustum,rust-O3-native,79,0.550181,197
+frustum,rust-O3,79,0.545888,197
+frustum,rust-O(default make),79,0.594126,197
+frustum,odin-aggressive,79,0.492438,197
+frustum,rust-O(default make),80,0.574959,197
+frustum,rust-O3,80,0.56911,197
+frustum,rust-O3-native,80,0.636272,197
+frustum,odin-speed,80,0.487314,197
+frustum,odin-aggressive,80,0.461243,197
+frustum,rust-O3,81,0.551167,197
+frustum,rust-O3-native,81,0.547602,197
+frustum,odin-speed,81,0.513888,197
+frustum,odin-aggressive,81,0.492204,197
+frustum,rust-O(default make),81,0.555618,197
+frustum,rust-O3-native,82,0.5364,197
+frustum,odin-speed,82,0.481841,197
+frustum,odin-aggressive,82,0.456269,197
+frustum,rust-O(default make),82,0.539905,197
+frustum,rust-O3,82,0.583366,197
+frustum,odin-speed,83,0.508469,197
+frustum,odin-aggressive,83,0.528135,197
+frustum,rust-O(default make),83,0.656614,197
+frustum,rust-O3,83,0.556076,197
+frustum,rust-O3-native,83,0.56254,197
+frustum,odin-aggressive,84,0.496053,197
+frustum,rust-O(default make),84,0.537708,197
+frustum,rust-O3,84,0.545459,197
+frustum,rust-O3-native,84,0.547244,197
+frustum,odin-speed,84,0.480617,197
+frustum,odin-aggressive,85,0.445233,197
+frustum,odin-speed,85,0.437286,197
+frustum,rust-O3-native,85,0.533799,197
+frustum,rust-O3,85,0.532582,197
+frustum,rust-O(default make),85,0.535676,197
+frustum,rust-O(default make),86,0.648283,197
+frustum,odin-aggressive,86,0.507804,197
+frustum,odin-speed,86,0.497374,197
+frustum,rust-O3-native,86,0.559327,197
+frustum,rust-O3,86,0.541056,197
+frustum,rust-O3,87,0.517237,197
+frustum,rust-O(default make),87,0.640123,197
+frustum,odin-aggressive,87,0.49478,197
+frustum,odin-speed,87,0.511784,197
+frustum,rust-O3-native,87,0.614936,197
+frustum,rust-O3-native,88,0.550721,197
+frustum,rust-O3,88,0.53536,197
+frustum,rust-O(default make),88,0.527086,197
+frustum,odin-aggressive,88,0.486357,197
+frustum,odin-speed,88,0.504518,197
+frustum,odin-speed,89,0.550232,197
+frustum,rust-O3-native,89,0.544524,197
+frustum,rust-O3,89,0.523245,197
+frustum,rust-O(default make),89,0.526006,197
+frustum,odin-aggressive,89,0.450351,197
+frustum,rust-O(default make),90,0.545556,197
+frustum,rust-O3,90,0.540269,197
+frustum,rust-O3-native,90,0.554114,197
+frustum,odin-speed,90,0.49296,197
+frustum,odin-aggressive,90,0.514567,197
+frustum,rust-O3,91,0.599875,197
+frustum,rust-O3-native,91,0.544092,197
+frustum,odin-speed,91,0.471045,197
+frustum,odin-aggressive,91,0.455571,197
+frustum,rust-O(default make),91,0.546789,197
+frustum,rust-O3-native,92,0.606811,197
+frustum,odin-speed,92,0.587006,197
+frustum,odin-aggressive,92,0.525587,197
+frustum,rust-O(default make),92,0.569119,197
+frustum,rust-O3,92,0.537634,197
+frustum,odin-speed,93,0.488014,197
+frustum,odin-aggressive,93,0.476837,197
+frustum,rust-O(default make),93,0.594389,197
+frustum,rust-O3,93,0.589066,197
+frustum,rust-O3-native,93,0.573046,197
+frustum,odin-aggressive,94,0.501593,197
+frustum,rust-O(default make),94,0.550467,197
+frustum,rust-O3,94,0.537467,197
+frustum,rust-O3-native,94,0.547334,197
+frustum,odin-speed,94,0.478633,197
+frustum,odin-aggressive,95,0.455612,197
+frustum,odin-speed,95,0.439943,197
+frustum,rust-O3-native,95,0.523171,197
+frustum,rust-O3,95,0.531315,197
+frustum,rust-O(default make),95,0.530133,197
+frustum,rust-O(default make),96,0.525368,197
+frustum,odin-aggressive,96,0.473035,197
+frustum,odin-speed,96,0.467731,197
+frustum,rust-O3-native,96,0.572949,197
+frustum,rust-O3,96,0.588676,197
+frustum,rust-O3,97,0.579049,197
+frustum,rust-O(default make),97,0.551643,197
+frustum,odin-aggressive,97,0.474759,197
+frustum,odin-speed,97,0.466254,197
+frustum,rust-O3-native,97,0.630408,197
+frustum,rust-O3-native,98,0.567518,197
+frustum,rust-O3,98,0.584473,197
+frustum,rust-O(default make),98,0.587161,197
+frustum,odin-aggressive,98,0.502494,197
+frustum,odin-speed,98,0.527896,197
+frustum,odin-speed,99,0.489704,197
+frustum,rust-O3-native,99,0.553922,197
+frustum,rust-O3,99,0.550982,197
+frustum,rust-O(default make),99,0.605947,197
+frustum,odin-aggressive,99,0.511237,197
+frustum,rust-O(default make),100,0.568889,197
+frustum,rust-O3,100,0.544651,197
+frustum,rust-O3-native,100,0.521864,197
+frustum,odin-speed,100,0.487514,197
+frustum,odin-aggressive,100,0.558288,197
+cyl,rust-O3,1,0.626285,7783
+cyl,rust-O3-native,1,0.705656,7783
+cyl,odin-speed,1,0.537476,7783
+cyl,odin-aggressive,1,0.55311,7783
+cyl,rust-O(default make),1,0.647275,7783
+cyl,rust-O3-native,2,0.613812,7783
+cyl,odin-speed,2,0.544682,7783
+cyl,odin-aggressive,2,0.623438,7783
+cyl,rust-O(default make),2,0.626685,7783
+cyl,rust-O3,2,0.648224,7783
+cyl,odin-speed,3,0.556691,7783
+cyl,odin-aggressive,3,0.543429,7783
+cyl,rust-O(default make),3,0.628529,7783
+cyl,rust-O3,3,0.658142,7783
+cyl,rust-O3-native,3,0.605428,7783
+cyl,odin-aggressive,4,0.58933,7783
+cyl,rust-O(default make),4,0.649266,7783
+cyl,rust-O3,4,0.608369,7783
+cyl,rust-O3-native,4,0.599233,7783
+cyl,odin-speed,4,0.523893,7783
+cyl,odin-aggressive,5,0.520118,7783
+cyl,odin-speed,5,0.540923,7783
+cyl,rust-O3-native,5,0.610836,7783
+cyl,rust-O3,5,0.594845,7783
+cyl,rust-O(default make),5,0.582501,7783
+cyl,rust-O(default make),6,0.575161,7783
+cyl,odin-aggressive,6,0.496653,7783
+cyl,odin-speed,6,0.545108,7783
+cyl,rust-O3-native,6,0.611347,7783
+cyl,rust-O3,6,0.638834,7783
+cyl,rust-O3,7,0.663633,7783
+cyl,rust-O(default make),7,0.666147,7783
+cyl,odin-aggressive,7,0.545161,7783
+cyl,odin-speed,7,0.653498,7783
+cyl,rust-O3-native,7,0.654517,7783
+cyl,rust-O3-native,8,0.628259,7783
+cyl,rust-O3,8,0.616414,7783
+cyl,rust-O(default make),8,0.642662,7783
+cyl,odin-aggressive,8,0.515824,7783
+cyl,odin-speed,8,0.512015,7783
+cyl,odin-speed,9,0.604304,7783
+cyl,rust-O3-native,9,0.61849,7783
+cyl,rust-O3,9,0.60866,7783
+cyl,rust-O(default make),9,0.657413,7783
+cyl,odin-aggressive,9,0.547176,7783
+cyl,rust-O(default make),10,0.648578,7783
+cyl,rust-O3,10,0.673682,7783
+cyl,rust-O3-native,10,0.618134,7783
+cyl,odin-speed,10,0.544826,7783
+cyl,odin-aggressive,10,0.528806,7783
+cyl,rust-O3,11,0.616546,7783
+cyl,rust-O3-native,11,0.624479,7783
+cyl,odin-speed,11,0.529574,7783
+cyl,odin-aggressive,11,0.543136,7783
+cyl,rust-O(default make),11,0.665622,7783
+cyl,rust-O3-native,12,0.627356,7783
+cyl,odin-speed,12,0.510547,7783
+cyl,odin-aggressive,12,0.605823,7783
+cyl,rust-O(default make),12,0.597286,7783
+cyl,rust-O3,12,0.586889,7783
+cyl,odin-speed,13,0.526907,7783
+cyl,odin-aggressive,13,0.535079,7783
+cyl,rust-O(default make),13,0.600279,7783
+cyl,rust-O3,13,0.581147,7783
+cyl,rust-O3-native,13,0.645194,7783
+cyl,odin-aggressive,14,0.551572,7783
+cyl,rust-O(default make),14,0.637714,7783
+cyl,rust-O3,14,0.620497,7783
+cyl,rust-O3-native,14,0.624264,7783
+cyl,odin-speed,14,0.551539,7783
+cyl,odin-aggressive,15,0.549501,7783
+cyl,odin-speed,15,0.587692,7783
+cyl,rust-O3-native,15,0.69789,7783
+cyl,rust-O3,15,0.665653,7783
+cyl,rust-O(default make),15,0.636951,7783
+cyl,rust-O(default make),16,0.629138,7783
+cyl,odin-aggressive,16,0.521464,7783
+cyl,odin-speed,16,0.531865,7783
+cyl,rust-O3-native,16,0.591873,7783
+cyl,rust-O3,16,0.576011,7783
+cyl,rust-O3,17,0.609674,7783
+cyl,rust-O(default make),17,0.608212,7783
+cyl,odin-aggressive,17,0.509088,7783
+cyl,odin-speed,17,0.534749,7783
+cyl,rust-O3-native,17,0.607213,7783
+cyl,rust-O3-native,18,0.587682,7783
+cyl,rust-O3,18,0.583149,7783
+cyl,rust-O(default make),18,0.596698,7783
+cyl,odin-aggressive,18,0.498742,7783
+cyl,odin-speed,18,0.498199,7783
+cyl,odin-speed,19,0.488176,7783
+cyl,rust-O3-native,19,0.616583,7783
+cyl,rust-O3,19,0.583598,7783
+cyl,rust-O(default make),19,0.585431,7783
+cyl,odin-aggressive,19,0.711172,7783
+cyl,rust-O(default make),20,0.640055,7783
+cyl,rust-O3,20,0.636193,7783
+cyl,rust-O3-native,20,0.616706,7783
+cyl,odin-speed,20,0.546473,7783
+cyl,odin-aggressive,20,0.574701,7783
+cyl,rust-O3,21,0.660401,7783
+cyl,rust-O3-native,21,0.638085,7783
+cyl,odin-speed,21,0.588044,7783
+cyl,odin-aggressive,21,0.526705,7783
+cyl,rust-O(default make),21,0.634147,7783
+cyl,rust-O3-native,22,0.612068,7783
+cyl,odin-speed,22,0.532944,7783
+cyl,odin-aggressive,22,0.502585,7783
+cyl,rust-O(default make),22,0.598517,7783
+cyl,rust-O3,22,0.616141,7783
+cyl,odin-speed,23,0.551189,7783
+cyl,odin-aggressive,23,0.568134,7783
+cyl,rust-O(default make),23,0.701783,7783
+cyl,rust-O3,23,0.687001,7783
+cyl,rust-O3-native,23,0.663737,7783
+cyl,odin-aggressive,24,0.526244,7783
+cyl,rust-O(default make),24,0.635163,7783
+cyl,rust-O3,24,0.624392,7783
+cyl,rust-O3-native,24,0.639015,7783
+cyl,odin-speed,24,0.53021,7783
+cyl,odin-aggressive,25,0.499575,7783
+cyl,odin-speed,25,0.501232,7783
+cyl,rust-O3-native,25,0.612701,7783
+cyl,rust-O3,25,0.634677,7783
+cyl,rust-O(default make),25,0.617079,7783
+cyl,rust-O(default make),26,0.585033,7783
+cyl,odin-aggressive,26,0.509102,7783
+cyl,odin-speed,26,0.50185,7783
+cyl,rust-O3-native,26,0.649859,7783
+cyl,rust-O3,26,0.586172,7783
+cyl,rust-O3,27,0.576282,7783
+cyl,rust-O(default make),27,0.573537,7783
+cyl,odin-aggressive,27,0.491316,7783
+cyl,odin-speed,27,0.539943,7783
+cyl,rust-O3-native,27,0.605038,7783
+cyl,rust-O3-native,28,0.644763,7783
+cyl,rust-O3,28,0.676601,7783
+cyl,rust-O(default make),28,0.647184,7783
+cyl,odin-aggressive,28,0.605275,7783
+cyl,odin-speed,28,0.557881,7783
+cyl,odin-speed,29,0.611761,7783
+cyl,rust-O3-native,29,0.654048,7783
+cyl,rust-O3,29,0.665107,7783
+cyl,rust-O(default make),29,0.624551,7783
+cyl,odin-aggressive,29,0.515049,7783
+cyl,rust-O(default make),30,0.61409,7783
+cyl,rust-O3,30,0.600749,7783
+cyl,rust-O3-native,30,0.574165,7783
+cyl,odin-speed,30,0.670968,7783
+cyl,odin-aggressive,30,0.55815,7783
+cyl,rust-O3,31,0.636388,7783
+cyl,rust-O3-native,31,0.661027,7783
+cyl,odin-speed,31,0.523768,7783
+cyl,odin-aggressive,31,0.489529,7783
+cyl,rust-O(default make),31,0.602191,7783
+cyl,rust-O3-native,32,0.65112,7783
+cyl,odin-speed,32,0.586429,7783
+cyl,odin-aggressive,32,0.525157,7783
+cyl,rust-O(default make),32,0.632399,7783
+cyl,rust-O3,32,0.616226,7783
+cyl,odin-speed,33,0.499549,7783
+cyl,odin-aggressive,33,0.487397,7783
+cyl,rust-O(default make),33,0.610627,7783
+cyl,rust-O3,33,0.635214,7783
+cyl,rust-O3-native,33,0.6134,7783
+cyl,odin-aggressive,34,0.508617,7783
+cyl,rust-O(default make),34,0.62382,7783
+cyl,rust-O3,34,0.72599,7783
+cyl,rust-O3-native,34,1.006142,7783
+cyl,odin-speed,34,0.553524,7783
+cyl,odin-aggressive,35,0.553423,7783
+cyl,odin-speed,35,0.536737,7783
+cyl,rust-O3-native,35,0.625702,7783
+cyl,rust-O3,35,0.750762,7783
+cyl,rust-O(default make),35,0.706562,7783
+cyl,rust-O(default make),36,0.697119,7783
+cyl,odin-aggressive,36,0.532255,7783
+cyl,odin-speed,36,0.539119,7783
+cyl,rust-O3-native,36,0.631102,7783
+cyl,rust-O3,36,0.606914,7783
+cyl,rust-O3,37,0.801332,7783
+cyl,rust-O(default make),37,0.612831,7783
+cyl,odin-aggressive,37,0.510072,7783
+cyl,odin-speed,37,0.616796,7783
+cyl,rust-O3-native,37,0.639218,7783
+cyl,rust-O3-native,38,0.645318,7783
+cyl,rust-O3,38,0.63749,7783
+cyl,rust-O(default make),38,0.623678,7783
+cyl,odin-aggressive,38,0.509742,7783
+cyl,odin-speed,38,0.536998,7783
+cyl,odin-speed,39,0.537323,7783
+cyl,rust-O3-native,39,0.615412,7783
+cyl,rust-O3,39,0.610506,7783
+cyl,rust-O(default make),39,0.657333,7783
+cyl,odin-aggressive,39,0.571517,7783
+cyl,rust-O(default make),40,0.623658,7783
+cyl,rust-O3,40,0.620145,7783
+cyl,rust-O3-native,40,0.634523,7783
+cyl,odin-speed,40,0.523393,7783
+cyl,odin-aggressive,40,0.518586,7783
+cyl,rust-O3,41,0.615354,7783
+cyl,rust-O3-native,41,0.672378,7783
+cyl,odin-speed,41,0.556443,7783
+cyl,odin-aggressive,41,0.511637,7783
+cyl,rust-O(default make),41,0.602448,7783
+cyl,rust-O3-native,42,0.604545,7783
+cyl,odin-speed,42,0.504941,7783
+cyl,odin-aggressive,42,0.503225,7783
+cyl,rust-O(default make),42,0.674362,7783
+cyl,rust-O3,42,0.607491,7783
+cyl,odin-speed,43,0.497269,7783
+cyl,odin-aggressive,43,0.483143,7783
+cyl,rust-O(default make),43,0.588062,7783
+cyl,rust-O3,43,0.584372,7783
+cyl,rust-O3-native,43,0.585682,7783
+cyl,odin-aggressive,44,0.554569,7783
+cyl,rust-O(default make),44,0.668176,7783
+cyl,rust-O3,44,0.673281,7783
+cyl,rust-O3-native,44,0.605117,7783
+cyl,odin-speed,44,0.519919,7783
+cyl,odin-aggressive,45,0.493064,7783
+cyl,odin-speed,45,0.491798,7783
+cyl,rust-O3-native,45,0.589858,7783
+cyl,rust-O3,45,0.591809,7783
+cyl,rust-O(default make),45,0.624909,7783
+cyl,rust-O(default make),46,0.676858,7783
+cyl,odin-aggressive,46,0.525209,7783
+cyl,odin-speed,46,0.6456,7783
+cyl,rust-O3-native,46,0.659941,7783
+cyl,rust-O3,46,0.671737,7783
+cyl,rust-O3,47,0.716628,7783
+cyl,rust-O(default make),47,0.641483,7783
+cyl,odin-aggressive,47,0.534194,7783
+cyl,odin-speed,47,0.531004,7783
+cyl,rust-O3-native,47,0.606432,7783
+cyl,rust-O3-native,48,0.637218,7783
+cyl,rust-O3,48,0.643298,7783
+cyl,rust-O(default make),48,0.637024,7783
+cyl,odin-aggressive,48,0.532214,7783
+cyl,odin-speed,48,0.522478,7783
+cyl,odin-speed,49,0.499238,7783
+cyl,rust-O3-native,49,0.617337,7783
+cyl,rust-O3,49,0.640637,7783
+cyl,rust-O(default make),49,0.616458,7783
+cyl,odin-aggressive,49,0.505703,7783
+cyl,rust-O(default make),50,0.678292,7783
+cyl,rust-O3,50,0.619988,7783
+cyl,rust-O3-native,50,0.648154,7783
+cyl,odin-speed,50,0.535837,7783
+cyl,odin-aggressive,50,0.551953,7783
+cyl,rust-O3,51,0.649714,7783
+cyl,rust-O3-native,51,0.633598,7783
+cyl,odin-speed,51,0.531537,7783
+cyl,odin-aggressive,51,0.491028,7783
+cyl,rust-O(default make),51,0.598404,7783
+cyl,rust-O3-native,52,0.667903,7783
+cyl,odin-speed,52,0.609026,7783
+cyl,odin-aggressive,52,0.540391,7783
+cyl,rust-O(default make),52,0.693259,7783
+cyl,rust-O3,52,0.629028,7783
+cyl,odin-speed,53,0.516933,7783
+cyl,odin-aggressive,53,0.494313,7783
+cyl,rust-O(default make),53,0.615446,7783
+cyl,rust-O3,53,0.640604,7783
+cyl,rust-O3-native,53,0.599013,7783
+cyl,odin-aggressive,54,0.50766,7783
+cyl,rust-O(default make),54,0.593494,7783
+cyl,rust-O3,54,0.598357,7783
+cyl,rust-O3-native,54,0.951978,7783
+cyl,odin-speed,54,0.544161,7783
+cyl,odin-aggressive,55,0.532867,7783
+cyl,odin-speed,55,0.608368,7783
+cyl,rust-O3-native,55,0.601611,7783
+cyl,rust-O3,55,0.588018,7783
+cyl,rust-O(default make),55,0.593293,7783
+cyl,rust-O(default make),56,0.638116,7783
+cyl,odin-aggressive,56,0.537696,7783
+cyl,odin-speed,56,0.514702,7783
+cyl,rust-O3-native,56,0.651535,7783
+cyl,rust-O3,56,0.668116,7783
+cyl,rust-O3,57,0.604978,7783
+cyl,rust-O(default make),57,0.792201,7783
+cyl,odin-aggressive,57,0.518697,7783
+cyl,odin-speed,57,0.561573,7783
+cyl,rust-O3-native,57,0.619003,7783
+cyl,rust-O3-native,58,0.612275,7783
+cyl,rust-O3,58,0.59364,7783
+cyl,rust-O(default make),58,0.591444,7783
+cyl,odin-aggressive,58,0.68575,7783
+cyl,odin-speed,58,0.547974,7783
+cyl,odin-speed,59,0.563632,7783
+cyl,rust-O3-native,59,0.638923,7783
+cyl,rust-O3,59,0.590323,7783
+cyl,rust-O(default make),59,0.581136,7783
+cyl,odin-aggressive,59,0.515051,7783
+cyl,rust-O(default make),60,0.575408,7783
+cyl,rust-O3,60,0.573964,7783
+cyl,rust-O3-native,60,0.584787,7783
+cyl,odin-speed,60,0.505728,7783
+cyl,odin-aggressive,60,0.479921,7783
+cyl,rust-O3,61,0.632131,7783
+cyl,rust-O3-native,61,0.60493,7783
+cyl,odin-speed,61,0.595143,7783
+cyl,odin-aggressive,61,0.547909,7783
+cyl,rust-O(default make),61,0.613301,7783
+cyl,rust-O3-native,62,0.703269,7783
+cyl,odin-speed,62,0.544202,7783
+cyl,odin-aggressive,62,0.536706,7783
+cyl,rust-O(default make),62,0.843968,7783
+cyl,rust-O3,62,0.638862,7783
+cyl,odin-speed,63,0.531029,7783
+cyl,odin-aggressive,63,0.493349,7783
+cyl,rust-O(default make),63,0.60105,7783
+cyl,rust-O3,63,0.597941,7783
+cyl,rust-O3-native,63,0.590653,7783
+cyl,odin-aggressive,64,0.512687,7783
+cyl,rust-O(default make),64,0.604095,7783
+cyl,rust-O3,64,0.64282,7783
+cyl,rust-O3-native,64,0.610097,7783
+cyl,odin-speed,64,0.516533,7783
+cyl,odin-aggressive,65,0.487183,7783
+cyl,odin-speed,65,0.49075,7783
+cyl,rust-O3-native,65,0.618388,7783
+cyl,rust-O3,65,0.603441,7783
+cyl,rust-O(default make),65,0.597568,7783
+cyl,rust-O(default make),66,0.578805,7783
+cyl,odin-aggressive,66,0.498352,7783
+cyl,odin-speed,66,0.483193,7783
+cyl,rust-O3-native,66,0.607381,7783
+cyl,rust-O3,66,0.664132,7783
+cyl,rust-O3,67,0.747644,7783
+cyl,rust-O(default make),67,0.684008,7783
+cyl,odin-aggressive,67,0.550749,7783
+cyl,odin-speed,67,0.570543,7783
+cyl,rust-O3-native,67,0.651291,7783
+cyl,rust-O3-native,68,0.663595,7783
+cyl,rust-O3,68,0.74304,7783
+cyl,rust-O(default make),68,0.672956,7783
+cyl,odin-aggressive,68,0.815281,7783
+cyl,odin-speed,68,0.569089,7783
+cyl,odin-speed,69,0.599032,7783
+cyl,rust-O3-native,69,0.664677,7783
+cyl,rust-O3,69,0.631222,7783
+cyl,rust-O(default make),69,0.61368,7783
+cyl,odin-aggressive,69,0.514558,7783
+cyl,rust-O(default make),70,0.614869,7783
+cyl,rust-O3,70,0.612371,7783
+cyl,rust-O3-native,70,0.647988,7783
+cyl,odin-speed,70,0.563442,7783
+cyl,odin-aggressive,70,0.541384,7783
+cyl,rust-O3,71,0.701996,7783
+cyl,rust-O3-native,71,0.626655,7783
+cyl,odin-speed,71,0.544948,7783
+cyl,odin-aggressive,71,0.520222,7783
+cyl,rust-O(default make),71,0.625019,7783
+cyl,rust-O3-native,72,0.632897,7783
+cyl,odin-speed,72,0.539216,7783
+cyl,odin-aggressive,72,0.518937,7783
+cyl,rust-O(default make),72,0.596772,7783
+cyl,rust-O3,72,0.579709,7783
+cyl,odin-speed,73,0.524286,7783
+cyl,odin-aggressive,73,0.609875,7783
+cyl,rust-O(default make),73,0.720724,7783
+cyl,rust-O3,73,0.675495,7783
+cyl,rust-O3-native,73,0.692873,7783
+cyl,odin-aggressive,74,0.514042,7783
+cyl,rust-O(default make),74,0.611032,7783
+cyl,rust-O3,74,0.605816,7783
+cyl,rust-O3-native,74,0.675471,7783
+cyl,odin-speed,74,0.50951,7783
+cyl,odin-aggressive,75,0.56168,7783
+cyl,odin-speed,75,0.53109,7783
+cyl,rust-O3-native,75,0.614866,7783
+cyl,rust-O3,75,0.666061,7783
+cyl,rust-O(default make),75,0.634465,7783
+cyl,rust-O(default make),76,0.652198,7783
+cyl,odin-aggressive,76,0.516612,7783
+cyl,odin-speed,76,0.51055,7783
+cyl,rust-O3-native,76,0.637637,7783
+cyl,rust-O3,76,0.637445,7783
+cyl,rust-O3,77,0.763929,7783
+cyl,rust-O(default make),77,0.691956,7783
+cyl,odin-aggressive,77,0.57294,7783
+cyl,odin-speed,77,0.568106,7783
+cyl,rust-O3-native,77,0.630725,7783
+cyl,rust-O3-native,78,0.572624,7783
+cyl,rust-O3,78,0.586762,7783
+cyl,rust-O(default make),78,0.607304,7783
+cyl,odin-aggressive,78,0.524064,7783
+cyl,odin-speed,78,0.562385,7783
+cyl,odin-speed,79,0.525457,7783
+cyl,rust-O3-native,79,0.598201,7783
+cyl,rust-O3,79,0.591727,7783
+cyl,rust-O(default make),79,0.671603,7783
+cyl,odin-aggressive,79,0.545786,7783
+cyl,rust-O(default make),80,0.653433,7783
+cyl,rust-O3,80,0.608243,7783
+cyl,rust-O3-native,80,0.600795,7783
+cyl,odin-speed,80,0.530534,7783
+cyl,odin-aggressive,80,0.51939,7783
+cyl,rust-O3,81,0.651246,7783
+cyl,rust-O3-native,81,0.622077,7783
+cyl,odin-speed,81,0.54717,7783
+cyl,odin-aggressive,81,0.571256,7783
+cyl,rust-O(default make),81,0.610244,7783
+cyl,rust-O3-native,82,0.719106,7783
+cyl,odin-speed,82,0.590549,7783
+cyl,odin-aggressive,82,0.545101,7783
+cyl,rust-O(default make),82,0.647235,7783
+cyl,rust-O3,82,0.620588,7783
+cyl,odin-speed,83,0.540974,7783
+cyl,odin-aggressive,83,0.564523,7783
+cyl,rust-O(default make),83,0.644821,7783
+cyl,rust-O3,83,0.683075,7783
+cyl,rust-O3-native,83,0.617444,7783
+cyl,odin-aggressive,84,0.51999,7783
+cyl,rust-O(default make),84,0.665264,7783
+cyl,rust-O3,84,0.651139,7783
+cyl,rust-O3-native,84,0.615964,7783
+cyl,odin-speed,84,0.547992,7783
+cyl,odin-aggressive,85,0.529107,7783
+cyl,odin-speed,85,0.559202,7783
+cyl,rust-O3-native,85,0.647592,7783
+cyl,rust-O3,85,0.61704,7783
+cyl,rust-O(default make),85,0.609424,7783
+cyl,rust-O(default make),86,0.589894,7783
+cyl,odin-aggressive,86,0.51482,7783
+cyl,odin-speed,86,0.529964,7783
+cyl,rust-O3-native,86,0.667541,7783
+cyl,rust-O3,86,0.658822,7783
+cyl,rust-O3,87,0.635422,7783
+cyl,rust-O(default make),87,0.589718,7783
+cyl,odin-aggressive,87,0.50182,7783
+cyl,odin-speed,87,0.56772,7783
+cyl,rust-O3-native,87,0.696549,7783
+cyl,rust-O3-native,88,0.650615,7783
+cyl,rust-O3,88,0.614732,7783
+cyl,rust-O(default make),88,0.602429,7783
+cyl,odin-aggressive,88,0.530751,7783
+cyl,odin-speed,88,0.508611,7783
+cyl,odin-speed,89,0.572908,7783
+cyl,rust-O3-native,89,0.628328,7783
+cyl,rust-O3,89,0.635857,7783
+cyl,rust-O(default make),89,0.692165,7783
+cyl,odin-aggressive,89,0.50228,7783
+cyl,rust-O(default make),90,0.680258,7783
+cyl,rust-O3,90,0.648686,7783
+cyl,rust-O3-native,90,0.650983,7783
+cyl,odin-speed,90,0.539547,7783
+cyl,odin-aggressive,90,0.547715,7783
+cyl,rust-O3,91,0.616549,7783
+cyl,rust-O3-native,91,0.640571,7783
+cyl,odin-speed,91,0.655397,7783
+cyl,odin-aggressive,91,0.531648,7783
+cyl,rust-O(default make),91,0.638883,7783
+cyl,rust-O3-native,92,0.611647,7783
+cyl,odin-speed,92,0.511216,7783
+cyl,odin-aggressive,92,0.48924,7783
+cyl,rust-O(default make),92,0.600212,7783
+cyl,rust-O3,92,0.589905,7783
+cyl,odin-speed,93,0.542295,7783
+cyl,odin-aggressive,93,0.525378,7783
+cyl,rust-O(default make),93,0.695602,7783
+cyl,rust-O3,93,0.615087,7783
+cyl,rust-O3-native,93,0.663178,7783
+cyl,odin-aggressive,94,0.509421,7783
+cyl,rust-O(default make),94,0.615181,7783
+cyl,rust-O3,94,0.616215,7783
+cyl,rust-O3-native,94,0.6527,7783
+cyl,odin-speed,94,0.530371,7783
+cyl,odin-aggressive,95,0.559268,7783
+cyl,odin-speed,95,0.552698,7783
+cyl,rust-O3-native,95,0.64659,7783
+cyl,rust-O3,95,0.605692,7783
+cyl,rust-O(default make),95,0.60452,7783
+cyl,rust-O(default make),96,0.673922,7783
+cyl,odin-aggressive,96,0.52387,7783
+cyl,odin-speed,96,0.515985,7783
+cyl,rust-O3-native,96,0.600786,7783
+cyl,rust-O3,96,0.609163,7783
+cyl,rust-O3,97,0.632429,7783
+cyl,rust-O(default make),97,0.637921,7783
+cyl,odin-aggressive,97,0.524581,7783
+cyl,odin-speed,97,0.523856,7783
+cyl,rust-O3-native,97,0.626068,7783
+cyl,rust-O3-native,98,0.631659,7783
+cyl,rust-O3,98,0.594965,7783
+cyl,rust-O(default make),98,0.625714,7783
+cyl,odin-aggressive,98,0.535836,7783
+cyl,odin-speed,98,0.546013,7783
+cyl,odin-speed,99,0.540798,7783
+cyl,rust-O3-native,99,0.592121,7783
+cyl,rust-O3,99,0.583063,7783
+cyl,rust-O(default make),99,0.595966,7783
+cyl,odin-aggressive,99,0.51728,7783
+cyl,rust-O(default make),100,0.62957,7783
+cyl,rust-O3,100,0.762738,7783
+cyl,rust-O3-native,100,0.639185,7783
+cyl,odin-speed,100,0.521132,7783
+cyl,odin-aggressive,100,0.490021,7783
+pipe,rust-O3,1,0.71217,22882
+pipe,rust-O3-native,1,0.746503,22882
+pipe,odin-speed,1,0.570569,22882
+pipe,odin-aggressive,1,0.573177,22882
+pipe,rust-O(default make),1,0.700523,22882
+pipe,rust-O3-native,2,0.696296,22882
+pipe,odin-speed,2,0.546193,22882
+pipe,odin-aggressive,2,0.598114,22882
+pipe,rust-O(default make),2,0.747382,22882
+pipe,rust-O3,2,0.72124,22882
+pipe,odin-speed,3,0.602857,22882
+pipe,odin-aggressive,3,0.562827,22882
+pipe,rust-O(default make),3,0.722455,22882
+pipe,rust-O3,3,0.712138,22882
+pipe,rust-O3-native,3,0.747625,22882
+pipe,odin-aggressive,4,0.562584,22882
+pipe,rust-O(default make),4,0.707406,22882
+pipe,rust-O3,4,0.70721,22882
+pipe,rust-O3-native,4,0.707162,22882
+pipe,odin-speed,4,0.576869,22882
+pipe,odin-aggressive,5,0.589558,22882
+pipe,odin-speed,5,0.574231,22882
+pipe,rust-O3-native,5,0.737779,22882
+pipe,rust-O3,5,0.706265,22882
+pipe,rust-O(default make),5,0.708951,22882
+pipe,rust-O(default make),6,0.70781,22882
+pipe,odin-aggressive,6,0.596495,22882
+pipe,odin-speed,6,0.572976,22882
+pipe,rust-O3-native,6,0.696702,22882
+pipe,rust-O3,6,0.687353,22882
+pipe,rust-O3,7,0.691297,22882
+pipe,rust-O(default make),7,0.693678,22882
+pipe,odin-aggressive,7,0.585045,22882
+pipe,odin-speed,7,0.594005,22882
+pipe,rust-O3-native,7,0.71772,22882
+pipe,rust-O3-native,8,0.700505,22882
+pipe,rust-O3,8,0.696012,22882
+pipe,rust-O(default make),8,0.710374,22882
+pipe,odin-aggressive,8,0.578002,22882
+pipe,odin-speed,8,0.559017,22882
+pipe,odin-speed,9,0.563173,22882
+pipe,rust-O3-native,9,0.707594,22882
+pipe,rust-O3,9,0.690093,22882
+pipe,rust-O(default make),9,0.71247,22882
+pipe,odin-aggressive,9,0.620785,22882
+pipe,rust-O(default make),10,0.741419,22882
+pipe,rust-O3,10,0.84516,22882
+pipe,rust-O3-native,10,0.736153,22882
+pipe,odin-speed,10,0.836167,22882
+pipe,odin-aggressive,10,0.653494,22882
+pipe,rust-O3,11,0.852055,22882
+pipe,rust-O3-native,11,0.829403,22882
+pipe,odin-speed,11,0.578035,22882
+pipe,odin-aggressive,11,0.542778,22882
+pipe,rust-O(default make),11,0.734346,22882
+pipe,rust-O3-native,12,0.76948,22882
+pipe,odin-speed,12,0.707254,22882
+pipe,odin-aggressive,12,0.649245,22882
+pipe,rust-O(default make),12,0.748074,22882
+pipe,rust-O3,12,0.781646,22882
+pipe,odin-speed,13,0.728318,22882
+pipe,odin-aggressive,13,2.621127,22882
+pipe,rust-O(default make),13,0.919555,22882
+pipe,rust-O3,13,0.83184,22882
+pipe,rust-O3-native,13,0.764134,22882
+pipe,odin-aggressive,14,0.645001,22882
+pipe,rust-O(default make),14,0.794772,22882
+pipe,rust-O3,14,0.726813,22882
+pipe,rust-O3-native,14,0.823789,22882
+pipe,odin-speed,14,0.667033,22882
+pipe,odin-aggressive,15,0.578949,22882
+pipe,odin-speed,15,0.60206,22882
+pipe,rust-O3-native,15,0.822926,22882
+pipe,rust-O3,15,1.129838,22882
+pipe,rust-O(default make),15,0.839162,22882
+pipe,rust-O(default make),16,0.789328,22882
+pipe,odin-aggressive,16,0.601309,22882
+pipe,odin-speed,16,0.663968,22882
+pipe,rust-O3-native,16,0.799101,22882
+pipe,rust-O3,16,0.7338,22882
+pipe,rust-O3,17,0.745834,22882
+pipe,rust-O(default make),17,0.745488,22882
+pipe,odin-aggressive,17,0.641608,22882
+pipe,odin-speed,17,0.643785,22882
+pipe,rust-O3-native,17,0.739251,22882
+pipe,rust-O3-native,18,0.75652,22882
+pipe,rust-O3,18,0.745485,22882
+pipe,rust-O(default make),18,0.713948,22882
+pipe,odin-aggressive,18,0.566797,22882
+pipe,odin-speed,18,0.566943,22882
+pipe,odin-speed,19,0.559769,22882
+pipe,rust-O3-native,19,0.722678,22882
+pipe,rust-O3,19,0.71618,22882
+pipe,rust-O(default make),19,0.728738,22882
+pipe,odin-aggressive,19,0.559156,22882
+pipe,rust-O(default make),20,0.700181,22882
+pipe,rust-O3,20,0.718021,22882
+pipe,rust-O3-native,20,0.752339,22882
+pipe,odin-speed,20,0.690863,22882
+pipe,odin-aggressive,20,0.56425,22882
+pipe,rust-O3,21,0.710065,22882
+pipe,rust-O3-native,21,0.757025,22882
+pipe,odin-speed,21,0.591316,22882
+pipe,odin-aggressive,21,0.571388,22882
+pipe,rust-O(default make),21,0.799952,22882
+pipe,rust-O3-native,22,0.742772,22882
+pipe,odin-speed,22,0.57615,22882
+pipe,odin-aggressive,22,0.556967,22882
+pipe,rust-O(default make),22,0.81052,22882
+pipe,rust-O3,22,0.74931,22882
+pipe,odin-speed,23,0.568854,22882
+pipe,odin-aggressive,23,0.664012,22882
+pipe,rust-O(default make),23,0.743209,22882
+pipe,rust-O3,23,0.750982,22882
+pipe,rust-O3-native,23,0.800607,22882
+pipe,odin-aggressive,24,0.598532,22882
+pipe,rust-O(default make),24,0.720442,22882
+pipe,rust-O3,24,0.761392,22882
+pipe,rust-O3-native,24,0.712368,22882
+pipe,odin-speed,24,0.576119,22882
+pipe,odin-aggressive,25,0.576477,22882
+pipe,odin-speed,25,0.562123,22882
+pipe,rust-O3-native,25,0.763815,22882
+pipe,rust-O3,25,0.703861,22882
+pipe,rust-O(default make),25,0.708622,22882
+pipe,rust-O(default make),26,0.770174,22882
+pipe,odin-aggressive,26,0.570501,22882
+pipe,odin-speed,26,0.597578,22882
+pipe,rust-O3-native,26,0.746986,22882
+pipe,rust-O3,26,0.693212,22882
+pipe,rust-O3,27,0.703098,22882
+pipe,rust-O(default make),27,0.729633,22882
+pipe,odin-aggressive,27,0.587717,22882
+pipe,odin-speed,27,0.566795,22882
+pipe,rust-O3-native,27,0.749844,22882
+pipe,rust-O3-native,28,0.815005,22882
+pipe,rust-O3,28,0.748705,22882
+pipe,rust-O(default make),28,0.733961,22882
+pipe,odin-aggressive,28,0.628361,22882
+pipe,odin-speed,28,0.54043,22882
+pipe,odin-speed,29,0.572271,22882
+pipe,rust-O3-native,29,0.719788,22882
+pipe,rust-O3,29,0.795572,22882
+pipe,rust-O(default make),29,0.724023,22882
+pipe,odin-aggressive,29,0.564812,22882
+pipe,rust-O(default make),30,0.76351,22882
+pipe,rust-O3,30,0.758177,22882
+pipe,rust-O3-native,30,0.835543,22882
+pipe,odin-speed,30,0.586956,22882
+pipe,odin-aggressive,30,0.564781,22882
+pipe,rust-O3,31,0.736174,22882
+pipe,rust-O3-native,31,0.739214,22882
+pipe,odin-speed,31,0.554183,22882
+pipe,odin-aggressive,31,0.547753,22882
+pipe,rust-O(default make),31,0.720883,22882
+pipe,rust-O3-native,32,0.729808,22882
+pipe,odin-speed,32,0.577365,22882
+pipe,odin-aggressive,32,0.596983,22882
+pipe,rust-O(default make),32,0.721748,22882
+pipe,rust-O3,32,0.765299,22882
+pipe,odin-speed,33,0.654829,22882
+pipe,odin-aggressive,33,0.601887,22882
+pipe,rust-O(default make),33,0.769353,22882
+pipe,rust-O3,33,0.71488,22882
+pipe,rust-O3-native,33,0.718827,22882
+pipe,odin-aggressive,34,0.550965,22882
+pipe,rust-O(default make),34,0.712256,22882
+pipe,rust-O3,34,0.697782,22882
+pipe,rust-O3-native,34,0.689682,22882
+pipe,odin-speed,34,0.555945,22882
+pipe,odin-aggressive,35,0.535799,22882
+pipe,odin-speed,35,0.532683,22882
+pipe,rust-O3-native,35,0.753784,22882
+pipe,rust-O3,35,0.743589,22882
+pipe,rust-O(default make),35,0.746411,22882
+pipe,rust-O(default make),36,0.725665,22882
+pipe,odin-aggressive,36,0.562426,22882
+pipe,odin-speed,36,0.548554,22882
+pipe,rust-O3-native,36,0.704724,22882
+pipe,rust-O3,36,0.709017,22882
+pipe,rust-O3,37,0.71553,22882
+pipe,rust-O(default make),37,0.740178,22882
+pipe,odin-aggressive,37,0.575817,22882
+pipe,odin-speed,37,0.54915,22882
+pipe,rust-O3-native,37,0.721064,22882
+pipe,rust-O3-native,38,0.749916,22882
+pipe,rust-O3,38,0.789538,22882
+pipe,rust-O(default make),38,0.69662,22882
+pipe,odin-aggressive,38,0.552093,22882
+pipe,odin-speed,38,0.543163,22882
+pipe,odin-speed,39,0.543075,22882
+pipe,rust-O3-native,39,0.728607,22882
+pipe,rust-O3,39,0.722063,22882
+pipe,rust-O(default make),39,0.703437,22882
+pipe,odin-aggressive,39,0.528495,22882
+pipe,rust-O(default make),40,0.692785,22882
+pipe,rust-O3,40,0.825635,22882
+pipe,rust-O3-native,40,0.70945,22882
+pipe,odin-speed,40,0.546813,22882
+pipe,odin-aggressive,40,0.532391,22882
+pipe,rust-O3,41,0.689388,22882
+pipe,rust-O3-native,41,0.686979,22882
+pipe,odin-speed,41,0.541518,22882
+pipe,odin-aggressive,41,0.585143,22882
+pipe,rust-O(default make),41,0.73923,22882
+pipe,rust-O3-native,42,0.810223,22882
+pipe,odin-speed,42,0.544333,22882
+pipe,odin-aggressive,42,0.528631,22882
+pipe,rust-O(default make),42,0.693894,22882
+pipe,rust-O3,42,0.792228,22882
+pipe,odin-speed,43,0.568215,22882
+pipe,odin-aggressive,43,0.611266,22882
+pipe,rust-O(default make),43,0.794641,22882
+pipe,rust-O3,43,0.797091,22882
+pipe,rust-O3-native,43,0.725377,22882
+pipe,odin-aggressive,44,0.554686,22882
+pipe,rust-O(default make),44,0.719632,22882
+pipe,rust-O3,44,0.717042,22882
+pipe,rust-O3-native,44,0.705352,22882
+pipe,odin-speed,44,0.568374,22882
+pipe,odin-aggressive,45,0.553268,22882
+pipe,odin-speed,45,0.586977,22882
+pipe,rust-O3-native,45,0.737314,22882
+pipe,rust-O3,45,0.718178,22882
+pipe,rust-O(default make),45,0.689986,22882
+pipe,rust-O(default make),46,0.683533,22882
+pipe,odin-aggressive,46,0.72636,22882
+pipe,odin-speed,46,0.585281,22882
+pipe,rust-O3-native,46,0.7206,22882
+pipe,rust-O3,46,0.730614,22882
+pipe,rust-O3,47,0.701928,22882
+pipe,rust-O(default make),47,0.683768,22882
+pipe,odin-aggressive,47,0.57199,22882
+pipe,odin-speed,47,0.555658,22882
+pipe,rust-O3-native,47,0.741505,22882
+pipe,rust-O3-native,48,0.718772,22882
+pipe,rust-O3,48,0.70637,22882
+pipe,rust-O(default make),48,0.681669,22882
+pipe,odin-aggressive,48,0.559305,22882
+pipe,odin-speed,48,0.540324,22882
+pipe,odin-speed,49,0.52086,22882
+pipe,rust-O3-native,49,0.701872,22882
+pipe,rust-O3,49,0.687183,22882
+pipe,rust-O(default make),49,0.686276,22882
+pipe,odin-aggressive,49,0.538352,22882
+pipe,rust-O(default make),50,0.691929,22882
+pipe,rust-O3,50,0.760011,22882
+pipe,rust-O3-native,50,0.795947,22882
+pipe,odin-speed,50,0.621968,22882
+pipe,odin-aggressive,50,0.563714,22882
+pipe,rust-O3,51,0.945086,22882
+pipe,rust-O3-native,51,0.724876,22882
+pipe,odin-speed,51,0.586769,22882
+pipe,odin-aggressive,51,0.564371,22882
+pipe,rust-O(default make),51,0.703977,22882
+pipe,rust-O3-native,52,0.702076,22882
+pipe,odin-speed,52,0.571934,22882
+pipe,odin-aggressive,52,0.63744,22882
+pipe,rust-O(default make),52,0.705886,22882
+pipe,rust-O3,52,0.774946,22882
+pipe,odin-speed,53,0.559226,22882
+pipe,odin-aggressive,53,0.55098,22882
+pipe,rust-O(default make),53,0.698067,22882
+pipe,rust-O3,53,0.683839,22882
+pipe,rust-O3-native,53,0.749482,22882
+pipe,odin-aggressive,54,0.571988,22882
+pipe,rust-O(default make),54,0.693439,22882
+pipe,rust-O3,54,0.695085,22882
+pipe,rust-O3-native,54,0.693694,22882
+pipe,odin-speed,54,0.595716,22882
+pipe,odin-aggressive,55,0.56609,22882
+pipe,odin-speed,55,0.618451,22882
+pipe,rust-O3-native,55,0.751976,22882
+pipe,rust-O3,55,0.725334,22882
+pipe,rust-O(default make),55,0.719847,22882
+pipe,rust-O(default make),56,0.719167,22882
+pipe,odin-aggressive,56,0.559739,22882
+pipe,odin-speed,56,0.578229,22882
+pipe,rust-O3-native,56,0.786564,22882
+pipe,rust-O3,56,0.749743,22882
+pipe,rust-O3,57,0.752606,22882
+pipe,rust-O(default make),57,0.739434,22882
+pipe,odin-aggressive,57,0.564127,22882
+pipe,odin-speed,57,0.589181,22882
+pipe,rust-O3-native,57,0.721167,22882
+pipe,rust-O3-native,58,0.709415,22882
+pipe,rust-O3,58,0.707635,22882
+pipe,rust-O(default make),58,0.696446,22882
+pipe,odin-aggressive,58,0.565036,22882
+pipe,odin-speed,58,0.553733,22882
+pipe,odin-speed,59,0.536359,22882
+pipe,rust-O3-native,59,0.693527,22882
+pipe,rust-O3,59,0.694091,22882
+pipe,rust-O(default make),59,0.794306,22882
+pipe,odin-aggressive,59,0.653242,22882
+pipe,rust-O(default make),60,0.803782,22882
+pipe,rust-O3,60,0.734682,22882
+pipe,rust-O3-native,60,0.716835,22882
+pipe,odin-speed,60,0.586345,22882
+pipe,odin-aggressive,60,0.592456,22882
+pipe,rust-O3,61,0.748246,22882
+pipe,rust-O3-native,61,0.740298,22882
+pipe,odin-speed,61,0.547599,22882
+pipe,odin-aggressive,61,0.537479,22882
+pipe,rust-O(default make),61,0.731826,22882
+pipe,rust-O3-native,62,0.748412,22882
+pipe,odin-speed,62,0.837226,22882
+pipe,odin-aggressive,62,0.553578,22882
+pipe,rust-O(default make),62,0.714643,22882
+pipe,rust-O3,62,0.718654,22882
+pipe,odin-speed,63,0.589818,22882
+pipe,odin-aggressive,63,0.572087,22882
+pipe,rust-O(default make),63,0.775576,22882
+pipe,rust-O3,63,0.780758,22882
+pipe,rust-O3-native,63,0.737175,22882
+pipe,odin-aggressive,64,0.552511,22882
+pipe,rust-O(default make),64,0.710363,22882
+pipe,rust-O3,64,0.737267,22882
+pipe,rust-O3-native,64,0.735354,22882
+pipe,odin-speed,64,0.566802,22882
+pipe,odin-aggressive,65,0.572156,22882
+pipe,odin-speed,65,0.546827,22882
+pipe,rust-O3-native,65,0.747083,22882
+pipe,rust-O3,65,0.720695,22882
+pipe,rust-O(default make),65,0.706883,22882
+pipe,rust-O(default make),66,0.677496,22882
+pipe,odin-aggressive,66,0.544789,22882
+pipe,odin-speed,66,0.543686,22882
+pipe,rust-O3-native,66,0.727561,22882
+pipe,rust-O3,66,0.735121,22882
+pipe,rust-O3,67,0.757199,22882
+pipe,rust-O(default make),67,0.755247,22882
+pipe,odin-aggressive,67,0.575661,22882
+pipe,odin-speed,67,0.566274,22882
+pipe,rust-O3-native,67,0.724997,22882
+pipe,rust-O3-native,68,0.773471,22882
+pipe,rust-O3,68,0.717935,22882
+pipe,rust-O(default make),68,0.714871,22882
+pipe,odin-aggressive,68,0.656966,22882
+pipe,odin-speed,68,0.590897,22882
+pipe,odin-speed,69,0.562577,22882
+pipe,rust-O3-native,69,0.758924,22882
+pipe,rust-O3,69,0.735752,22882
+pipe,rust-O(default make),69,0.703523,22882
+pipe,odin-aggressive,69,0.553244,22882
+pipe,rust-O(default make),70,0.747019,22882
+pipe,rust-O3,70,0.726172,22882
+pipe,rust-O3-native,70,0.744015,22882
+pipe,odin-speed,70,0.551004,22882
+pipe,odin-aggressive,70,0.652768,22882
+pipe,rust-O3,71,0.745532,22882
+pipe,rust-O3-native,71,0.718282,22882
+pipe,odin-speed,71,0.581517,22882
+pipe,odin-aggressive,71,0.580852,22882
+pipe,rust-O(default make),71,0.710013,22882
+pipe,rust-O3-native,72,0.731844,22882
+pipe,odin-speed,72,0.565488,22882
+pipe,odin-aggressive,72,0.548747,22882
+pipe,rust-O(default make),72,0.764712,22882
+pipe,rust-O3,72,0.710544,22882
+pipe,odin-speed,73,0.559102,22882
+pipe,odin-aggressive,73,0.555969,22882
+pipe,rust-O(default make),73,0.708873,22882
+pipe,rust-O3,73,0.730408,22882
+pipe,rust-O3-native,73,0.766442,22882
+pipe,odin-aggressive,74,0.572498,22882
+pipe,rust-O(default make),74,0.699373,22882
+pipe,rust-O3,74,0.690071,22882
+pipe,rust-O3-native,74,0.695093,22882
+pipe,odin-speed,74,0.5589,22882
+pipe,odin-aggressive,75,0.639395,22882
+pipe,odin-speed,75,0.561849,22882
+pipe,rust-O3-native,75,0.700382,22882
+pipe,rust-O3,75,0.694761,22882
+pipe,rust-O(default make),75,0.685594,22882
+pipe,rust-O(default make),76,0.694321,22882
+pipe,odin-aggressive,76,0.647089,22882
+pipe,odin-speed,76,0.591534,22882
+pipe,rust-O3-native,76,0.714562,22882
+pipe,rust-O3,76,0.700843,22882
+pipe,rust-O3,77,0.677902,22882
+pipe,rust-O(default make),77,0.691007,22882
+pipe,odin-aggressive,77,0.589188,22882
+pipe,odin-speed,77,0.619875,22882
+pipe,rust-O3-native,77,0.724523,22882
+pipe,rust-O3-native,78,0.729247,22882
+pipe,rust-O3,78,0.759915,22882
+pipe,rust-O(default make),78,0.814659,22882
+pipe,odin-aggressive,78,0.570096,22882
+pipe,odin-speed,78,0.609221,22882
+pipe,odin-speed,79,0.592464,22882
+pipe,rust-O3-native,79,0.749953,22882
+pipe,rust-O3,79,0.704365,22882
+pipe,rust-O(default make),79,0.717078,22882
+pipe,odin-aggressive,79,0.556597,22882
+pipe,rust-O(default make),80,0.753578,22882
+pipe,rust-O3,80,0.715888,22882
+pipe,rust-O3-native,80,0.70699,22882
+pipe,odin-speed,80,0.601767,22882
+pipe,odin-aggressive,80,0.602076,22882
+pipe,rust-O3,81,0.75269,22882
+pipe,rust-O3-native,81,0.708248,22882
+pipe,odin-speed,81,0.590346,22882
+pipe,odin-aggressive,81,0.571597,22882
+pipe,rust-O(default make),81,0.736331,22882
+pipe,rust-O3-native,82,0.728088,22882
+pipe,odin-speed,82,0.589612,22882
+pipe,odin-aggressive,82,0.557658,22882
+pipe,rust-O(default make),82,0.771129,22882
+pipe,rust-O3,82,0.775418,22882
+pipe,odin-speed,83,0.598745,22882
+pipe,odin-aggressive,83,0.641689,22882
+pipe,rust-O(default make),83,0.755998,22882
+pipe,rust-O3,83,0.749353,22882
+pipe,rust-O3-native,83,0.724464,22882
+pipe,odin-aggressive,84,0.577161,22882
+pipe,rust-O(default make),84,0.760281,22882
+pipe,rust-O3,84,0.736157,22882
+pipe,rust-O3-native,84,0.71827,22882
+pipe,odin-speed,84,0.585322,22882
+pipe,odin-aggressive,85,0.571716,22882
+pipe,odin-speed,85,0.559083,22882
+pipe,rust-O3-native,85,0.703655,22882
+pipe,rust-O3,85,0.836364,22882
+pipe,rust-O(default make),85,0.731186,22882
+pipe,rust-O(default make),86,0.707476,22882
+pipe,odin-aggressive,86,0.554251,22882
+pipe,odin-speed,86,0.642425,22882
+pipe,rust-O3-native,86,0.834447,22882
+pipe,rust-O3,86,0.729292,22882
+pipe,rust-O3,87,0.716862,22882
+pipe,rust-O(default make),87,0.774931,22882
+pipe,odin-aggressive,87,0.623772,22882
+pipe,odin-speed,87,0.659797,22882
+pipe,rust-O3-native,87,0.78852,22882
+pipe,rust-O3-native,88,0.776632,22882
+pipe,rust-O3,88,0.761987,22882
+pipe,rust-O(default make),88,0.723744,22882
+pipe,odin-aggressive,88,0.644866,22882
+pipe,odin-speed,88,0.562495,22882
+pipe,odin-speed,89,0.568131,22882
+pipe,rust-O3-native,89,0.779582,22882
+pipe,rust-O3,89,0.733671,22882
+pipe,rust-O(default make),89,0.71501,22882
+pipe,odin-aggressive,89,0.546331,22882
+pipe,rust-O(default make),90,0.698213,22882
+pipe,rust-O3,90,0.724345,22882
+pipe,rust-O3-native,90,0.728933,22882
+pipe,odin-speed,90,0.652954,22882
+pipe,odin-aggressive,90,0.564892,22882
+pipe,rust-O3,91,0.712848,22882
+pipe,rust-O3-native,91,0.826341,22882
+pipe,odin-speed,91,0.575231,22882
+pipe,odin-aggressive,91,0.562154,22882
+pipe,rust-O(default make),91,0.697137,22882
+pipe,rust-O3-native,92,0.739548,22882
+pipe,odin-speed,92,0.601404,22882
+pipe,odin-aggressive,92,0.562541,22882
+pipe,rust-O(default make),92,0.707303,22882
+pipe,rust-O3,92,0.734213,22882
+pipe,odin-speed,93,0.55641,22882
+pipe,odin-aggressive,93,0.539783,22882
+pipe,rust-O(default make),93,0.692197,22882
+pipe,rust-O3,93,0.741201,22882
+pipe,rust-O3-native,93,0.774016,22882
+pipe,odin-aggressive,94,0.65769,22882
+pipe,rust-O(default make),94,0.757077,22882
+pipe,rust-O3,94,0.763003,22882
+pipe,rust-O3-native,94,0.80823,22882
+pipe,odin-speed,94,0.575265,22882
+pipe,odin-aggressive,95,0.565048,22882
+pipe,odin-speed,95,0.58481,22882
+pipe,rust-O3-native,95,0.749444,22882
+pipe,rust-O3,95,0.725429,22882
+pipe,rust-O(default make),95,0.691238,22882
+pipe,rust-O(default make),96,0.708485,22882
+pipe,odin-aggressive,96,0.570285,22882
+pipe,odin-speed,96,0.605064,22882
+pipe,rust-O3-native,96,0.74804,22882
+pipe,rust-O3,96,0.713568,22882
+pipe,rust-O3,97,0.797301,22882
+pipe,rust-O(default make),97,0.78906,22882
+pipe,odin-aggressive,97,0.538975,22882
+pipe,odin-speed,97,0.593053,22882
+pipe,rust-O3-native,97,0.716625,22882
+pipe,rust-O3-native,98,0.725862,22882
+pipe,rust-O3,98,0.719738,22882
+pipe,rust-O(default make),98,0.719085,22882
+pipe,odin-aggressive,98,0.540813,22882
+pipe,odin-speed,98,0.657209,22882
+pipe,odin-speed,99,0.574797,22882
+pipe,rust-O3-native,99,0.710864,22882
+pipe,rust-O3,99,0.711541,22882
+pipe,rust-O(default make),99,0.705646,22882
+pipe,odin-aggressive,99,0.574114,22882
+pipe,rust-O(default make),100,0.732258,22882
+pipe,rust-O3,100,0.832249,22882
+pipe,rust-O3-native,100,0.725684,22882
+pipe,odin-speed,100,0.581332,22882
+pipe,odin-aggressive,100,0.701973,22882
+sphere,rust-O3,1,1.451696,159606
+sphere,rust-O3-native,1,1.419647,159606
+sphere,odin-speed,1,0.930804,159606
+sphere,odin-aggressive,1,0.865372,159606
+sphere,rust-O(default make),1,1.405916,159606
+sphere,rust-O3-native,2,1.479388,159606
+sphere,odin-speed,2,0.924126,159606
+sphere,odin-aggressive,2,0.924153,159606
+sphere,rust-O(default make),2,1.396494,159606
+sphere,rust-O3,2,1.491424,159606
+sphere,odin-speed,3,0.923847,159606
+sphere,odin-aggressive,3,0.872069,159606
+sphere,rust-O(default make),3,1.403535,159606
+sphere,rust-O3,3,1.418934,159606
+sphere,rust-O3-native,3,1.474894,159606
+sphere,odin-aggressive,4,0.914361,159606
+sphere,rust-O(default make),4,1.423928,159606
+sphere,rust-O3,4,1.498377,159606
+sphere,rust-O3-native,4,1.505291,159606
+sphere,odin-speed,4,0.99977,159606
+sphere,odin-aggressive,5,0.867885,159606
+sphere,odin-speed,5,0.922789,159606
+sphere,rust-O3-native,5,1.499887,159606
+sphere,rust-O3,5,1.432073,159606
+sphere,rust-O(default make),5,1.38992,159606
+sphere,rust-O(default make),6,1.53556,159606
+sphere,odin-aggressive,6,0.925583,159606
+sphere,odin-speed,6,0.943395,159606
+sphere,rust-O3-native,6,1.437916,159606
+sphere,rust-O3,6,1.445722,159606
+sphere,rust-O3,7,1.443179,159606
+sphere,rust-O(default make),7,1.390094,159606
+sphere,odin-aggressive,7,0.925606,159606
+sphere,odin-speed,7,0.987674,159606
+sphere,rust-O3-native,7,1.439902,159606
+sphere,rust-O3-native,8,1.426447,159606
+sphere,rust-O3,8,1.48057,159606
+sphere,rust-O(default make),8,1.495564,159606
+sphere,odin-aggressive,8,0.954289,159606
+sphere,odin-speed,8,0.978285,159606
+sphere,odin-speed,9,0.930759,159606
+sphere,rust-O3-native,9,1.431575,159606
+sphere,rust-O3,9,1.576469,159606
+sphere,rust-O(default make),9,1.437011,159606
+sphere,odin-aggressive,9,0.86071,159606
+sphere,rust-O(default make),10,1.432128,159606
+sphere,rust-O3,10,1.427016,159606
+sphere,rust-O3-native,10,1.406394,159606
+sphere,odin-speed,10,0.975539,159606
+sphere,odin-aggressive,10,0.887056,159606
+sphere,rust-O3,11,1.394917,159606
+sphere,rust-O3-native,11,1.459581,159606
+sphere,odin-speed,11,0.922373,159606
+sphere,odin-aggressive,11,0.910981,159606
+sphere,rust-O(default make),11,1.405253,159606
+sphere,rust-O3-native,12,1.494821,159606
+sphere,odin-speed,12,0.905512,159606
+sphere,odin-aggressive,12,0.882918,159606
+sphere,rust-O(default make),12,1.475618,159606
+sphere,rust-O3,12,1.415497,159606
+sphere,odin-speed,13,0.975247,159606
+sphere,odin-aggressive,13,0.872665,159606
+sphere,rust-O(default make),13,1.374862,159606
+sphere,rust-O3,13,1.414418,159606
+sphere,rust-O3-native,13,1.47301,159606
+sphere,odin-aggressive,14,0.905805,159606
+sphere,rust-O(default make),14,1.428489,159606
+sphere,rust-O3,14,1.428308,159606
+sphere,rust-O3-native,14,1.49503,159606
+sphere,odin-speed,14,0.943171,159606
+sphere,odin-aggressive,15,0.900222,159606
+sphere,odin-speed,15,0.96909,159606
+sphere,rust-O3-native,15,1.475519,159606
+sphere,rust-O3,15,1.454481,159606
+sphere,rust-O(default make),15,1.400774,159606
+sphere,rust-O(default make),16,1.399486,159606
+sphere,odin-aggressive,16,0.85856,159606
+sphere,odin-speed,16,0.911268,159606
+sphere,rust-O3-native,16,1.472309,159606
+sphere,rust-O3,16,1.970931,159606
+sphere,rust-O3,17,1.425814,159606
+sphere,rust-O(default make),17,1.386893,159606
+sphere,odin-aggressive,17,0.871629,159606
+sphere,odin-speed,17,1.014798,159606
+sphere,rust-O3-native,17,1.497386,159606
+sphere,rust-O3-native,18,1.505274,159606
+sphere,rust-O3,18,1.407976,159606
+sphere,rust-O(default make),18,1.393418,159606
+sphere,odin-aggressive,18,0.885632,159606
+sphere,odin-speed,18,0.90185,159606
+sphere,odin-speed,19,0.976728,159606
+sphere,rust-O3-native,19,1.429288,159606
+sphere,rust-O3,19,1.394898,159606
+sphere,rust-O(default make),19,1.418798,159606
+sphere,odin-aggressive,19,0.956558,159606
+sphere,rust-O(default make),20,1.475722,159606
+sphere,rust-O3,20,1.431344,159606
+sphere,rust-O3-native,20,1.431719,159606
+sphere,odin-speed,20,0.970347,159606
+sphere,odin-aggressive,20,0.992086,159606
+sphere,rust-O3,21,1.648103,159606
+sphere,rust-O3-native,21,1.596547,159606
+sphere,odin-speed,21,0.972218,159606
+sphere,odin-aggressive,21,0.909713,159606
+sphere,rust-O(default make),21,1.483275,159606
+sphere,rust-O3-native,22,1.451766,159606
+sphere,odin-speed,22,1.007955,159606
+sphere,odin-aggressive,22,0.878625,159606
+sphere,rust-O(default make),22,1.417748,159606
+sphere,rust-O3,22,1.447588,159606
+sphere,odin-speed,23,0.905506,159606
+sphere,odin-aggressive,23,0.897455,159606
+sphere,rust-O(default make),23,1.405506,159606
+sphere,rust-O3,23,1.465523,159606
+sphere,rust-O3-native,23,1.443504,159606
+sphere,odin-aggressive,24,0.897289,159606
+sphere,rust-O(default make),24,1.460999,159606
+sphere,rust-O3,24,1.428493,159606
+sphere,rust-O3-native,24,1.481247,159606
+sphere,odin-speed,24,0.893628,159606
+sphere,odin-aggressive,25,0.884495,159606
+sphere,odin-speed,25,0.920676,159606
+sphere,rust-O3-native,25,1.455718,159606
+sphere,rust-O3,25,1.515059,159606
+sphere,rust-O(default make),25,1.406948,159606
+sphere,rust-O(default make),26,1.419051,159606
+sphere,odin-aggressive,26,0.975819,159606
+sphere,odin-speed,26,0.921608,159606
+sphere,rust-O3-native,26,1.466376,159606
+sphere,rust-O3,26,1.438646,159606
+sphere,rust-O3,27,1.419833,159606
+sphere,rust-O(default make),27,1.403964,159606
+sphere,odin-aggressive,27,0.888837,159606
+sphere,odin-speed,27,0.953203,159606
+sphere,rust-O3-native,27,1.4226,159606
+sphere,rust-O3-native,28,1.429459,159606
+sphere,rust-O3,28,1.43906,159606
+sphere,rust-O(default make),28,1.461133,159606
+sphere,odin-aggressive,28,0.942803,159606
+sphere,odin-speed,28,0.968512,159606
+sphere,odin-speed,29,0.925743,159606
+sphere,rust-O3-native,29,1.495136,159606
+sphere,rust-O3,29,1.432359,159606
+sphere,rust-O(default make),29,1.389017,159606
+sphere,odin-aggressive,29,1.0003,159606
+sphere,rust-O(default make),30,1.404147,159606
+sphere,rust-O3,30,1.418228,159606
+sphere,rust-O3-native,30,1.457559,159606
+sphere,odin-speed,30,0.886353,159606
+sphere,odin-aggressive,30,1.217614,159606
+sphere,rust-O3,31,1.422985,159606
+sphere,rust-O3-native,31,1.440009,159606
+sphere,odin-speed,31,0.983581,159606
+sphere,odin-aggressive,31,1.004003,159606
+sphere,rust-O(default make),31,1.531087,159606
+sphere,rust-O3-native,32,1.42504,159606
+sphere,odin-speed,32,0.997436,159606
+sphere,odin-aggressive,32,0.926682,159606
+sphere,rust-O(default make),32,1.399583,159606
+sphere,rust-O3,32,1.433789,159606
+sphere,odin-speed,33,0.958714,159606
+sphere,odin-aggressive,33,0.858684,159606
+sphere,rust-O(default make),33,1.387987,159606
+sphere,rust-O3,33,1.387045,159606
+sphere,rust-O3-native,33,1.445719,159606
+sphere,odin-aggressive,34,0.888444,159606
+sphere,rust-O(default make),34,1.412236,159606
+sphere,rust-O3,34,1.43178,159606
+sphere,rust-O3-native,34,1.434985,159606
+sphere,odin-speed,34,0.898216,159606
+sphere,odin-aggressive,35,0.927356,159606
+sphere,odin-speed,35,0.935647,159606
+sphere,rust-O3-native,35,1.444352,159606
+sphere,rust-O3,35,1.422811,159606
+sphere,rust-O(default make),35,1.388779,159606
+sphere,rust-O(default make),36,1.41416,159606
+sphere,odin-aggressive,36,0.846671,159606
+sphere,odin-speed,36,0.94588,159606
+sphere,rust-O3-native,36,1.455063,159606
+sphere,rust-O3,36,1.428757,159606
+sphere,rust-O3,37,1.528055,159606
+sphere,rust-O(default make),37,1.51866,159606
+sphere,odin-aggressive,37,0.990833,159606
+sphere,odin-speed,37,1.059829,159606
+sphere,rust-O3-native,37,1.548738,159606
+sphere,rust-O3-native,38,1.446052,159606
+sphere,rust-O3,38,1.421496,159606
+sphere,rust-O(default make),38,1.427607,159606
+sphere,odin-aggressive,38,0.92383,159606
+sphere,odin-speed,38,0.99709,159606
+sphere,odin-speed,39,0.964645,159606
+sphere,rust-O3-native,39,1.506558,159606
+sphere,rust-O3,39,1.460694,159606
+sphere,rust-O(default make),39,1.429787,159606
+sphere,odin-aggressive,39,0.884779,159606
+sphere,rust-O(default make),40,1.41407,159606
+sphere,rust-O3,40,1.497576,159606
+sphere,rust-O3-native,40,1.433679,159606
+sphere,odin-speed,40,0.950446,159606
+sphere,odin-aggressive,40,0.917411,159606
+sphere,rust-O3,41,1.402935,159606
+sphere,rust-O3-native,41,1.448969,159606
+sphere,odin-speed,41,0.940598,159606
+sphere,odin-aggressive,41,0.86124,159606
+sphere,rust-O(default make),41,1.397329,159606
+sphere,rust-O3-native,42,1.434185,159606
+sphere,odin-speed,42,0.910775,159606
+sphere,odin-aggressive,42,0.92835,159606
+sphere,rust-O(default make),42,1.419933,159606
+sphere,rust-O3,42,1.428036,159606
+sphere,odin-speed,43,0.957064,159606
+sphere,odin-aggressive,43,0.894753,159606
+sphere,rust-O(default make),43,1.385562,159606
+sphere,rust-O3,43,1.421546,159606
+sphere,rust-O3-native,43,1.417126,159606
+sphere,odin-aggressive,44,0.864487,159606
+sphere,rust-O(default make),44,1.418898,159606
+sphere,rust-O3,44,1.475016,159606
+sphere,rust-O3-native,44,1.511218,159606
+sphere,odin-speed,44,0.929411,159606
+sphere,odin-aggressive,45,0.88949,159606
+sphere,odin-speed,45,0.895507,159606
+sphere,rust-O3-native,45,1.471554,159606
+sphere,rust-O3,45,1.428206,159606
+sphere,rust-O(default make),45,1.462979,159606
+sphere,rust-O(default make),46,1.413472,159606
+sphere,odin-aggressive,46,0.87864,159606
+sphere,odin-speed,46,0.904782,159606
+sphere,rust-O3-native,46,1.46362,159606
+sphere,rust-O3,46,1.455488,159606
+sphere,rust-O3,47,1.434518,159606
+sphere,rust-O(default make),47,1.407412,159606
+sphere,odin-aggressive,47,0.901473,159606
+sphere,odin-speed,47,0.902518,159606
+sphere,rust-O3-native,47,1.497402,159606
+sphere,rust-O3-native,48,1.508328,159606
+sphere,rust-O3,48,1.409402,159606
+sphere,rust-O(default make),48,1.451066,159606
+sphere,odin-aggressive,48,0.902539,159606
+sphere,odin-speed,48,0.919689,159606
+sphere,odin-speed,49,0.952093,159606
+sphere,rust-O3-native,49,1.528484,159606
+sphere,rust-O3,49,1.416632,159606
+sphere,rust-O(default make),49,1.403799,159606
+sphere,odin-aggressive,49,0.910934,159606
+sphere,rust-O(default make),50,1.397388,159606
+sphere,rust-O3,50,1.435056,159606
+sphere,rust-O3-native,50,1.438653,159606
+sphere,odin-speed,50,0.907487,159606
+sphere,odin-aggressive,50,0.891837,159606
+sphere,rust-O3,51,1.444142,159606
+sphere,rust-O3-native,51,1.406649,159606
+sphere,odin-speed,51,0.933696,159606
+sphere,odin-aggressive,51,0.880386,159606
+sphere,rust-O(default make),51,1.417472,159606
+sphere,rust-O3-native,52,1.450943,159606
+sphere,odin-speed,52,0.914031,159606
+sphere,odin-aggressive,52,0.866716,159606
+sphere,rust-O(default make),52,1.38708,159606
+sphere,rust-O3,52,1.431202,159606
+sphere,odin-speed,53,0.969336,159606
+sphere,odin-aggressive,53,0.882542,159606
+sphere,rust-O(default make),53,1.39336,159606
+sphere,rust-O3,53,1.43479,159606
+sphere,rust-O3-native,53,1.547209,159606
+sphere,odin-aggressive,54,0.980866,159606
+sphere,rust-O(default make),54,1.525051,159606
+sphere,rust-O3,54,1.49975,159606
+sphere,rust-O3-native,54,1.497972,159606
+sphere,odin-speed,54,0.947892,159606
+sphere,odin-aggressive,55,0.964422,159606
+sphere,odin-speed,55,1.001112,159606
+sphere,rust-O3-native,55,1.449672,159606
+sphere,rust-O3,55,1.482288,159606
+sphere,rust-O(default make),55,1.495678,159606
+sphere,rust-O(default make),56,1.416381,159606
+sphere,odin-aggressive,56,0.92029,159606
+sphere,odin-speed,56,0.928686,159606
+sphere,rust-O3-native,56,1.485709,159606
+sphere,rust-O3,56,1.474435,159606
+sphere,rust-O3,57,1.436727,159606
+sphere,rust-O(default make),57,1.486576,159606
+sphere,odin-aggressive,57,0.898056,159606
+sphere,odin-speed,57,0.978178,159606
+sphere,rust-O3-native,57,1.416726,159606
+sphere,rust-O3-native,58,1.476059,159606
+sphere,rust-O3,58,1.442812,159606
+sphere,rust-O(default make),58,1.880289,159606
+sphere,odin-aggressive,58,0.896571,159606
+sphere,odin-speed,58,0.912115,159606
+sphere,odin-speed,59,0.92086,159606
+sphere,rust-O3-native,59,1.463862,159606
+sphere,rust-O3,59,1.469582,159606
+sphere,rust-O(default make),59,1.447923,159606
+sphere,odin-aggressive,59,0.885299,159606
+sphere,rust-O(default make),60,1.393361,159606
+sphere,rust-O3,60,1.414962,159606
+sphere,rust-O3-native,60,1.457465,159606
+sphere,odin-speed,60,0.928481,159606
+sphere,odin-aggressive,60,0.98127,159606
+sphere,rust-O3,61,1.47326,159606
+sphere,rust-O3-native,61,1.46201,159606
+sphere,odin-speed,61,0.924862,159606
+sphere,odin-aggressive,61,0.87619,159606
+sphere,rust-O(default make),61,1.474152,159606
+sphere,rust-O3-native,62,1.485163,159606
+sphere,odin-speed,62,0.990855,159606
+sphere,odin-aggressive,62,0.884529,159606
+sphere,rust-O(default make),62,1.381947,159606
+sphere,rust-O3,62,1.42798,159606
+sphere,odin-speed,63,0.947504,159606
+sphere,odin-aggressive,63,0.898283,159606
+sphere,rust-O(default make),63,1.454959,159606
+sphere,rust-O3,63,1.471964,159606
+sphere,rust-O3-native,63,1.496478,159606
+sphere,odin-aggressive,64,1.02095,159606
+sphere,rust-O(default make),64,1.417306,159606
+sphere,rust-O3,64,1.498904,159606
+sphere,rust-O3-native,64,1.455868,159606
+sphere,odin-speed,64,1.002824,159606
+sphere,odin-aggressive,65,0.891519,159606
+sphere,odin-speed,65,1.040488,159606
+sphere,rust-O3-native,65,1.459173,159606
+sphere,rust-O3,65,1.435669,159606
+sphere,rust-O(default make),65,1.438481,159606
+sphere,rust-O(default make),66,1.401767,159606
+sphere,odin-aggressive,66,0.900676,159606
+sphere,odin-speed,66,0.954756,159606
+sphere,rust-O3-native,66,1.426446,159606
+sphere,rust-O3,66,1.426683,159606
+sphere,rust-O3,67,1.474195,159606
+sphere,rust-O(default make),67,1.428977,159606
+sphere,odin-aggressive,67,0.878401,159606
+sphere,odin-speed,67,0.99195,159606
+sphere,rust-O3-native,67,1.440142,159606
+sphere,rust-O3-native,68,1.489942,159606
+sphere,rust-O3,68,1.482416,159606
+sphere,rust-O(default make),68,1.433584,159606
+sphere,odin-aggressive,68,0.862466,159606
+sphere,odin-speed,68,0.945954,159606
+sphere,odin-speed,69,0.919374,159606
+sphere,rust-O3-native,69,1.46008,159606
+sphere,rust-O3,69,1.454606,159606
+sphere,rust-O(default make),69,1.431976,159606
+sphere,odin-aggressive,69,0.842856,159606
+sphere,rust-O(default make),70,1.402755,159606
+sphere,rust-O3,70,1.53035,159606
+sphere,rust-O3-native,70,1.446028,159606
+sphere,odin-speed,70,0.944604,159606
+sphere,odin-aggressive,70,0.920373,159606
+sphere,rust-O3,71,1.435159,159606
+sphere,rust-O3-native,71,1.438712,159606
+sphere,odin-speed,71,0.986058,159606
+sphere,odin-aggressive,71,0.894645,159606
+sphere,rust-O(default make),71,1.397087,159606
+sphere,rust-O3-native,72,1.465529,159606
+sphere,odin-speed,72,0.934578,159606
+sphere,odin-aggressive,72,0.960674,159606
+sphere,rust-O(default make),72,1.398721,159606
+sphere,rust-O3,72,1.437497,159606
+sphere,odin-speed,73,0.915721,159606
+sphere,odin-aggressive,73,0.868344,159606
+sphere,rust-O(default make),73,1.422043,159606
+sphere,rust-O3,73,1.539187,159606
+sphere,rust-O3-native,73,1.451794,159606
+sphere,odin-aggressive,74,0.854235,159606
+sphere,rust-O(default make),74,1.41901,159606
+sphere,rust-O3,74,1.558826,159606
+sphere,rust-O3-native,74,1.459331,159606
+sphere,odin-speed,74,0.949164,159606
+sphere,odin-aggressive,75,0.882958,159606
+sphere,odin-speed,75,0.922161,159606
+sphere,rust-O3-native,75,1.46337,159606
+sphere,rust-O3,75,1.555704,159606
+sphere,rust-O(default make),75,1.408746,159606
+sphere,rust-O(default make),76,1.426186,159606
+sphere,odin-aggressive,76,0.967647,159606
+sphere,odin-speed,76,0.911181,159606
+sphere,rust-O3-native,76,1.50479,159606
+sphere,rust-O3,76,1.470525,159606
+sphere,rust-O3,77,1.427231,159606
+sphere,rust-O(default make),77,1.504582,159606
+sphere,odin-aggressive,77,0.940517,159606
+sphere,odin-speed,77,0.977385,159606
+sphere,rust-O3-native,77,1.522129,159606
+sphere,rust-O3-native,78,1.465264,159606
+sphere,rust-O3,78,1.421741,159606
+sphere,rust-O(default make),78,1.418998,159606
+sphere,odin-aggressive,78,0.952895,159606
+sphere,odin-speed,78,0.970199,159606
+sphere,odin-speed,79,0.95836,159606
+sphere,rust-O3-native,79,1.523157,159606
+sphere,rust-O3,79,1.588246,159606
+sphere,rust-O(default make),79,1.47744,159606
+sphere,odin-aggressive,79,0.973302,159606
+sphere,rust-O(default make),80,1.451596,159606
+sphere,rust-O3,80,1.468483,159606
+sphere,rust-O3-native,80,1.444864,159606
+sphere,odin-speed,80,0.909363,159606
+sphere,odin-aggressive,80,0.887698,159606
+sphere,rust-O3,81,1.469437,159606
+sphere,rust-O3-native,81,1.425361,159606
+sphere,odin-speed,81,0.939529,159606
+sphere,odin-aggressive,81,1.115786,159606
+sphere,rust-O(default make),81,1.440805,159606
+sphere,rust-O3-native,82,1.475613,159606
+sphere,odin-speed,82,0.940973,159606
+sphere,odin-aggressive,82,1.093083,159606
+sphere,rust-O(default make),82,1.532701,159606
+sphere,rust-O3,82,1.4979,159606
+sphere,odin-speed,83,1.059985,159606
+sphere,odin-aggressive,83,0.942354,159606
+sphere,rust-O(default make),83,1.44069,159606
+sphere,rust-O3,83,1.54307,159606
+sphere,rust-O3-native,83,1.455828,159606
+sphere,odin-aggressive,84,0.959319,159606
+sphere,rust-O(default make),84,1.45305,159606
+sphere,rust-O3,84,1.443112,159606
+sphere,rust-O3-native,84,1.54296,159606
+sphere,odin-speed,84,1.019288,159606
+sphere,odin-aggressive,85,0.924268,159606
+sphere,odin-speed,85,1.021684,159606
+sphere,rust-O3-native,85,1.518616,159606
+sphere,rust-O3,85,1.485681,159606
+sphere,rust-O(default make),85,1.430947,159606
+sphere,rust-O(default make),86,1.511657,159606
+sphere,odin-aggressive,86,0.897694,159606
+sphere,odin-speed,86,0.929256,159606
+sphere,rust-O3-native,86,1.458277,159606
+sphere,rust-O3,86,1.435958,159606
+sphere,rust-O3,87,1.442543,159606
+sphere,rust-O(default make),87,1.44696,159606
+sphere,odin-aggressive,87,0.960293,159606
+sphere,odin-speed,87,0.948226,159606
+sphere,rust-O3-native,87,1.441258,159606
+sphere,rust-O3-native,88,1.561631,159606
+sphere,rust-O3,88,1.451877,159606
+sphere,rust-O(default make),88,1.453485,159606
+sphere,odin-aggressive,88,0.916454,159606
+sphere,odin-speed,88,0.962326,159606
+sphere,odin-speed,89,0.968411,159606
+sphere,rust-O3-native,89,1.530874,159606
+sphere,rust-O3,89,1.484174,159606
+sphere,rust-O(default make),89,1.445802,159606
+sphere,odin-aggressive,89,0.962695,159606
+sphere,rust-O(default make),90,1.44235,159606
+sphere,rust-O3,90,1.448167,159606
+sphere,rust-O3-native,90,1.527017,159606
+sphere,odin-speed,90,0.929135,159606
+sphere,odin-aggressive,90,0.886625,159606
+sphere,rust-O3,91,1.429797,159606
+sphere,rust-O3-native,91,1.497863,159606
+sphere,odin-speed,91,0.92224,159606
+sphere,odin-aggressive,91,0.885764,159606
+sphere,rust-O(default make),91,1.468151,159606
+sphere,rust-O3-native,92,1.444021,159606
+sphere,odin-speed,92,1.047768,159606
+sphere,odin-aggressive,92,0.882156,159606
+sphere,rust-O(default make),92,1.421317,159606
+sphere,rust-O3,92,1.508416,159606
+sphere,odin-speed,93,0.978758,159606
+sphere,odin-aggressive,93,0.891863,159606
+sphere,rust-O(default make),93,1.492269,159606
+sphere,rust-O3,93,1.928867,159606
+sphere,rust-O3-native,93,1.496686,159606
+sphere,odin-aggressive,94,0.973275,159606
+sphere,rust-O(default make),94,1.752713,159606
+sphere,rust-O3,94,1.436461,159606
+sphere,rust-O3-native,94,1.509781,159606
+sphere,odin-speed,94,0.98724,159606
+sphere,odin-aggressive,95,0.923413,159606
+sphere,odin-speed,95,0.942046,159606
+sphere,rust-O3-native,95,1.572907,159606
+sphere,rust-O3,95,1.502855,159606
+sphere,rust-O(default make),95,1.453707,159606
+sphere,rust-O(default make),96,1.46073,159606
+sphere,odin-aggressive,96,0.880931,159606
+sphere,odin-speed,96,0.943185,159606
+sphere,rust-O3-native,96,1.454268,159606
+sphere,rust-O3,96,1.432438,159606
+sphere,rust-O3,97,1.598005,159606
+sphere,rust-O(default make),97,1.487648,159606
+sphere,odin-aggressive,97,0.890997,159606
+sphere,odin-speed,97,0.927837,159606
+sphere,rust-O3-native,97,1.470142,159606
+sphere,rust-O3-native,98,1.4468,159606
+sphere,rust-O3,98,1.441184,159606
+sphere,rust-O(default make),98,1.448416,159606
+sphere,odin-aggressive,98,0.864416,159606
+sphere,odin-speed,98,0.926203,159606
+sphere,odin-speed,99,0.922019,159606
+sphere,rust-O3-native,99,1.642871,159606
+sphere,rust-O3,99,1.499892,159606
+sphere,rust-O(default make),99,1.406691,159606
+sphere,odin-aggressive,99,0.874113,159606
+sphere,rust-O(default make),100,1.435871,159606
+sphere,rust-O3,100,1.581118,159606
+sphere,rust-O3-native,100,1.585366,159606
+sphere,odin-speed,100,0.985227,159606
+sphere,odin-aggressive,100,0.931713,159606
+torus,rust-O3,1,1.480306,159599
+torus,rust-O3-native,1,1.528803,159599
+torus,odin-speed,1,0.959452,159599
+torus,odin-aggressive,1,1.110312,159599
+torus,rust-O(default make),1,1.530485,159599
+torus,rust-O3-native,2,1.480483,159599
+torus,odin-speed,2,0.939435,159599
+torus,odin-aggressive,2,0.867823,159599
+torus,rust-O(default make),2,1.460793,159599
+torus,rust-O3,2,1.438676,159599
+torus,odin-speed,3,1.036888,159599
+torus,odin-aggressive,3,0.946998,159599
+torus,rust-O(default make),3,1.446588,159599
+torus,rust-O3,3,1.446131,159599
+torus,rust-O3-native,3,1.54929,159599
+torus,odin-aggressive,4,0.992073,159599
+torus,rust-O(default make),4,1.529363,159599
+torus,rust-O3,4,1.624137,159599
+torus,rust-O3-native,4,1.531252,159599
+torus,odin-speed,4,1.127631,159599
+torus,odin-aggressive,5,0.954529,159599
+torus,odin-speed,5,0.967492,159599
+torus,rust-O3-native,5,1.484228,159599
+torus,rust-O3,5,1.457529,159599
+torus,rust-O(default make),5,1.424781,159599
+torus,rust-O(default make),6,1.528329,159599
+torus,odin-aggressive,6,0.919884,159599
+torus,odin-speed,6,1.083519,159599
+torus,rust-O3-native,6,1.488756,159599
+torus,rust-O3,6,1.535312,159599
+torus,rust-O3,7,1.528284,159599
+torus,rust-O(default make),7,1.481678,159599
+torus,odin-aggressive,7,0.933505,159599
+torus,odin-speed,7,0.966603,159599
+torus,rust-O3-native,7,1.484223,159599
+torus,rust-O3-native,8,1.540858,159599
+torus,rust-O3,8,1.465986,159599
+torus,rust-O(default make),8,1.467711,159599
+torus,odin-aggressive,8,0.864107,159599
+torus,odin-speed,8,0.990103,159599
+torus,odin-speed,9,0.926572,159599
+torus,rust-O3-native,9,1.589933,159599
+torus,rust-O3,9,1.452829,159599
+torus,rust-O(default make),9,1.515457,159599
+torus,odin-aggressive,9,0.91764,159599
+torus,rust-O(default make),10,1.506354,159599
+torus,rust-O3,10,1.541637,159599
+torus,rust-O3-native,10,1.539976,159599
+torus,odin-speed,10,0.933198,159599
+torus,odin-aggressive,10,0.94628,159599
+torus,rust-O3,11,1.495395,159599
+torus,rust-O3-native,11,1.491941,159599
+torus,odin-speed,11,0.91946,159599
+torus,odin-aggressive,11,0.885531,159599
+torus,rust-O(default make),11,1.459697,159599
+torus,rust-O3-native,12,1.471513,159599
+torus,odin-speed,12,0.94205,159599
+torus,odin-aggressive,12,0.930663,159599
+torus,rust-O(default make),12,1.420324,159599
+torus,rust-O3,12,1.437474,159599
+torus,odin-speed,13,0.94131,159599
+torus,odin-aggressive,13,0.883306,159599
+torus,rust-O(default make),13,1.406201,159599
+torus,rust-O3,13,1.509057,159599
+torus,rust-O3-native,13,1.490296,159599
+torus,odin-aggressive,14,0.867583,159599
+torus,rust-O(default make),14,1.411955,159599
+torus,rust-O3,14,1.523119,159599
+torus,rust-O3-native,14,1.452005,159599
+torus,odin-speed,14,0.951193,159599
+torus,odin-aggressive,15,0.893893,159599
+torus,odin-speed,15,0.916151,159599
+torus,rust-O3-native,15,1.456594,159599
+torus,rust-O3,15,1.519168,159599
+torus,rust-O(default make),15,1.421307,159599
+torus,rust-O(default make),16,1.443412,159599
+torus,odin-aggressive,16,0.897359,159599
+torus,odin-speed,16,0.893468,159599
+torus,rust-O3-native,16,1.538538,159599
+torus,rust-O3,16,1.47069,159599
+torus,rust-O3,17,1.443144,159599
+torus,rust-O(default make),17,1.415117,159599
+torus,odin-aggressive,17,0.926581,159599
+torus,odin-speed,17,0.936743,159599
+torus,rust-O3-native,17,1.516082,159599
+torus,rust-O3-native,18,1.481186,159599
+torus,rust-O3,18,1.427267,159599
+torus,rust-O(default make),18,1.416633,159599
+torus,odin-aggressive,18,0.878871,159599
+torus,odin-speed,18,0.944728,159599
+torus,odin-speed,19,0.936946,159599
+torus,rust-O3-native,19,1.457119,159599
+torus,rust-O3,19,1.517836,159599
+torus,rust-O(default make),19,1.41899,159599
+torus,odin-aggressive,19,0.891034,159599
+torus,rust-O(default make),20,1.468954,159599
+torus,rust-O3,20,1.508481,159599
+torus,rust-O3-native,20,1.509583,159599
+torus,odin-speed,20,0.946936,159599
+torus,odin-aggressive,20,0.886214,159599
+torus,rust-O3,21,1.437534,159599
+torus,rust-O3-native,21,1.460119,159599
+torus,odin-speed,21,0.96013,159599
+torus,odin-aggressive,21,0.866908,159599
+torus,rust-O(default make),21,1.476298,159599
+torus,rust-O3-native,22,1.488277,159599
+torus,odin-speed,22,0.956173,159599
+torus,odin-aggressive,22,0.860702,159599
+torus,rust-O(default make),22,1.601539,159599
+torus,rust-O3,22,1.460817,159599
+torus,odin-speed,23,0.938497,159599
+torus,odin-aggressive,23,0.858972,159599
+torus,rust-O(default make),23,1.513552,159599
+torus,rust-O3,23,1.568103,159599
+torus,rust-O3-native,23,1.672027,159599
+torus,odin-aggressive,24,1.000866,159599
+torus,rust-O(default make),24,1.512905,159599
+torus,rust-O3,24,1.513524,159599
+torus,rust-O3-native,24,1.475268,159599
+torus,odin-speed,24,1.050614,159599
+torus,odin-aggressive,25,1.035413,159599
+torus,odin-speed,25,0.926562,159599
+torus,rust-O3-native,25,1.494857,159599
+torus,rust-O3,25,1.494247,159599
+torus,rust-O(default make),25,1.426206,159599
+torus,rust-O(default make),26,1.426777,159599
+torus,odin-aggressive,26,0.883228,159599
+torus,odin-speed,26,0.943514,159599
+torus,rust-O3-native,26,1.616157,159599
+torus,rust-O3,26,1.466604,159599
+torus,rust-O3,27,1.539669,159599
+torus,rust-O(default make),27,1.540701,159599
+torus,odin-aggressive,27,0.935716,159599
+torus,odin-speed,27,0.913734,159599
+torus,rust-O3-native,27,1.53645,159599
+torus,rust-O3-native,28,1.576762,159599
+torus,rust-O3,28,1.495139,159599
+torus,rust-O(default make),28,1.49737,159599
+torus,odin-aggressive,28,1.056961,159599
+torus,odin-speed,28,0.987984,159599
+torus,odin-speed,29,0.949721,159599
+torus,rust-O3-native,29,1.596947,159599
+torus,rust-O3,29,1.516164,159599
+torus,rust-O(default make),29,1.465178,159599
+torus,odin-aggressive,29,0.913433,159599
+torus,rust-O(default make),30,1.430835,159599
+torus,rust-O3,30,1.464306,159599
+torus,rust-O3-native,30,1.584876,159599
+torus,odin-speed,30,0.970838,159599
+torus,odin-aggressive,30,0.862107,159599
+torus,rust-O3,31,1.558203,159599
+torus,rust-O3-native,31,1.512483,159599
+torus,odin-speed,31,0.921117,159599
+torus,odin-aggressive,31,0.893953,159599
+torus,rust-O(default make),31,1.526144,159599
+torus,rust-O3-native,32,1.461208,159599
+torus,odin-speed,32,0.932099,159599
+torus,odin-aggressive,32,0.889684,159599
+torus,rust-O(default make),32,1.4642,159599
+torus,rust-O3,32,1.455499,159599
+torus,odin-speed,33,0.920692,159599
+torus,odin-aggressive,33,0.881499,159599
+torus,rust-O(default make),33,1.441152,159599
+torus,rust-O3,33,1.558479,159599
+torus,rust-O3-native,33,1.478322,159599
+torus,odin-aggressive,34,0.878659,159599
+torus,rust-O(default make),34,1.437577,159599
+torus,rust-O3,34,1.451917,159599
+torus,rust-O3-native,34,1.454328,159599
+torus,odin-speed,34,0.941559,159599
+torus,odin-aggressive,35,0.87608,159599
+torus,odin-speed,35,0.917992,159599
+torus,rust-O3-native,35,1.433813,159599
+torus,rust-O3,35,1.428906,159599
+torus,rust-O(default make),35,1.434243,159599
+torus,rust-O(default make),36,1.453198,159599
+torus,odin-aggressive,36,0.90389,159599
+torus,odin-speed,36,0.931479,159599
+torus,rust-O3-native,36,1.579144,159599
+torus,rust-O3,36,1.439519,159599
+torus,rust-O3,37,1.422191,159599
+torus,rust-O(default make),37,1.413381,159599
+torus,odin-aggressive,37,0.859364,159599
+torus,odin-speed,37,1.021435,159599
+torus,rust-O3-native,37,1.527557,159599
+torus,rust-O3-native,38,1.474621,159599
+torus,rust-O3,38,1.493855,159599
+torus,rust-O(default make),38,1.481954,159599
+torus,odin-aggressive,38,0.888846,159599
+torus,odin-speed,38,0.995347,159599
+torus,odin-speed,39,0.907716,159599
+torus,rust-O3-native,39,1.536311,159599
+torus,rust-O3,39,1.557897,159599
+torus,rust-O(default make),39,1.490175,159599
+torus,odin-aggressive,39,0.867416,159599
+torus,rust-O(default make),40,1.503209,159599
+torus,rust-O3,40,1.455552,159599
+torus,rust-O3-native,40,1.65504,159599
+torus,odin-speed,40,1.0172,159599
+torus,odin-aggressive,40,0.851069,159599
+torus,rust-O3,41,1.490195,159599
+torus,rust-O3-native,41,1.561094,159599
+torus,odin-speed,41,0.909365,159599
+torus,odin-aggressive,41,0.853587,159599
+torus,rust-O(default make),41,1.4339,159599
+torus,rust-O3-native,42,1.47129,159599
+torus,odin-speed,42,0.98935,159599
+torus,odin-aggressive,42,0.992582,159599
+torus,rust-O(default make),42,1.455942,159599
+torus,rust-O3,42,1.50346,159599
+torus,odin-speed,43,0.91128,159599
+torus,odin-aggressive,43,0.851455,159599
+torus,rust-O(default make),43,1.427458,159599
+torus,rust-O3,43,1.43419,159599
+torus,rust-O3-native,43,1.511888,159599
+torus,odin-aggressive,44,0.88086,159599
+torus,rust-O(default make),44,1.420745,159599
+torus,rust-O3,44,1.444872,159599
+torus,rust-O3-native,44,1.508237,159599
+torus,odin-speed,44,0.979813,159599
+torus,odin-aggressive,45,0.865748,159599
+torus,odin-speed,45,0.910148,159599
+torus,rust-O3-native,45,1.48611,159599
+torus,rust-O3,45,1.44317,159599
+torus,rust-O(default make),45,1.454309,159599
+torus,rust-O(default make),46,1.416936,159599
+torus,odin-aggressive,46,0.937664,159599
+torus,odin-speed,46,0.901163,159599
+torus,rust-O3-native,46,1.491105,159599
+torus,rust-O3,46,1.457936,159599
+torus,rust-O3,47,1.482782,159599
+torus,rust-O(default make),47,1.491732,159599
+torus,odin-aggressive,47,0.887706,159599
+torus,odin-speed,47,0.984208,159599
+torus,rust-O3-native,47,1.572368,159599
+torus,rust-O3-native,48,1.528262,159599
+torus,rust-O3,48,1.476605,159599
+torus,rust-O(default make),48,1.437589,159599
+torus,odin-aggressive,48,0.892997,159599
+torus,odin-speed,48,0.983126,159599
+torus,odin-speed,49,0.935969,159599
+torus,rust-O3-native,49,1.488823,159599
+torus,rust-O3,49,1.435892,159599
+torus,rust-O(default make),49,1.45992,159599
+torus,odin-aggressive,49,0.869745,159599
+torus,rust-O(default make),50,1.540726,159599
+torus,rust-O3,50,1.564611,159599
+torus,rust-O3-native,50,1.494994,159599
+torus,odin-speed,50,0.93256,159599
+torus,odin-aggressive,50,0.984478,159599
+torus,rust-O3,51,1.475755,159599
+torus,rust-O3-native,51,1.504587,159599
+torus,odin-speed,51,0.930068,159599
+torus,odin-aggressive,51,0.877055,159599
+torus,rust-O(default make),51,1.45655,159599
+torus,rust-O3-native,52,1.52514,159599
+torus,odin-speed,52,0.958042,159599
+torus,odin-aggressive,52,0.878515,159599
+torus,rust-O(default make),52,1.406185,159599
+torus,rust-O3,52,1.542501,159599
+torus,odin-speed,53,0.90882,159599
+torus,odin-aggressive,53,0.871382,159599
+torus,rust-O(default make),53,1.43637,159599
+torus,rust-O3,53,1.442112,159599
+torus,rust-O3-native,53,1.473653,159599
+torus,odin-aggressive,54,0.884769,159599
+torus,rust-O(default make),54,1.46041,159599
+torus,rust-O3,54,1.57253,159599
+torus,rust-O3-native,54,1.723465,159599
+torus,odin-speed,54,0.946063,159599
+torus,odin-aggressive,55,0.905683,159599
+torus,odin-speed,55,0.975041,159599
+torus,rust-O3-native,55,1.445368,159599
+torus,rust-O3,55,1.425059,159599
+torus,rust-O(default make),55,1.440795,159599
+torus,rust-O(default make),56,1.428276,159599
+torus,odin-aggressive,56,0.911965,159599
+torus,odin-speed,56,0.978097,159599
+torus,rust-O3-native,56,1.751492,159599
+torus,rust-O3,56,1.456552,159599
+torus,rust-O3,57,1.45812,159599
+torus,rust-O(default make),57,1.493918,159599
+torus,odin-aggressive,57,0.905648,159599
+torus,odin-speed,57,0.964276,159599
+torus,rust-O3-native,57,1.520775,159599
+torus,rust-O3-native,58,1.477976,159599
+torus,rust-O3,58,1.447733,159599
+torus,rust-O(default make),58,1.449668,159599
+torus,odin-aggressive,58,0.883095,159599
+torus,odin-speed,58,0.948709,159599
+torus,odin-speed,59,0.977161,159599
+torus,rust-O3-native,59,1.502777,159599
+torus,rust-O3,59,1.440286,159599
+torus,rust-O(default make),59,1.453118,159599
+torus,odin-aggressive,59,0.863805,159599
+torus,rust-O(default make),60,1.434701,159599
+torus,rust-O3,60,1.462852,159599
+torus,rust-O3-native,60,1.625497,159599
+torus,odin-speed,60,0.926811,159599
+torus,odin-aggressive,60,0.838636,159599
+torus,rust-O3,61,1.52195,159599
+torus,rust-O3-native,61,1.467669,159599
+torus,odin-speed,61,0.90257,159599
+torus,odin-aggressive,61,0.853769,159599
+torus,rust-O(default make),61,1.380212,159599
+torus,rust-O3-native,62,1.405838,159599
+torus,odin-speed,62,0.976348,159599
+torus,odin-aggressive,62,0.940493,159599
+torus,rust-O(default make),62,1.444118,159599
+torus,rust-O3,62,1.528621,159599
+torus,odin-speed,63,0.959753,159599
+torus,odin-aggressive,63,0.883197,159599
+torus,rust-O(default make),63,1.42426,159599
+torus,rust-O3,63,1.585109,159599
+torus,rust-O3-native,63,1.445963,159599
+torus,odin-aggressive,64,0.887802,159599
+torus,rust-O(default make),64,1.462041,159599
+torus,rust-O3,64,1.491642,159599
+torus,rust-O3-native,64,1.461616,159599
+torus,odin-speed,64,0.947229,159599
+torus,odin-aggressive,65,0.892677,159599
+torus,odin-speed,65,0.950244,159599
+torus,rust-O3-native,65,1.537222,159599
+torus,rust-O3,65,1.488888,159599
+torus,rust-O(default make),65,1.490716,159599
+torus,rust-O(default make),66,1.463608,159599
+torus,odin-aggressive,66,0.891131,159599
+torus,odin-speed,66,0.9504,159599
+torus,rust-O3-native,66,1.44738,159599
+torus,rust-O3,66,1.481068,159599
+torus,rust-O3,67,1.49113,159599
+torus,rust-O(default make),67,1.793324,159599
+torus,odin-aggressive,67,0.886836,159599
+torus,odin-speed,67,1.001352,159599
+torus,rust-O3-native,67,1.57158,159599
+torus,rust-O3-native,68,1.518369,159599
+torus,rust-O3,68,1.443007,159599
+torus,rust-O(default make),68,1.841649,159599
+torus,odin-aggressive,68,0.895533,159599
+torus,odin-speed,68,0.982495,159599
+torus,odin-speed,69,0.945548,159599
+torus,rust-O3-native,69,1.507722,159599
+torus,rust-O3,69,1.464506,159599
+torus,rust-O(default make),69,1.5175,159599
+torus,odin-aggressive,69,0.949504,159599
+torus,rust-O(default make),70,1.454659,159599
+torus,rust-O3,70,1.522341,159599
+torus,rust-O3-native,70,1.500403,159599
+torus,odin-speed,70,0.939428,159599
+torus,odin-aggressive,70,0.928006,159599
+torus,rust-O3,71,1.537599,159599
+torus,rust-O3-native,71,1.473531,159599
+torus,odin-speed,71,0.955873,159599
+torus,odin-aggressive,71,0.909641,159599
+torus,rust-O(default make),71,1.461079,159599
+torus,rust-O3-native,72,1.535833,159599
+torus,odin-speed,72,1.018692,159599
+torus,odin-aggressive,72,0.892469,159599
+torus,rust-O(default make),72,1.424611,159599
+torus,rust-O3,72,1.494815,159599
+torus,odin-speed,73,0.919612,159599
+torus,odin-aggressive,73,0.906025,159599
+torus,rust-O(default make),73,1.445319,159599
+torus,rust-O3,73,1.494287,159599
+torus,rust-O3-native,73,1.525854,159599
+torus,odin-aggressive,74,0.917556,159599
+torus,rust-O(default make),74,1.439033,159599
+torus,rust-O3,74,1.439785,159599
+torus,rust-O3-native,74,1.48063,159599
+torus,odin-speed,74,0.989483,159599
+torus,odin-aggressive,75,0.912627,159599
+torus,odin-speed,75,0.922073,159599
+torus,rust-O3-native,75,1.586449,159599
+torus,rust-O3,75,1.607943,159599
+torus,rust-O(default make),75,1.621056,159599
+torus,rust-O(default make),76,1.653508,159599
+torus,odin-aggressive,76,1.09879,159599
+torus,odin-speed,76,1.035931,159599
+torus,rust-O3-native,76,1.637937,159599
+torus,rust-O3,76,1.582625,159599
+torus,rust-O3,77,1.659949,159599
+torus,rust-O(default make),77,1.701416,159599
+torus,odin-aggressive,77,1.004623,159599
+torus,odin-speed,77,1.031801,159599
+torus,rust-O3-native,77,1.633948,159599
+torus,rust-O3-native,78,1.566758,159599
+torus,rust-O3,78,1.600217,159599
+torus,rust-O(default make),78,1.772306,159599
+torus,odin-aggressive,78,0.964453,159599
+torus,odin-speed,78,1.027833,159599
+torus,odin-speed,79,1.117702,159599
+torus,rust-O3-native,79,1.546159,159599
+torus,rust-O3,79,1.498748,159599
+torus,rust-O(default make),79,1.57827,159599
+torus,odin-aggressive,79,1.033968,159599
+torus,rust-O(default make),80,1.558368,159599
+torus,rust-O3,80,1.684431,159599
+torus,rust-O3-native,80,1.644009,159599
+torus,odin-speed,80,1.054481,159599
+torus,odin-aggressive,80,1.187046,159599
+torus,rust-O3,81,1.684359,159599
+torus,rust-O3-native,81,1.696115,159599
+torus,odin-speed,81,1.036283,159599
+torus,odin-aggressive,81,1.047584,159599
+torus,rust-O(default make),81,1.592644,159599
+torus,rust-O3-native,82,1.626255,159599
+torus,odin-speed,82,1.001426,159599
+torus,odin-aggressive,82,0.998558,159599
+torus,rust-O(default make),82,1.662997,159599
+torus,rust-O3,82,1.635192,159599
+torus,odin-speed,83,1.067341,159599
+torus,odin-aggressive,83,1.122454,159599
+torus,rust-O(default make),83,1.548399,159599
+torus,rust-O3,83,1.610841,159599
+torus,rust-O3-native,83,1.685154,159599
+torus,odin-aggressive,84,1.009417,159599
+torus,rust-O(default make),84,1.787994,159599
+torus,rust-O3,84,1.616003,159599
+torus,rust-O3-native,84,1.634394,159599
+torus,odin-speed,84,1.048968,159599
+torus,odin-aggressive,85,1.084017,159599
+torus,odin-speed,85,1.083284,159599
+torus,rust-O3-native,85,1.565697,159599
+torus,rust-O3,85,1.614364,159599
+torus,rust-O(default make),85,1.64479,159599
+torus,rust-O(default make),86,1.597942,159599
+torus,odin-aggressive,86,1.04205,159599
+torus,odin-speed,86,1.03502,159599
+torus,rust-O3-native,86,1.582039,159599
+torus,rust-O3,86,1.541009,159599
+torus,rust-O3,87,1.927187,159599
+torus,rust-O(default make),87,1.512821,159599
+torus,odin-aggressive,87,0.995458,159599
+torus,odin-speed,87,1.072786,159599
+torus,rust-O3-native,87,1.511046,159599
+torus,rust-O3-native,88,1.579624,159599
+torus,rust-O3,88,1.51907,159599
+torus,rust-O(default make),88,1.444681,159599
+torus,odin-aggressive,88,0.925618,159599
+torus,odin-speed,88,0.949953,159599
+torus,odin-speed,89,0.954155,159599
+torus,rust-O3-native,89,1.556861,159599
+torus,rust-O3,89,1.529521,159599
+torus,rust-O(default make),89,1.499767,159599
+torus,odin-aggressive,89,0.938547,159599
+torus,rust-O(default make),90,1.45006,159599
+torus,rust-O3,90,1.481006,159599
+torus,rust-O3-native,90,1.490267,159599
+torus,odin-speed,90,0.941097,159599
+torus,odin-aggressive,90,0.893589,159599
+torus,rust-O3,91,1.494192,159599
+torus,rust-O3-native,91,1.48399,159599
+torus,odin-speed,91,0.937879,159599
+torus,odin-aggressive,91,0.899375,159599
+torus,rust-O(default make),91,1.507302,159599
+torus,rust-O3-native,92,1.540097,159599
+torus,odin-speed,92,0.95233,159599
+torus,odin-aggressive,92,0.923305,159599
+torus,rust-O(default make),92,1.470818,159599
+torus,rust-O3,92,1.53558,159599
+torus,odin-speed,93,0.95332,159599
+torus,odin-aggressive,93,0.934359,159599
+torus,rust-O(default make),93,1.497212,159599
+torus,rust-O3,93,1.518549,159599
+torus,rust-O3-native,93,1.527747,159599
+torus,odin-aggressive,94,0.964928,159599
+torus,rust-O(default make),94,1.554071,159599
+torus,rust-O3,94,1.493984,159599
+torus,rust-O3-native,94,1.567544,159599
+torus,odin-speed,94,0.98368,159599
+torus,odin-aggressive,95,0.879924,159599
+torus,odin-speed,95,0.997248,159599
+torus,rust-O3-native,95,1.52766,159599
+torus,rust-O3,95,1.551923,159599
+torus,rust-O(default make),95,1.753024,159599
+torus,rust-O(default make),96,2.059454,159599
+torus,odin-aggressive,96,0.95302,159599
+torus,odin-speed,96,0.929853,159599
+torus,rust-O3-native,96,1.566984,159599
+torus,rust-O3,96,1.551061,159599
+torus,rust-O3,97,1.540914,159599
+torus,rust-O(default make),97,1.562984,159599
+torus,odin-aggressive,97,1.009285,159599
+torus,odin-speed,97,1.029745,159599
+torus,rust-O3-native,97,1.593195,159599
+torus,rust-O3-native,98,1.589859,159599
+torus,rust-O3,98,1.527575,159599
+torus,rust-O(default make),98,1.429372,159599
+torus,odin-aggressive,98,0.88231,159599
+torus,odin-speed,98,0.939939,159599
+torus,odin-speed,99,0.996849,159599
+torus,rust-O3-native,99,1.511785,159599
+torus,rust-O3,99,1.829086,159599
+torus,rust-O(default make),99,1.532364,159599
+torus,odin-aggressive,99,0.869593,159599
+torus,rust-O(default make),100,1.400469,159599
+torus,rust-O3,100,1.576541,159599
+torus,rust-O3-native,100,1.56219,159599
+torus,odin-speed,100,0.933912,159599
+torus,odin-aggressive,100,0.903509,159599
+sphere-big,rust-O3,1,214.4946,46401890
+sphere-big,rust-O3-native,1,220.004191,46401890
+sphere-big,odin-speed,1,136.457276,46401890
+sphere-big,odin-aggressive,1,124.979501,46401890
+sphere-big,rust-O(default make),1,214.894718,46401890
+sphere-big,rust-O3-native,2,248.081941,46401890
+sphere-big,odin-speed,2,120.650892,46401890
+sphere-big,odin-aggressive,2,115.221256,46401890
+sphere-big,rust-O(default make),2,222.281503,46401890
+sphere-big,rust-O3,2,222.84005,46401890
+sphere-big,odin-speed,3,142.788791,46401890
+sphere-big,odin-aggressive,3,122.482214,46401890
+sphere-big,rust-O(default make),3,228.229657,46401890
+sphere-big,rust-O3,3,233.223903,46401890
+sphere-big,rust-O3-native,3,226.231283,46401890
+sphere-big,odin-aggressive,4,113.99156,46401890
+sphere-big,rust-O(default make),4,211.021972,46401890
+sphere-big,rust-O3,4,214.575644,46401890
+sphere-big,rust-O3-native,4,219.280505,46401890
+sphere-big,odin-speed,4,117.547968,46401890
+sphere-big,odin-aggressive,5,104.280281,46401890
+sphere-big,odin-speed,5,120.578087,46401890
+sphere-big,rust-O3-native,5,226.750964,46401890
+sphere-big,rust-O3,5,236.330805,46401890
+sphere-big,rust-O(default make),5,208.403395,46401890
+sphere-big,rust-O(default make),6,208.211881,46401890
+sphere-big,odin-aggressive,6,114.842904,46401890
+sphere-big,odin-speed,6,121.573185,46401890
+sphere-big,rust-O3-native,6,229.994375,46401890
+sphere-big,rust-O3,6,224.993393,46401890
+sphere-big,rust-O3,7,216.99935,46401890
+sphere-big,rust-O(default make),7,207.929242,46401890
+sphere-big,odin-aggressive,7,106.356927,46401890
+sphere-big,odin-speed,7,130.541737,46401890
+sphere-big,rust-O3-native,7,222.328464,46401890
+sphere-big,rust-O3-native,8,218.919546,46401890
+sphere-big,rust-O3,8,212.804831,46401890
+sphere-big,rust-O(default make),8,210.571984,46401890
+sphere-big,odin-aggressive,8,111.418773,46401890
+sphere-big,odin-speed,8,127.319978,46401890
+sphere-big,odin-speed,9,128.557507,46401890
+sphere-big,rust-O3-native,9,221.774914,46401890
+sphere-big,rust-O3,9,216.029825,46401890
+sphere-big,rust-O(default make),9,212.094057,46401890
+sphere-big,odin-aggressive,9,121.804552,46401890
+sphere-big,rust-O(default make),10,209.795006,46401890
+sphere-big,rust-O3,10,221.885335,46401890
+sphere-big,rust-O3-native,10,220.872574,46401890
+sphere-big,odin-speed,10,119.739593,46401890
+sphere-big,odin-aggressive,10,104.287137,46401890
+sphere-big,rust-O3,11,218.063953,46401890
+sphere-big,rust-O3-native,11,230.016577,46401890
+sphere-big,odin-speed,11,119.281689,46401890
+sphere-big,odin-aggressive,11,105.095151,46401890
+sphere-big,rust-O(default make),11,226.442916,46401890
+sphere-big,rust-O3-native,12,224.767061,46401890
+sphere-big,odin-speed,12,119.783013,46401890
+sphere-big,odin-aggressive,12,104.22568,46401890
+sphere-big,rust-O(default make),12,208.379181,46401890
+sphere-big,rust-O3,12,212.350514,46401890
+sphere-big,odin-speed,13,120.433987,46401890
+sphere-big,odin-aggressive,13,104.372463,46401890
+sphere-big,rust-O(default make),13,209.124421,46401890
+sphere-big,rust-O3,13,214.284027,46401890
+sphere-big,rust-O3-native,13,218.304224,46401890
+sphere-big,odin-aggressive,14,103.095961,46401890
+sphere-big,rust-O(default make),14,208.451867,46401890
+sphere-big,rust-O3,14,213.632279,46401890
+sphere-big,rust-O3-native,14,223.347863,46401890
+sphere-big,odin-speed,14,119.240619,46401890
+sphere-big,odin-aggressive,15,103.23298,46401890
+sphere-big,odin-speed,15,119.511576,46401890
+sphere-big,rust-O3-native,15,219.848769,46401890
+sphere-big,rust-O3,15,212.773559,46401890
+sphere-big,rust-O(default make),15,208.565431,46401890
+sphere-big,rust-O(default make),16,208.218795,46401890
+sphere-big,odin-aggressive,16,102.889818,46401890
+sphere-big,odin-speed,16,118.51817,46401890
+sphere-big,rust-O3-native,16,217.790692,46401890
+sphere-big,rust-O3,16,217.848197,46401890
+sphere-big,rust-O3,17,214.531542,46401890
+sphere-big,rust-O(default make),17,208.342831,46401890
+sphere-big,odin-aggressive,17,103.50533,46401890
+sphere-big,odin-speed,17,118.53638,46401890
+sphere-big,rust-O3-native,17,218.488809,46401890
+sphere-big,rust-O3-native,18,219.523005,46401890
+sphere-big,rust-O3,18,213.445743,46401890
+sphere-big,rust-O(default make),18,207.589086,46401890
+sphere-big,odin-aggressive,18,102.596338,46401890
+sphere-big,odin-speed,18,117.797841,46401890
+sphere-big,odin-speed,19,118.388848,46401890
+sphere-big,rust-O3-native,19,217.281145,46401890
+sphere-big,rust-O3,19,213.064125,46401890
+sphere-big,rust-O(default make),19,208.414194,46401890
+sphere-big,odin-aggressive,19,102.677642,46401890
+sphere-big,rust-O(default make),20,209.30649,46401890
+sphere-big,rust-O3,20,215.442333,46401890
+sphere-big,rust-O3-native,20,220.857545,46401890
+sphere-big,odin-speed,20,119.054525,46401890
+sphere-big,odin-aggressive,20,113.132781,46401890
+sphere-big,rust-O3,21,218.081363,46401890
+sphere-big,rust-O3-native,21,220.547088,46401890
+sphere-big,odin-speed,21,119.395162,46401890
+sphere-big,odin-aggressive,21,103.598888,46401890
+sphere-big,rust-O(default make),21,207.782618,46401890
+sphere-big,rust-O3-native,22,218.275444,46401890
+sphere-big,odin-speed,22,119.38956,46401890
+sphere-big,odin-aggressive,22,103.143311,46401890
+sphere-big,rust-O(default make),22,208.018759,46401890
+sphere-big,rust-O3,22,214.698857,46401890
+sphere-big,odin-speed,23,118.042581,46401890
+sphere-big,odin-aggressive,23,103.049168,46401890
+sphere-big,rust-O(default make),23,208.468503,46401890
+sphere-big,rust-O3,23,213.371409,46401890
+sphere-big,rust-O3-native,23,220.663669,46401890
+sphere-big,odin-aggressive,24,103.977915,46401890
+sphere-big,rust-O(default make),24,209.483123,46401890
+sphere-big,rust-O3,24,214.205436,46401890
+sphere-big,rust-O3-native,24,220.608604,46401890
+sphere-big,odin-speed,24,126.791714,46401890
+sphere-big,odin-aggressive,25,104.104587,46401890
+sphere-big,odin-speed,25,118.763962,46401890
+sphere-big,rust-O3-native,25,229.899423,46401890
+sphere-big,rust-O3,25,216.98634,46401890
+sphere-big,rust-O(default make),25,208.259044,46401890
+sphere-big,rust-O(default make),26,209.311189,46401890
+sphere-big,odin-aggressive,26,103.768377,46401890
+sphere-big,odin-speed,26,118.698876,46401890
+sphere-big,rust-O3-native,26,218.42549,46401890
+sphere-big,rust-O3,26,214.728852,46401890
+sphere-big,rust-O3,27,213.009688,46401890
+sphere-big,rust-O(default make),27,211.871687,46401890
+sphere-big,odin-aggressive,27,102.772437,46401890
+sphere-big,odin-speed,27,119.48785,46401890
+sphere-big,rust-O3-native,27,220.295229,46401890
+sphere-big,rust-O3-native,28,218.992671,46401890
+sphere-big,rust-O3,28,214.241243,46401890
+sphere-big,rust-O(default make),28,213.542565,46401890
+sphere-big,odin-aggressive,28,103.753026,46401890
+sphere-big,odin-speed,28,119.191452,46401890
+sphere-big,odin-speed,29,119.975356,46401890
+sphere-big,rust-O3-native,29,218.906296,46401890
+sphere-big,rust-O3,29,213.347501,46401890
+sphere-big,rust-O(default make),29,209.264556,46401890
+sphere-big,odin-aggressive,29,116.743636,46401890
+sphere-big,rust-O(default make),30,217.736631,46401890
+sphere-big,rust-O3,30,213.607387,46401890
+sphere-big,rust-O3-native,30,223.993692,46401890
+sphere-big,odin-speed,30,119.058915,46401890
+sphere-big,odin-aggressive,30,104.305257,46401890
+sphere-big,rust-O3,31,217.958059,46401890
+sphere-big,rust-O3-native,31,218.91122,46401890
+sphere-big,odin-speed,31,119.063424,46401890
+sphere-big,odin-aggressive,31,106.704348,46401890
+sphere-big,rust-O(default make),31,209.752314,46401890
+sphere-big,rust-O3-native,32,219.504851,46401890
+sphere-big,odin-speed,32,118.612202,46401890
+sphere-big,odin-aggressive,32,103.049494,46401890
+sphere-big,rust-O(default make),32,210.131139,46401890
+sphere-big,rust-O3,32,214.618637,46401890
+sphere-big,odin-speed,33,120.696929,46401890
+sphere-big,odin-aggressive,33,104.418071,46401890
+sphere-big,rust-O(default make),33,212.180234,46401890
+sphere-big,rust-O3,33,213.148931,46401890
+sphere-big,rust-O3-native,33,219.82619,46401890
+sphere-big,odin-aggressive,34,104.779562,46401890
+sphere-big,rust-O(default make),34,208.729581,46401890
+sphere-big,rust-O3,34,213.930654,46401890
+sphere-big,rust-O3-native,34,219.466288,46401890
+sphere-big,odin-speed,34,118.586434,46401890
+sphere-big,odin-aggressive,35,104.069079,46401890
+sphere-big,odin-speed,35,118.602212,46401890
+sphere-big,rust-O3-native,35,220.787318,46401890
+sphere-big,rust-O3,35,215.500226,46401890
+sphere-big,rust-O(default make),35,222.108784,46401890
+sphere-big,rust-O(default make),36,210.727989,46401890
+sphere-big,odin-aggressive,36,104.526655,46401890
+sphere-big,odin-speed,36,121.579352,46401890
+sphere-big,rust-O3-native,36,240.782543,46401890
+sphere-big,rust-O3,36,214.568941,46401890
+sphere-big,rust-O3,37,214.345504,46401890
+sphere-big,rust-O(default make),37,209.3735,46401890
+sphere-big,odin-aggressive,37,103.277668,46401890
+sphere-big,odin-speed,37,119.676941,46401890
+sphere-big,rust-O3-native,37,218.225154,46401890
+sphere-big,rust-O3-native,38,220.788869,46401890
+sphere-big,rust-O3,38,213.035004,46401890
+sphere-big,rust-O(default make),38,208.678087,46401890
+sphere-big,odin-aggressive,38,102.483598,46401890
+sphere-big,odin-speed,38,118.417219,46401890
+sphere-big,odin-speed,39,116.804066,46401890
+sphere-big,rust-O3-native,39,219.143248,46401890
+sphere-big,rust-O3,39,214.307076,46401890
+sphere-big,rust-O(default make),39,207.141053,46401890
+sphere-big,odin-aggressive,39,103.964592,46401890
+sphere-big,rust-O(default make),40,206.784458,46401890
+sphere-big,rust-O3,40,215.304226,46401890
+sphere-big,rust-O3-native,40,219.654267,46401890
+sphere-big,odin-speed,40,118.476951,46401890
+sphere-big,odin-aggressive,40,102.70486,46401890
+sphere-big,rust-O3,41,215.5735,46401890
+sphere-big,rust-O3-native,41,217.642911,46401890
+sphere-big,odin-speed,41,120.018413,46401890
+sphere-big,odin-aggressive,41,103.663214,46401890
+sphere-big,rust-O(default make),41,211.810053,46401890
+sphere-big,rust-O3-native,42,219.858198,46401890
+sphere-big,odin-speed,42,120.146396,46401890
+sphere-big,odin-aggressive,42,105.841395,46401890
+sphere-big,rust-O(default make),42,209.995618,46401890
+sphere-big,rust-O3,42,217.62963,46401890
+sphere-big,odin-speed,43,121.139135,46401890
+sphere-big,odin-aggressive,43,104.739072,46401890
+sphere-big,rust-O(default make),43,210.980198,46401890
+sphere-big,rust-O3,43,214.315194,46401890
+sphere-big,rust-O3-native,43,230.681602,46401890
+sphere-big,odin-aggressive,44,103.501191,46401890
+sphere-big,rust-O(default make),44,208.731399,46401890
+sphere-big,rust-O3,44,223.112427,46401890
+sphere-big,rust-O3-native,44,219.03153,46401890
+sphere-big,odin-speed,44,119.716906,46401890
+sphere-big,odin-aggressive,45,102.951411,46401890
+sphere-big,odin-speed,45,119.710852,46401890
+sphere-big,rust-O3-native,45,221.805624,46401890
+sphere-big,rust-O3,45,214.885292,46401890
+sphere-big,rust-O(default make),45,209.147968,46401890
+sphere-big,rust-O(default make),46,209.013399,46401890
+sphere-big,odin-aggressive,46,110.40413,46401890
+sphere-big,odin-speed,46,118.949021,46401890
+sphere-big,rust-O3-native,46,218.574333,46401890
+sphere-big,rust-O3,46,215.003556,46401890
+sphere-big,rust-O3,47,214.219018,46401890
+sphere-big,rust-O(default make),47,207.952805,46401890
+sphere-big,odin-aggressive,47,102.952813,46401890
+sphere-big,odin-speed,47,118.421806,46401890
+sphere-big,rust-O3-native,47,222.030258,46401890
+sphere-big,rust-O3-native,48,218.650443,46401890
+sphere-big,rust-O3,48,214.647525,46401890
+sphere-big,rust-O(default make),48,208.468467,46401890
+sphere-big,odin-aggressive,48,102.420946,46401890
+sphere-big,odin-speed,48,118.038311,46401890
+sphere-big,odin-speed,49,119.1579,46401890
+sphere-big,rust-O3-native,49,220.052722,46401890
+sphere-big,rust-O3,49,217.270707,46401890
+sphere-big,rust-O(default make),49,211.93325,46401890
+sphere-big,odin-aggressive,49,103.922138,46401890
+sphere-big,rust-O(default make),50,210.299464,46401890
+sphere-big,rust-O3,50,215.204849,46401890
+sphere-big,rust-O3-native,50,219.141023,46401890
+sphere-big,odin-speed,50,119.215838,46401890
+sphere-big,odin-aggressive,50,103.032007,46401890
+sphere-big,rust-O3,51,216.641142,46401890
+sphere-big,rust-O3-native,51,220.815066,46401890
+sphere-big,odin-speed,51,141.531012,46401890
+sphere-big,odin-aggressive,51,130.829468,46401890
+sphere-big,rust-O(default make),51,208.420849,46401890
+sphere-big,rust-O3-native,52,219.324365,46401890
+sphere-big,odin-speed,52,119.475041,46401890
+sphere-big,odin-aggressive,52,102.235829,46401890
+sphere-big,rust-O(default make),52,207.701305,46401890
+sphere-big,rust-O3,52,213.589711,46401890
+sphere-big,odin-speed,53,119.001039,46401890
+sphere-big,odin-aggressive,53,103.001464,46401890
+sphere-big,rust-O(default make),53,214.090403,46401890
+sphere-big,rust-O3,53,212.292052,46401890
+sphere-big,rust-O3-native,53,218.787961,46401890
+sphere-big,odin-aggressive,54,102.99436,46401890
+sphere-big,rust-O(default make),54,208.156649,46401890
+sphere-big,rust-O3,54,213.305599,46401890
+sphere-big,rust-O3-native,54,218.769506,46401890
+sphere-big,odin-speed,54,136.022771,46401890
+sphere-big,odin-aggressive,55,103.53296,46401890
+sphere-big,odin-speed,55,117.875345,46401890
+sphere-big,rust-O3-native,55,219.557146,46401890
+sphere-big,rust-O3,55,213.393475,46401890
+sphere-big,rust-O(default make),55,208.899708,46401890
+sphere-big,rust-O(default make),56,207.927441,46401890
+sphere-big,odin-aggressive,56,102.28316,46401890
+sphere-big,odin-speed,56,118.247512,46401890
+sphere-big,rust-O3-native,56,220.480159,46401890
+sphere-big,rust-O3,56,230.285279,46401890
+sphere-big,rust-O3,57,216.079659,46401890
+sphere-big,rust-O(default make),57,208.311982,46401890
+sphere-big,odin-aggressive,57,103.308199,46401890
+sphere-big,odin-speed,57,119.166032,46401890
+sphere-big,rust-O3-native,57,218.154655,46401890
+sphere-big,rust-O3-native,58,218.74244,46401890
+sphere-big,rust-O3,58,214.268362,46401890
+sphere-big,rust-O(default make),58,208.431472,46401890
+sphere-big,odin-aggressive,58,102.878015,46401890
+sphere-big,odin-speed,58,120.165046,46401890
+sphere-big,odin-speed,59,119.709276,46401890
+sphere-big,rust-O3-native,59,220.552029,46401890
+sphere-big,rust-O3,59,213.704027,46401890
+sphere-big,rust-O(default make),59,209.163644,46401890
+sphere-big,odin-aggressive,59,103.191536,46401890
+sphere-big,rust-O(default make),60,210.084556,46401890
+sphere-big,rust-O3,60,213.098622,46401890
+sphere-big,rust-O3-native,60,220.99703,46401890
+sphere-big,odin-speed,60,118.521736,46401890
+sphere-big,odin-aggressive,60,102.813832,46401890
+sphere-big,rust-O3,61,215.041037,46401890
+sphere-big,rust-O3-native,61,222.3504,46401890
+sphere-big,odin-speed,61,118.110525,46401890
+sphere-big,odin-aggressive,61,103.543798,46401890
+sphere-big,rust-O(default make),61,207.662937,46401890
+sphere-big,rust-O3-native,62,217.52122,46401890
+sphere-big,odin-speed,62,118.651491,46401890
+sphere-big,odin-aggressive,62,107.102172,46401890
+sphere-big,rust-O(default make),62,206.392847,46401890
+sphere-big,rust-O3,62,213.100292,46401890
+sphere-big,odin-speed,63,118.104391,46401890
+sphere-big,odin-aggressive,63,102.671489,46401890
+sphere-big,rust-O(default make),63,210.790876,46401890
+sphere-big,rust-O3,63,214.462972,46401890
+sphere-big,rust-O3-native,63,223.66688,46401890
+sphere-big,odin-aggressive,64,103.997036,46401890
+sphere-big,rust-O(default make),64,209.353607,46401890
+sphere-big,rust-O3,64,216.626426,46401890
+sphere-big,rust-O3-native,64,258.075167,46401890
+sphere-big,odin-speed,64,124.86479,46401890
+sphere-big,odin-aggressive,65,102.748946,46401890
+sphere-big,odin-speed,65,134.620811,46401890
+sphere-big,rust-O3-native,65,228.309477,46401890
+sphere-big,rust-O3,65,220.748493,46401890
+sphere-big,rust-O(default make),65,209.488663,46401890
+sphere-big,rust-O(default make),66,209.451025,46401890
+sphere-big,odin-aggressive,66,103.6682,46401890
+sphere-big,odin-speed,66,120.505691,46401890
+sphere-big,rust-O3-native,66,219.436844,46401890
+sphere-big,rust-O3,66,215.409709,46401890
+sphere-big,rust-O3,67,224.160804,46401890
+sphere-big,rust-O(default make),67,260.785206,46401890
+sphere-big,odin-aggressive,67,111.159609,46401890
+sphere-big,odin-speed,67,120.774572,46401890
+sphere-big,rust-O3-native,67,218.883304,46401890
+sphere-big,rust-O3-native,68,220.593569,46401890
+sphere-big,rust-O3,68,214.926702,46401890
+sphere-big,rust-O(default make),68,209.675942,46401890
+sphere-big,odin-aggressive,68,103.716069,46401890
+sphere-big,odin-speed,68,118.95247,46401890
+sphere-big,odin-speed,69,116.923337,46401890
+sphere-big,rust-O3-native,69,220.851472,46401890
+sphere-big,rust-O3,69,216.564976,46401890
+sphere-big,rust-O(default make),69,209.12597,46401890
+sphere-big,odin-aggressive,69,103.604557,46401890
+sphere-big,rust-O(default make),70,209.238696,46401890
+sphere-big,rust-O3,70,215.659885,46401890
+sphere-big,rust-O3-native,70,220.741932,46401890
+sphere-big,odin-speed,70,118.28714,46401890
+sphere-big,odin-aggressive,70,105.963666,46401890
+sphere-big,rust-O3,71,219.621352,46401890
+sphere-big,rust-O3-native,71,222.51484,46401890
+sphere-big,odin-speed,71,124.184289,46401890
+sphere-big,odin-aggressive,71,105.990471,46401890
+sphere-big,rust-O(default make),71,210.529475,46401890
+sphere-big,rust-O3-native,72,220.984353,46401890
+sphere-big,odin-speed,72,119.781821,46401890
+sphere-big,odin-aggressive,72,103.799007,46401890
+sphere-big,rust-O(default make),72,210.030647,46401890
+sphere-big,rust-O3,72,214.117912,46401890
+sphere-big,odin-speed,73,119.286541,46401890
+sphere-big,odin-aggressive,73,121.034216,46401890
+sphere-big,rust-O(default make),73,209.448826,46401890
+sphere-big,rust-O3,73,215.686304,46401890
+sphere-big,rust-O3-native,73,219.79355,46401890
+sphere-big,odin-aggressive,74,102.953896,46401890
+sphere-big,rust-O(default make),74,209.840064,46401890
+sphere-big,rust-O3,74,212.845566,46401890
+sphere-big,rust-O3-native,74,218.646111,46401890
+sphere-big,odin-speed,74,119.498831,46401890
+sphere-big,odin-aggressive,75,102.762957,46401890
+sphere-big,odin-speed,75,117.679894,46401890
+sphere-big,rust-O3-native,75,218.843243,46401890
+sphere-big,rust-O3,75,214.736744,46401890
+sphere-big,rust-O(default make),75,210.118612,46401890
+sphere-big,rust-O(default make),76,209.711715,46401890
+sphere-big,odin-aggressive,76,102.626469,46401890
+sphere-big,odin-speed,76,120.760924,46401890
+sphere-big,rust-O3-native,76,218.655996,46401890
+sphere-big,rust-O3,76,215.267575,46401890
+sphere-big,rust-O3,77,213.113415,46401890
+sphere-big,rust-O(default make),77,208.292278,46401890
+sphere-big,odin-aggressive,77,102.340799,46401890
+sphere-big,odin-speed,77,119.622639,46401890
+sphere-big,rust-O3-native,77,220.495576,46401890
+sphere-big,rust-O3-native,78,219.427008,46401890
+sphere-big,rust-O3,78,219.450872,46401890
+sphere-big,rust-O(default make),78,211.049195,46401890
+sphere-big,odin-aggressive,78,101.955645,46401890
+sphere-big,odin-speed,78,118.52763,46401890
+sphere-big,odin-speed,79,117.698625,46401890
+sphere-big,rust-O3-native,79,218.831658,46401890
+sphere-big,rust-O3,79,215.469779,46401890
+sphere-big,rust-O(default make),79,209.873557,46401890
+sphere-big,odin-aggressive,79,103.93484,46401890
+sphere-big,rust-O(default make),80,207.901091,46401890
+sphere-big,rust-O3,80,215.68267,46401890
+sphere-big,rust-O3-native,80,221.296502,46401890
+sphere-big,odin-speed,80,118.341554,46401890
+sphere-big,odin-aggressive,80,103.865466,46401890
+sphere-big,rust-O3,81,213.761767,46401890
+sphere-big,rust-O3-native,81,219.916968,46401890
+sphere-big,odin-speed,81,119.673846,46401890
+sphere-big,odin-aggressive,81,103.968524,46401890
+sphere-big,rust-O(default make),81,210.520195,46401890
+sphere-big,rust-O3-native,82,219.492907,46401890
+sphere-big,odin-speed,82,118.510311,46401890
+sphere-big,odin-aggressive,82,102.833001,46401890
+sphere-big,rust-O(default make),82,210.225309,46401890
+sphere-big,rust-O3,82,214.345607,46401890
+sphere-big,odin-speed,83,118.894889,46401890
+sphere-big,odin-aggressive,83,103.611934,46401890
+sphere-big,rust-O(default make),83,208.387512,46401890
+sphere-big,rust-O3,83,214.607839,46401890
+sphere-big,rust-O3-native,83,220.061514,46401890
+sphere-big,odin-aggressive,84,123.584739,46401890
+sphere-big,rust-O(default make),84,211.66005,46401890
+sphere-big,rust-O3,84,213.168106,46401890
+sphere-big,rust-O3-native,84,220.270089,46401890
+sphere-big,odin-speed,84,121.534297,46401890
+sphere-big,odin-aggressive,85,104.592211,46401890
+sphere-big,odin-speed,85,120.295097,46401890
+sphere-big,rust-O3-native,85,222.450997,46401890
+sphere-big,rust-O3,85,213.125586,46401890
+sphere-big,rust-O(default make),85,207.763621,46401890
+sphere-big,rust-O(default make),86,210.127835,46401890
+sphere-big,odin-aggressive,86,102.387061,46401890
+sphere-big,odin-speed,86,118.529681,46401890
+sphere-big,rust-O3-native,86,217.991277,46401890
+sphere-big,rust-O3,86,212.546692,46401890
+sphere-big,rust-O3,87,229.930752,46401890
+sphere-big,rust-O(default make),87,211.51146,46401890
+sphere-big,odin-aggressive,87,102.977214,46401890
+sphere-big,odin-speed,87,118.997355,46401890
+sphere-big,rust-O3-native,87,220.463367,46401890
+sphere-big,rust-O3-native,88,218.925317,46401890
+sphere-big,rust-O3,88,215.096164,46401890
+sphere-big,rust-O(default make),88,210.660473,46401890
+sphere-big,odin-aggressive,88,103.395845,46401890
+sphere-big,odin-speed,88,118.857358,46401890
+sphere-big,odin-speed,89,119.664157,46401890
+sphere-big,rust-O3-native,89,221.345963,46401890
+sphere-big,rust-O3,89,214.029541,46401890
+sphere-big,rust-O(default make),89,210.788053,46401890
+sphere-big,odin-aggressive,89,103.405773,46401890
+sphere-big,rust-O(default make),90,207.700533,46401890
+sphere-big,rust-O3,90,213.385587,46401890
+sphere-big,rust-O3-native,90,219.561066,46401890
+sphere-big,odin-speed,90,120.081295,46401890
+sphere-big,odin-aggressive,90,102.159596,46401890
+sphere-big,rust-O3,91,214.21385,46401890
+sphere-big,rust-O3-native,91,220.383105,46401890
+sphere-big,odin-speed,91,120.556909,46401890
+sphere-big,odin-aggressive,91,103.723905,46401890
+sphere-big,rust-O(default make),91,208.813756,46401890
+sphere-big,rust-O3-native,92,225.424835,46401890
+sphere-big,odin-speed,92,120.534431,46401890
+sphere-big,odin-aggressive,92,104.864099,46401890
+sphere-big,rust-O(default make),92,208.765718,46401890
+sphere-big,rust-O3,92,213.986908,46401890
+sphere-big,odin-speed,93,120.17788,46401890
+sphere-big,odin-aggressive,93,102.814559,46401890
+sphere-big,rust-O(default make),93,208.561526,46401890
+sphere-big,rust-O3,93,213.757806,46401890
+sphere-big,rust-O3-native,93,218.914752,46401890
+sphere-big,odin-aggressive,94,103.792183,46401890
+sphere-big,rust-O(default make),94,209.558799,46401890
+sphere-big,rust-O3,94,216.924437,46401890
+sphere-big,rust-O3-native,94,219.203412,46401890
+sphere-big,odin-speed,94,119.703473,46401890
+sphere-big,odin-aggressive,95,103.780109,46401890
+sphere-big,odin-speed,95,125.939643,46401890
+sphere-big,rust-O3-native,95,219.022988,46401890
+sphere-big,rust-O3,95,212.54245,46401890
+sphere-big,rust-O(default make),95,209.46645,46401890
+sphere-big,rust-O(default make),96,208.227808,46401890
+sphere-big,odin-aggressive,96,104.292178,46401890
+sphere-big,odin-speed,96,119.106902,46401890
+sphere-big,rust-O3-native,96,222.302545,46401890
+sphere-big,rust-O3,96,216.269823,46401890
+sphere-big,rust-O3,97,215.341043,46401890
+sphere-big,rust-O(default make),97,211.313314,46401890
+sphere-big,odin-aggressive,97,103.966871,46401890
+sphere-big,odin-speed,97,120.022962,46401890
+sphere-big,rust-O3-native,97,220.348435,46401890
+sphere-big,rust-O3-native,98,218.682267,46401890
+sphere-big,rust-O3,98,214.749972,46401890
+sphere-big,rust-O(default make),98,210.77114,46401890
+sphere-big,odin-aggressive,98,122.961689,46401890
+sphere-big,odin-speed,98,119.684311,46401890
+sphere-big,odin-speed,99,119.205416,46401890
+sphere-big,rust-O3-native,99,219.149669,46401890
+sphere-big,rust-O3,99,214.933696,46401890
+sphere-big,rust-O(default make),99,209.422031,46401890
+sphere-big,odin-aggressive,99,103.714859,46401890
+sphere-big,rust-O(default make),100,210.464238,46401890
+sphere-big,rust-O3,100,214.201219,46401890
+sphere-big,rust-O3-native,100,219.885975,46401890
+sphere-big,odin-speed,100,118.700646,46401890
+sphere-big,odin-aggressive,100,103.137584,46401890
+torus-big,rust-O3,1,853.150925,190273323
+torus-big,rust-O3-native,1,877.111499,190273323
+torus-big,odin-speed,1,478.640015,190273323
+torus-big,odin-aggressive,1,418.684827,190273323
+torus-big,rust-O(default make),1,836.705769,190273323
+torus-big,rust-O3-native,2,875.990484,190273323
+torus-big,odin-speed,2,484.015872,190273323
+torus-big,odin-aggressive,2,491.382152,190273323
+torus-big,rust-O(default make),2,828.377194,190273323
+torus-big,rust-O3,2,858.873946,190273323
+torus-big,odin-speed,3,478.436954,190273323
+torus-big,odin-aggressive,3,419.594527,190273323
+torus-big,rust-O(default make),3,830.837105,190273323
+torus-big,rust-O3,3,852.804866,190273323
+torus-big,rust-O3-native,3,873.316959,190273323
+torus-big,odin-aggressive,4,418.908099,190273323
+torus-big,rust-O(default make),4,829.570228,190273323
+torus-big,rust-O3,4,848.916489,190273323
+torus-big,rust-O3-native,4,871.070365,190273323
+torus-big,odin-speed,4,487.570298,190273323
+torus-big,odin-aggressive,5,421.056135,190273323
+torus-big,odin-speed,5,476.497627,190273323
+torus-big,rust-O3-native,5,873.231692,190273323
+torus-big,rust-O3,5,858.16869,190273323
+torus-big,rust-O(default make),5,835.898763,190273323
+torus-big,rust-O(default make),6,837.205401,190273323
+torus-big,odin-aggressive,6,447.451197,190273323
+torus-big,odin-speed,6,489.098806,190273323
+torus-big,rust-O3-native,6,879.709955,190273323
+torus-big,rust-O3,6,852.328561,190273323
+torus-big,rust-O3,7,885.266046,190273323
+torus-big,rust-O(default make),7,831.625421,190273323
+torus-big,odin-aggressive,7,416.737872,190273323
+torus-big,odin-speed,7,486.545388,190273323
+torus-big,rust-O3-native,7,876.183919,190273323
+torus-big,rust-O3-native,8,869.246938,190273323
+torus-big,rust-O3,8,853.530796,190273323
+torus-big,rust-O(default make),8,831.082975,190273323
+torus-big,odin-aggressive,8,417.092781,190273323
+torus-big,odin-speed,8,516.402747,190273323
+torus-big,odin-speed,9,499.144376,190273323
+torus-big,rust-O3-native,9,871.607665,190273323
+torus-big,rust-O3,9,851.481823,190273323
+torus-big,rust-O(default make),9,830.790324,190273323
+torus-big,odin-aggressive,9,420.146754,190273323
+torus-big,rust-O(default make),10,838.968968,190273323
+torus-big,rust-O3,10,855.415921,190273323
+torus-big,rust-O3-native,10,869.849944,190273323
+torus-big,odin-speed,10,477.382132,190273323
+torus-big,odin-aggressive,10,467.577346,190273323
+torus-big,rust-O3,11,914.797921,190273323
+torus-big,rust-O3-native,11,872.40787,190273323
+torus-big,odin-speed,11,532.455656,190273323
+torus-big,odin-aggressive,11,441.421178,190273323
+torus-big,rust-O(default make),11,827.977224,190273323
+torus-big,rust-O3-native,12,868.851645,190273323
+torus-big,odin-speed,12,479.918311,190273323
+torus-big,odin-aggressive,12,414.308254,190273323
+torus-big,rust-O(default make),12,831.462292,190273323
+torus-big,rust-O3,12,849.681988,190273323
+torus-big,odin-speed,13,483.420877,190273323
+torus-big,odin-aggressive,13,424.208342,190273323
+torus-big,rust-O(default make),13,832.826165,190273323
+torus-big,rust-O3,13,859.208637,190273323
+torus-big,rust-O3-native,13,874.863408,190273323
+torus-big,odin-aggressive,14,416.596298,190273323
+torus-big,rust-O(default make),14,831.325162,190273323
+torus-big,rust-O3,14,854.774549,190273323
+torus-big,rust-O3-native,14,875.19646,190273323
+torus-big,odin-speed,14,477.096587,190273323
+torus-big,odin-aggressive,15,420.374498,190273323
+torus-big,odin-speed,15,493.50857,190273323
+torus-big,rust-O3-native,15,875.379315,190273323
+torus-big,rust-O3,15,871.948485,190273323
+torus-big,rust-O(default make),15,851.253469,190273323
+torus-big,rust-O(default make),16,836.447004,190273323
+torus-big,odin-aggressive,16,417.980312,190273323
+torus-big,odin-speed,16,500.132578,190273323
+torus-big,rust-O3-native,16,872.049567,190273323
+torus-big,rust-O3,16,858.028023,190273323
+torus-big,rust-O3,17,851.156106,190273323
+torus-big,rust-O(default make),17,827.821217,190273323
+torus-big,odin-aggressive,17,452.85351,190273323
+torus-big,odin-speed,17,481.112719,190273323
+torus-big,rust-O3-native,17,871.843262,190273323
+torus-big,rust-O3-native,18,875.201121,190273323
+torus-big,rust-O3,18,861.588017,190273323
+torus-big,rust-O(default make),18,832.689374,190273323
+torus-big,odin-aggressive,18,418.332664,190273323
+torus-big,odin-speed,18,484.126798,190273323
+torus-big,odin-speed,19,483.211007,190273323
+torus-big,rust-O3-native,19,873.43652,190273323
+torus-big,rust-O3,19,853.025577,190273323
+torus-big,rust-O(default make),19,829.283885,190273323
+torus-big,odin-aggressive,19,418.698945,190273323
+torus-big,rust-O(default make),20,832.99682,190273323
+torus-big,rust-O3,20,855.355065,190273323
+torus-big,rust-O3-native,20,878.359158,190273323
+torus-big,odin-speed,20,484.380345,190273323
+torus-big,odin-aggressive,20,415.945878,190273323
+torus-big,rust-O3,21,851.862077,190273323
+torus-big,rust-O3-native,21,875.00585,190273323
+torus-big,odin-speed,21,483.303956,190273323
+torus-big,odin-aggressive,21,417.936261,190273323
+torus-big,rust-O(default make),21,830.228722,190273323
+torus-big,rust-O3-native,22,869.018139,190273323
+torus-big,odin-speed,22,481.092792,190273323
+torus-big,odin-aggressive,22,422.00812,190273323
+torus-big,rust-O(default make),22,833.671678,190273323
+torus-big,rust-O3,22,886.435239,190273323
+torus-big,odin-speed,23,481.513346,190273323
+torus-big,odin-aggressive,23,426.320762,190273323
+torus-big,rust-O(default make),23,834.295286,190273323
+torus-big,rust-O3,23,857.683414,190273323
+torus-big,rust-O3-native,23,871.311154,190273323
+torus-big,odin-aggressive,24,422.106127,190273323
+torus-big,rust-O(default make),24,837.427071,190273323
+torus-big,rust-O3,24,854.413051,190273323
+torus-big,rust-O3-native,24,918.501265,190273323
+torus-big,odin-speed,24,521.81774,190273323
+torus-big,odin-aggressive,25,419.891488,190273323
+torus-big,odin-speed,25,494.652848,190273323
+torus-big,rust-O3-native,25,876.744094,190273323
+torus-big,rust-O3,25,850.212757,190273323
+torus-big,rust-O(default make),25,825.654936,190273323
+torus-big,rust-O(default make),26,833.82545,190273323
+torus-big,odin-aggressive,26,419.729769,190273323
+torus-big,odin-speed,26,478.610538,190273323
+torus-big,rust-O3-native,26,875.153471,190273323
+torus-big,rust-O3,26,863.804117,190273323
+torus-big,rust-O3,27,855.110248,190273323
+torus-big,rust-O(default make),27,831.667742,190273323
+torus-big,odin-aggressive,27,420.864996,190273323
+torus-big,odin-speed,27,479.767878,190273323
+torus-big,rust-O3-native,27,876.946471,190273323
+torus-big,rust-O3-native,28,880.404078,190273323
+torus-big,rust-O3,28,859.054292,190273323
+torus-big,rust-O(default make),28,835.807086,190273323
+torus-big,odin-aggressive,28,423.841772,190273323
+torus-big,odin-speed,28,479.02225,190273323
+torus-big,odin-speed,29,483.807374,190273323
+torus-big,rust-O3-native,29,883.620215,190273323
+torus-big,rust-O3,29,876.045813,190273323
+torus-big,rust-O(default make),29,829.483186,190273323
+torus-big,odin-aggressive,29,424.482329,190273323
+torus-big,rust-O(default make),30,840.112408,190273323
+torus-big,rust-O3,30,851.222309,190273323
+torus-big,rust-O3-native,30,874.405499,190273323
+torus-big,odin-speed,30,480.513574,190273323
+torus-big,odin-aggressive,30,416.45492,190273323
+torus-big,rust-O3,31,852.107631,190273323
+torus-big,rust-O3-native,31,873.860828,190273323
+torus-big,odin-speed,31,478.472174,190273323
+torus-big,odin-aggressive,31,420.84795,190273323
+torus-big,rust-O(default make),31,834.734574,190273323
+torus-big,rust-O3-native,32,870.91077,190273323
+torus-big,odin-speed,32,478.664502,190273323
+torus-big,odin-aggressive,32,448.942874,190273323
+torus-big,rust-O(default make),32,825.242732,190273323
+torus-big,rust-O3,32,849.940145,190273323
+torus-big,odin-speed,33,492.087559,190273323
+torus-big,odin-aggressive,33,417.096761,190273323
+torus-big,rust-O(default make),33,831.026483,190273323
+torus-big,rust-O3,33,849.829886,190273323
+torus-big,rust-O3-native,33,871.805863,190273323
+torus-big,odin-aggressive,34,417.560752,190273323
+torus-big,rust-O(default make),34,829.020607,190273323
+torus-big,rust-O3,34,854.295161,190273323
+torus-big,rust-O3-native,34,872.844124,190273323
+torus-big,odin-speed,34,480.011779,190273323
+torus-big,odin-aggressive,35,417.994673,190273323
+torus-big,odin-speed,35,474.792855,190273323
+torus-big,rust-O3-native,35,871.985268,190273323
+torus-big,rust-O3,35,876.467651,190273323
+torus-big,rust-O(default make),35,829.323449,190273323
+torus-big,rust-O(default make),36,828.987715,190273323
+torus-big,odin-aggressive,36,420.633033,190273323
+torus-big,odin-speed,36,475.468896,190273323
+torus-big,rust-O3-native,36,867.708187,190273323
+torus-big,rust-O3,36,876.709973,190273323
+torus-big,rust-O3,37,851.193672,190273323
+torus-big,rust-O(default make),37,831.731595,190273323
+torus-big,odin-aggressive,37,448.713561,190273323
+torus-big,odin-speed,37,478.769058,190273323
+torus-big,rust-O3-native,37,870.852671,190273323
+torus-big,rust-O3-native,38,871.97606,190273323
+torus-big,rust-O3,38,851.588518,190273323
+torus-big,rust-O(default make),38,831.929759,190273323
+torus-big,odin-aggressive,38,457.598944,190273323
+torus-big,odin-speed,38,475.201181,190273323
+torus-big,odin-speed,39,480.155703,190273323
+torus-big,rust-O3-native,39,877.599806,190273323
+torus-big,rust-O3,39,859.378239,190273323
+torus-big,rust-O(default make),39,841.210967,190273323
+torus-big,odin-aggressive,39,445.773656,190273323
+torus-big,rust-O(default make),40,827.384944,190273323
+torus-big,rust-O3,40,857.212603,190273323
+torus-big,rust-O3-native,40,883.059786,190273323
+torus-big,odin-speed,40,520.625,190273323
+torus-big,odin-aggressive,40,419.274783,190273323
+torus-big,rust-O3,41,857.222564,190273323
+torus-big,rust-O3-native,41,876.12499,190273323
+torus-big,odin-speed,41,491.087854,190273323
+torus-big,odin-aggressive,41,419.095381,190273323
+torus-big,rust-O(default make),41,839.33724,190273323
+torus-big,rust-O3-native,42,874.245229,190273323
+torus-big,odin-speed,42,478.8092,190273323
+torus-big,odin-aggressive,42,420.857909,190273323
+torus-big,rust-O(default make),42,840.18743,190273323
+torus-big,rust-O3,42,857.554038,190273323
+torus-big,odin-speed,43,480.975434,190273323
+torus-big,odin-aggressive,43,419.457664,190273323
+torus-big,rust-O(default make),43,832.486051,190273323
+torus-big,rust-O3,43,848.944741,190273323
+torus-big,rust-O3-native,43,876.000648,190273323
+torus-big,odin-aggressive,44,425.318833,190273323
+torus-big,rust-O(default make),44,830.236692,190273323
+torus-big,rust-O3,44,865.686786,190273323
+torus-big,rust-O3-native,44,885.59224,190273323
+torus-big,odin-speed,44,482.067208,190273323
+torus-big,odin-aggressive,45,417.820136,190273323
+torus-big,odin-speed,45,484.013021,190273323
+torus-big,rust-O3-native,45,874.326534,190273323
+torus-big,rust-O3,45,851.987742,190273323
+torus-big,rust-O(default make),45,833.899353,190273323
+torus-big,rust-O(default make),46,838.530813,190273323
+torus-big,odin-aggressive,46,416.687064,190273323
+torus-big,odin-speed,46,486.981977,190273323
+torus-big,rust-O3-native,46,876.930705,190273323
+torus-big,rust-O3,46,853.811882,190273323
+torus-big,rust-O3,47,857.58106,190273323
+torus-big,rust-O(default make),47,840.886178,190273323
+torus-big,odin-aggressive,47,426.22059,190273323
+torus-big,odin-speed,47,486.581565,190273323
+torus-big,rust-O3-native,47,874.425316,190273323
+torus-big,rust-O3-native,48,879.342929,190273323
+torus-big,rust-O3,48,852.371385,190273323
+torus-big,rust-O(default make),48,836.480343,190273323
+torus-big,odin-aggressive,48,420.270113,190273323
+torus-big,odin-speed,48,482.989456,190273323
+torus-big,odin-speed,49,505.62074,190273323
+torus-big,rust-O3-native,49,890.29603,190273323
+torus-big,rust-O3,49,853.147245,190273323
+torus-big,rust-O(default make),49,829.473732,190273323
+torus-big,odin-aggressive,49,417.321815,190273323
+torus-big,rust-O(default make),50,828.737266,190273323
+torus-big,rust-O3,50,851.15751,190273323
+torus-big,rust-O3-native,50,865.273055,190273323
+torus-big,odin-speed,50,483.818021,190273323
+torus-big,odin-aggressive,50,418.990871,190273323
+torus-big,rust-O3,51,850.566977,190273323
+torus-big,rust-O3-native,51,882.280674,190273323
+torus-big,odin-speed,51,482.047361,190273323
+torus-big,odin-aggressive,51,419.079058,190273323
+torus-big,rust-O(default make),51,833.552905,190273323
+torus-big,rust-O3-native,52,893.440056,190273323
+torus-big,odin-speed,52,476.540632,190273323
+torus-big,odin-aggressive,52,421.258718,190273323
+torus-big,rust-O(default make),52,845.348691,190273323
+torus-big,rust-O3,52,848.275788,190273323
+torus-big,odin-speed,53,474.111392,190273323
+torus-big,odin-aggressive,53,415.090981,190273323
+torus-big,rust-O(default make),53,827.894455,190273323
+torus-big,rust-O3,53,851.579966,190273323
+torus-big,rust-O3-native,53,876.674437,190273323
+torus-big,odin-aggressive,54,418.322758,190273323
+torus-big,rust-O(default make),54,833.405481,190273323
+torus-big,rust-O3,54,851.188067,190273323
+torus-big,rust-O3-native,54,873.201164,190273323
+torus-big,odin-speed,54,485.148326,190273323
+torus-big,odin-aggressive,55,426.343744,190273323
+torus-big,odin-speed,55,481.819203,190273323
+torus-big,rust-O3-native,55,877.753225,190273323
+torus-big,rust-O3,55,858.391697,190273323
+torus-big,rust-O(default make),55,837.298454,190273323
+torus-big,rust-O(default make),56,835.503461,190273323
+torus-big,odin-aggressive,56,419.23627,190273323
+torus-big,odin-speed,56,482.27278,190273323
+torus-big,rust-O3-native,56,878.192936,190273323
+torus-big,rust-O3,56,863.016714,190273323
+torus-big,rust-O3,57,853.065489,190273323
+torus-big,rust-O(default make),57,827.259057,190273323
+torus-big,odin-aggressive,57,416.635568,190273323
+torus-big,odin-speed,57,477.631084,190273323
+torus-big,rust-O3-native,57,879.360096,190273323
+torus-big,rust-O3-native,58,875.14317,190273323
+torus-big,rust-O3,58,851.365746,190273323
+torus-big,rust-O(default make),58,828.737524,190273323
+torus-big,odin-aggressive,58,422.492088,190273323
+torus-big,odin-speed,58,479.169947,190273323
+torus-big,odin-speed,59,482.899568,190273323
+torus-big,rust-O3-native,59,875.707854,190273323
+torus-big,rust-O3,59,850.970376,190273323
+torus-big,rust-O(default make),59,830.164065,190273323
+torus-big,odin-aggressive,59,421.75116,190273323
+torus-big,rust-O(default make),60,828.016133,190273323
+torus-big,rust-O3,60,858.216767,190273323
+torus-big,rust-O3-native,60,871.533711,190273323
+torus-big,odin-speed,60,483.609411,190273323
+torus-big,odin-aggressive,60,448.493125,190273323
+torus-big,rust-O3,61,852.711984,190273323
+torus-big,rust-O3-native,61,877.868681,190273323
+torus-big,odin-speed,61,485.60011,190273323
+torus-big,odin-aggressive,61,417.349462,190273323
+torus-big,rust-O(default make),61,835.976507,190273323
+torus-big,rust-O3-native,62,878.970205,190273323
+torus-big,odin-speed,62,478.315511,190273323
+torus-big,odin-aggressive,62,413.274786,190273323
+torus-big,rust-O(default make),62,864.974459,190273323
+torus-big,rust-O3,62,851.311139,190273323
+torus-big,odin-speed,63,478.824954,190273323
+torus-big,odin-aggressive,63,418.897557,190273323
+torus-big,rust-O(default make),63,841.485668,190273323
+torus-big,rust-O3,63,852.626418,190273323
+torus-big,rust-O3-native,63,878.248925,190273323
+torus-big,odin-aggressive,64,449.487879,190273323
+torus-big,rust-O(default make),64,830.072909,190273323
+torus-big,rust-O3,64,880.711855,190273323
+torus-big,rust-O3-native,64,873.254687,190273323
+torus-big,odin-speed,64,477.016746,190273323
+torus-big,odin-aggressive,65,449.815859,190273323
+torus-big,odin-speed,65,475.135259,190273323
+torus-big,rust-O3-native,65,880.364882,190273323
+torus-big,rust-O3,65,858.685809,190273323
+torus-big,rust-O(default make),65,829.553544,190273323
+torus-big,rust-O(default make),66,834.162205,190273323
+torus-big,odin-aggressive,66,428.496416,190273323
+torus-big,odin-speed,66,482.906599,190273323
+torus-big,rust-O3-native,66,878.860507,190273323
+torus-big,rust-O3,66,853.948776,190273323
+torus-big,rust-O3,67,854.487939,190273323
+torus-big,rust-O(default make),67,849.923034,190273323
+torus-big,odin-aggressive,67,420.097833,190273323
+torus-big,odin-speed,67,483.029698,190273323
+torus-big,rust-O3-native,67,894.984437,190273323
+torus-big,rust-O3-native,68,875.284182,190273323
+torus-big,rust-O3,68,850.229726,190273323
+torus-big,rust-O(default make),68,829.197013,190273323
+torus-big,odin-aggressive,68,420.506299,190273323
+torus-big,odin-speed,68,489.230001,190273323
+torus-big,odin-speed,69,551.851837,190273323
+torus-big,rust-O3-native,69,875.831489,190273323
+torus-big,rust-O3,69,850.491993,190273323
+torus-big,rust-O(default make),69,831.489084,190273323
+torus-big,odin-aggressive,69,418.677198,190273323
+torus-big,rust-O(default make),70,832.087503,190273323
+torus-big,rust-O3,70,852.53394,190273323
+torus-big,rust-O3-native,70,871.720327,190273323
+torus-big,odin-speed,70,476.605012,190273323
+torus-big,odin-aggressive,70,448.606369,190273323
+torus-big,rust-O3,71,853.231114,190273323
+torus-big,rust-O3-native,71,873.485303,190273323
+torus-big,odin-speed,71,476.648663,190273323
+torus-big,odin-aggressive,71,421.379353,190273323
+torus-big,rust-O(default make),71,835.144498,190273323
+torus-big,rust-O3-native,72,872.617924,190273323
+torus-big,odin-speed,72,478.64071,190273323
+torus-big,odin-aggressive,72,417.685717,190273323
+torus-big,rust-O(default make),72,835.034103,190273323
+torus-big,rust-O3,72,852.740891,190273323
+torus-big,odin-speed,73,478.84421,190273323
+torus-big,odin-aggressive,73,443.694654,190273323
+torus-big,rust-O(default make),73,830.118968,190273323
+torus-big,rust-O3,73,1085.104466,190273323
+torus-big,rust-O3-native,73,869.331504,190273323
+torus-big,odin-aggressive,74,416.32348,190273323
+torus-big,rust-O(default make),74,834.119558,190273323
+torus-big,rust-O3,74,853.781785,190273323
+torus-big,rust-O3-native,74,927.134512,190273323
+torus-big,odin-speed,74,495.215786,190273323
+torus-big,odin-aggressive,75,465.444826,190273323
+torus-big,odin-speed,75,489.074983,190273323
+torus-big,rust-O3-native,75,869.862314,190273323
+torus-big,rust-O3,75,853.482034,190273323
+torus-big,rust-O(default make),75,836.043848,190273323
+torus-big,rust-O(default make),76,852.072952,190273323
+torus-big,odin-aggressive,76,422.501143,190273323
+torus-big,odin-speed,76,487.012715,190273323
+torus-big,rust-O3-native,76,888.840082,190273323
+torus-big,rust-O3,76,873.010893,190273323
+torus-big,rust-O3,77,866.082107,190273323
+torus-big,rust-O(default make),77,831.42817,190273323
+torus-big,odin-aggressive,77,418.455698,190273323
+torus-big,odin-speed,77,487.351086,190273323
+torus-big,rust-O3-native,77,873.726512,190273323
+torus-big,rust-O3-native,78,872.802207,190273323
+torus-big,rust-O3,78,855.263074,190273323
+torus-big,rust-O(default make),78,828.297918,190273323
+torus-big,odin-aggressive,78,420.361688,190273323
+torus-big,odin-speed,78,476.640704,190273323
+torus-big,odin-speed,79,475.842796,190273323
+torus-big,rust-O3-native,79,874.776567,190273323
+torus-big,rust-O3,79,856.775086,190273323
+torus-big,rust-O(default make),79,829.759826,190273323
+torus-big,odin-aggressive,79,417.443511,190273323
+torus-big,rust-O(default make),80,830.67937,190273323
+torus-big,rust-O3,80,853.773479,190273323
+torus-big,rust-O3-native,80,874.736965,190273323
+torus-big,odin-speed,80,474.600592,190273323
+torus-big,odin-aggressive,80,415.651805,190273323
+torus-big,rust-O3,81,853.919,190273323
+torus-big,rust-O3-native,81,874.535508,190273323
+torus-big,odin-speed,81,480.238737,190273323
+torus-big,odin-aggressive,81,420.367756,190273323
+torus-big,rust-O(default make),81,834.030325,190273323
+torus-big,rust-O3-native,82,876.326817,190273323
+torus-big,odin-speed,82,518.784731,190273323
+torus-big,odin-aggressive,82,415.995271,190273323
+torus-big,rust-O(default make),82,833.097966,190273323
+torus-big,rust-O3,82,850.965022,190273323
+torus-big,odin-speed,83,491.785626,190273323
+torus-big,odin-aggressive,83,419.5005,190273323
+torus-big,rust-O(default make),83,829.031204,190273323
+torus-big,rust-O3,83,852.530241,190273323
+torus-big,rust-O3-native,83,868.467888,190273323
+torus-big,odin-aggressive,84,446.991515,190273323
+torus-big,rust-O(default make),84,832.158597,190273323
+torus-big,rust-O3,84,854.222344,190273323
+torus-big,rust-O3-native,84,879.787333,190273323
+torus-big,odin-speed,84,502.428662,190273323
+torus-big,odin-aggressive,85,421.844206,190273323
+torus-big,odin-speed,85,482.40399,190273323
+torus-big,rust-O3-native,85,868.992897,190273323
+torus-big,rust-O3,85,854.483643,190273323
+torus-big,rust-O(default make),85,840.642138,190273323
+torus-big,rust-O(default make),86,832.767583,190273323
+torus-big,odin-aggressive,86,419.361225,190273323
+torus-big,odin-speed,86,481.49302,190273323
+torus-big,rust-O3-native,86,878.164346,190273323
+torus-big,rust-O3,86,851.234165,190273323
+torus-big,rust-O3,87,913.994344,190273323
+torus-big,rust-O(default make),87,825.932067,190273323
+torus-big,odin-aggressive,87,415.266131,190273323
+torus-big,odin-speed,87,478.733387,190273323
+torus-big,rust-O3-native,87,870.359964,190273323
+torus-big,rust-O3-native,88,866.472071,190273323
+torus-big,rust-O3,88,856.243834,190273323
+torus-big,rust-O(default make),88,826.299198,190273323
+torus-big,odin-aggressive,88,451.134721,190273323
+torus-big,odin-speed,88,481.944687,190273323
+torus-big,odin-speed,89,478.20497,190273323
+torus-big,rust-O3-native,89,885.176889,190273323
+torus-big,rust-O3,89,854.704738,190273323
+torus-big,rust-O(default make),89,829.590548,190273323
+torus-big,odin-aggressive,89,418.368124,190273323
+torus-big,rust-O(default make),90,830.529592,190273323
+torus-big,rust-O3,90,856.930747,190273323
+torus-big,rust-O3-native,90,867.986777,190273323
+torus-big,odin-speed,90,482.179476,190273323
+torus-big,odin-aggressive,90,421.894622,190273323
+torus-big,rust-O3,91,855.005407,190273323
+torus-big,rust-O3-native,91,867.071762,190273323
+torus-big,odin-speed,91,479.103705,190273323
+torus-big,odin-aggressive,91,415.302534,190273323
+torus-big,rust-O(default make),91,834.087289,190273323
+torus-big,rust-O3-native,92,876.42347,190273323
+torus-big,odin-speed,92,480.062728,190273323
+torus-big,odin-aggressive,92,422.176124,190273323
+torus-big,rust-O(default make),92,834.154525,190273323
+torus-big,rust-O3,92,857.287447,190273323
+torus-big,odin-speed,93,481.681702,190273323
+torus-big,odin-aggressive,93,421.259706,190273323
+torus-big,rust-O(default make),93,832.838767,190273323
+torus-big,rust-O3,93,855.900496,190273323
+torus-big,rust-O3-native,93,874.851247,190273323
+torus-big,odin-aggressive,94,418.889356,190273323
+torus-big,rust-O(default make),94,825.446096,190273323
+torus-big,rust-O3,94,858.230544,190273323
+torus-big,rust-O3-native,94,879.53472,190273323
+torus-big,odin-speed,94,491.555424,190273323
+torus-big,odin-aggressive,95,414.271275,190273323
+torus-big,odin-speed,95,476.748625,190273323
+torus-big,rust-O3-native,95,886.173876,190273323
+torus-big,rust-O3,95,860.976157,190273323
+torus-big,rust-O(default make),95,832.056179,190273323
+torus-big,rust-O(default make),96,833.884055,190273323
+torus-big,odin-aggressive,96,489.215876,190273323
+torus-big,odin-speed,96,476.574046,190273323
+torus-big,rust-O3-native,96,885.549925,190273323
+torus-big,rust-O3,96,865.716241,190273323
+torus-big,rust-O3,97,872.282306,190273323
+torus-big,rust-O(default make),97,841.755547,190273323
+torus-big,odin-aggressive,97,424.836846,190273323
+torus-big,odin-speed,97,484.710635,190273323
+torus-big,rust-O3-native,97,880.988391,190273323
+torus-big,rust-O3-native,98,871.031397,190273323
+torus-big,rust-O3,98,864.36224,190273323
+torus-big,rust-O(default make),98,830.096636,190273323
+torus-big,odin-aggressive,98,418.23488,190273323
+torus-big,odin-speed,98,488.942513,190273323
+torus-big,odin-speed,99,482.26722,190273323
+torus-big,rust-O3-native,99,876.923329,190273323
+torus-big,rust-O3,99,858.742561,190273323
+torus-big,rust-O(default make),99,832.948266,190273323
+torus-big,odin-aggressive,99,420.252239,190273323
+torus-big,rust-O(default make),100,828.21711,190273323
+torus-big,rust-O3,100,872.450859,190273323
+torus-big,rust-O3-native,100,873.88994,190273323
+torus-big,odin-speed,100,484.318853,190273323
+torus-big,odin-aggressive,100,419.626704,190273323
