@@ -1,0 +1,10 @@
+[package]
+name = "kbench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+forma-core = { path = "../forma/crates/forma-core" }
+
+[profile.release]
+opt-level = 2
